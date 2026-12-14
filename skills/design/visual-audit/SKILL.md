@@ -5,14 +5,14 @@ description: Critique and improve interface consistency, hierarchy, usability, a
 
 # Visual Audit
 
-## Workflow
-1. Inspect all supplied screens or rendered routes; distinguish visible evidence from assumptions.
-2. Evaluate hierarchy, alignment, spacing, typography, contrast, density, consistency, affordances, and responsive behavior.
-3. Check real content lengths, empty/loading/error states, and long translated strings.
-4. Identify the highest-impact issues; prioritize by user impact and effort.
-5. Propose a coherent design direction before making isolated cosmetic tweaks.
-6. After changes, compare before/after at mobile and desktop widths where possible.
-7. Verify keyboard/focus states and reduced-motion behavior.
+## Inputs
+Rendered screens/routes, user goals, viewport targets, and design constraints.
 
-## Output
+## Workflow
+1. Inspect supplied screens or live routes and separate evidence from assumptions. 2. Evaluate hierarchy, alignment, spacing, typography, contrast, density, and consistency. 3. Check realistic content and loading/empty/error states. 4. Identify highest-impact issues. 5. Propose coherent design direction before isolated tweaks. 6. Compare before/after at mobile and desktop widths. 7. Verify keyboard/focus and reduced motion.
+
+## Output contract
 Ranked findings with evidence, recommended fixes, and post-change verification status.
+
+## Quality and safety gate
+Do not claim to inspect screens or routes that were not actually available.
