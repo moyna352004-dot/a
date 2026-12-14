@@ -7,8 +7,8 @@ A free-first, portable skill library for creative production, web development, f
 2. Read [Master Brain](MASTER_BRAIN.md).
 3. Browse all [60 specialist + 6 shared skills](SKILLS_INDEX.md).
 4. Use the [Task Router](docs/ROUTER.md) to choose only relevant skills.
-5. Follow [Usage](docs/USAGE.md) and the [Quality Assurance Matrix](docs/QA_MATRIX.md).
-5. Use a project brief from [templates](templates/) when starting substantial work.
+5. Follow [Usage](docs/USAGE.md), the [Quality Assurance Matrix](docs/QA_MATRIX.md), and the [Skill QA Plan](docs/SKILL_QA_PLAN.md).
+6. Review the [Free-First Toolchain](docs/FREE_TOOLCHAIN.md) before connecting services.
 
 ## Specialist skills
 - [Frontend design](skills/web/frontend-design/SKILL.md)
@@ -35,7 +35,6 @@ A free-first, portable skill library for creative production, web development, f
 ## Architecture and setup
 - [Architecture](docs/ARCHITECTURE.md)
 - [Installation and portability](docs/INSTALLATION.md)
-- [Project templates](templates/)
 
 ## Important limitations
 This repository contains portable instructions. It does not modify ChatGPT's underlying model and does not automatically install skills into every ChatGPT conversation. Compatible agent environments must load the files explicitly. Some workflows may need local software, compute, or external services; disclose costs and permissions before use.
