@@ -5,7 +5,7 @@ A free-first, portable skill library for creative production, web development, f
 ## Start here
 1. Read [Agent instructions](AGENTS.md).
 2. Read [Master Brain](MASTER_BRAIN.md).
-3. Browse all [60 specialist + 6 shared skills](SKILLS_INDEX.md).
+3. Browse all [61 specialist + 6 shared skills](SKILLS_INDEX.md).
 4. Use the [Task Router](docs/ROUTER.md) to choose only relevant skills.
 5. Follow [Usage](docs/USAGE.md), the [Quality Assurance Matrix](docs/QA_MATRIX.md), and the [Skill QA Plan](docs/SKILL_QA_PLAN.md).
 6. Review the [Free-First Toolchain](docs/FREE_TOOLCHAIN.md) before connecting services.
