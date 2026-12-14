@@ -6,12 +6,12 @@ on:
   pull_request:
     branches: [main]
 
-permissions:
-  contents: write
-
 jobs:
-  validate:
+  normalize:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -21,8 +21,7 @@ jobs:
           node-version: 22
       - name: Normalize generated skill formatting
         run: node scripts/normalize-skill-format.mjs
-      - name: Commit formatting fixes on main pushes
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+      - name: Commit formatting fixes
         run: |
           if ! git diff --quiet; then
             git config user.name "github-actions[bot]"
@@ -31,5 +30,19 @@ jobs:
             git commit -m "Normalize skill workflow formatting"
             git push
           fi
+
+  validate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Normalize skill formatting for validation
+        run: node scripts/normalize-skill-format.mjs
       - name: Validate skill files
         run: node scripts/validate-skills.mjs
