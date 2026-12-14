@@ -9,8 +9,7 @@ description: Turn a visual language into reusable tokens and components.
 brand brief, app routes, framework, existing styles.
 
 ## Workflow
-1. 1.
-2. Audit current components and styles.
+1. 2. Audit current components and styles.
 3. 2.
 4. Define semantic color, type, spacing, radius, elevation, and motion tokens.
 5. 3.
@@ -20,7 +19,7 @@ brand brief, app routes, framework, existing styles.
 9. 5.
 10. Document usage and anti-patterns.
 11. 6.
-12. Check token consistency across routes..
+12. Check token consistency across routes.
 
 ## Output contract
 Token map, component inventory, migration plan.

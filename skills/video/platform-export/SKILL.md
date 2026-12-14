@@ -9,8 +9,7 @@ description: Prepare video exports for a specified social platform and placement
 platform, placement, duration, dimensions, source fps.
 
 ## Workflow
-1. 1.
-2. Confirm current platform specifications from official documentation.
+1. 2. Confirm current platform specifications from official documentation.
 3. 2.
 4. Choose aspect ratio, resolution, fps, codec, bitrate, audio, and safe zones.
 5. 3.
@@ -18,7 +17,7 @@ platform, placement, duration, dimensions, source fps.
 7. 4.
 8. Export a test.
 9. 5.
-10. Inspect file size, metadata, and playback..
+10. Inspect file size, metadata, and playback.
 
 ## Output contract
 Export preset and verification checklist.

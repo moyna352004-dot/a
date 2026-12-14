@@ -9,8 +9,7 @@ description: Prioritize content and actions through scale, contrast, grouping, a
 content, user goal, screen constraints.
 
 ## Workflow
-1. 1.
-2. Identify the single primary task.
+1. 2. Identify the single primary task.
 3. 2.
 4. Rank content by importance.
 5. 3.
@@ -20,7 +19,7 @@ content, user goal, screen constraints.
 9. 5.
 10. Test scan path with realistic content.
 11. 6.
-12. Confirm hierarchy at mobile widths..
+12. Confirm hierarchy at mobile widths.
 
 ## Output contract
 Annotated hierarchy and recommended layout.

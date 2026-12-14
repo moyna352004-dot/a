@@ -9,8 +9,7 @@ description: Design reliable server endpoints and background workflows.
 API consumers, data model, auth model, service constraints.
 
 ## Workflow
-1. 1.
-2. Define resource and operation semantics.
+1. 2. Define resource and operation semantics.
 3. 2.
 4. Validate schemas server-side.
 5. 3.
@@ -22,7 +21,7 @@ API consumers, data model, auth model, service constraints.
 11. 6.
 12. Log request IDs without secrets.
 13. 7.
-14. Test failure paths..
+14. Test failure paths.
 
 ## Output contract
 API contract, implementation plan, and tests.

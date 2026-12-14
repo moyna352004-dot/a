@@ -9,8 +9,7 @@ description: Deliver actionable design specifications developers can implement c
 screens, tokens, component inventory, platform.
 
 ## Workflow
-1. 1.
-2. Document layout constraints and responsive rules.
+1. 2. Document layout constraints and responsive rules.
 3. 2.
 4. Specify tokens and component variants.
 5. 3.
@@ -20,7 +19,7 @@ screens, tokens, component inventory, platform.
 9. 5.
 10. Provide accessibility requirements.
 11. 6.
-12. Link acceptance criteria to implementation tests..
+12. Link acceptance criteria to implementation tests.
 
 ## Output contract
 Handoff spec with tokens, states, assets, and QA notes.

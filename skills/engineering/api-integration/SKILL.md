@@ -9,8 +9,7 @@ description: Connect third-party APIs with secure credentials and resilient fail
 provider docs, scopes, endpoints, quotas, data flow.
 
 ## Workflow
-1. 1.
-2. Read current official docs.
+1. 2. Read current official docs.
 3. 2.
 4. Request minimum scopes.
 5. 3.
@@ -22,7 +21,7 @@ provider docs, scopes, endpoints, quotas, data flow.
 11. 6.
 12. Make writes idempotent where possible.
 13. 7.
-14. Document disconnect and token revocation..
+14. Document disconnect and token revocation.
 
 ## Output contract
 Integration design, required env vars, tests, and failure modes.

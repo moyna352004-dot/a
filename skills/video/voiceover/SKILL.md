@@ -9,8 +9,7 @@ description: Prepare or generate voiceover with language, consent, and licensing
 script, language, voice preference, consent, delivery format.
 
 ## Workflow
-1. 1.
-2. Confirm pronunciation, language, dialect, pace, and emotional direction.
+1. 2. Confirm pronunciation, language, dialect, pace, and emotional direction.
 3. 2.
 4. Use a voice the user owns or is authorized to use.
 5. 3.
@@ -20,7 +19,7 @@ script, language, voice preference, consent, delivery format.
 9. 5.
 10. Normalize levels and remove noise conservatively.
 11. 6.
-12. Review names and timing..
+12. Review names and timing.
 
 ## Output contract
 Voice script, pronunciation notes, and audio delivery checklist.

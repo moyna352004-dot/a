@@ -9,8 +9,7 @@ description: Challenge a proposed solution and identify overlooked risks.
 proposal, requirements, evidence, constraints.
 
 ## Workflow
-1. 1.
-2. Restate success criteria.
+1. 2. Restate success criteria.
 3. 2.
 4. Look for hidden assumptions.
 5. 3.
@@ -20,7 +19,7 @@ proposal, requirements, evidence, constraints.
 9. 5.
 10. Compare a simpler alternative.
 11. 6.
-12. Separate blockers from optional improvements..
+12. Separate blockers from optional improvements.
 
 ## Output contract
 Independent findings ranked by impact and confidence.

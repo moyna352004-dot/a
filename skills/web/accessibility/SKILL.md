@@ -9,8 +9,7 @@ description: Audit and improve interface accessibility for keyboard, screen read
 routes, components, user flows, target standard.
 
 ## Workflow
-1. 1.
-2. Check semantic structure and heading order.
+1. 2. Check semantic structure and heading order.
 3. 2.
 4. Verify labels, names, roles, and status announcements.
 5. 3.
@@ -20,7 +19,7 @@ routes, components, user flows, target standard.
 9. 5.
 10. Verify zoom, reflow, reduced motion, and form errors.
 11. 6.
-12. Prioritize fixes by user impact..
+12. Prioritize fixes by user impact.
 
 ## Output contract
 Findings with severity, reproduction, and remediation.

@@ -9,8 +9,7 @@ description: Build fluid layouts that work across narrow and wide viewports.
 content, target devices, layout constraints, framework.
 
 ## Workflow
-1. 1.
-2. Start with the narrowest useful layout.
+1. 2. Start with the narrowest useful layout.
 3. 2.
 4. Choose breakpoints when content needs them.
 5. 3.
@@ -20,7 +19,7 @@ content, target devices, layout constraints, framework.
 9. 5.
 10. Check touch targets and safe areas.
 11. 6.
-12. Test zoom and landscape widths..
+12. Test zoom and landscape widths.
 
 ## Output contract
 Responsive rules and verified viewport checklist.

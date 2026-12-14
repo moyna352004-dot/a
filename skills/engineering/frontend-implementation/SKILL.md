@@ -9,8 +9,7 @@ description: Implement frontend features with robust state, validation, and acce
 framework, feature requirements, design system, API contract.
 
 ## Workflow
-1. 1.
-2. Inspect existing patterns.
+1. 2. Inspect existing patterns.
 3. 2.
 4. Model loading, success, empty, and error states.
 5. 3.
@@ -22,7 +21,7 @@ framework, feature requirements, design system, API contract.
 11. 6.
 12. Handle cancellation, retries, and duplicate submissions.
 13. 7.
-14. Add component tests for critical behavior..
+14. Add component tests for critical behavior.
 
 ## Output contract
 Implemented UI with test evidence and interaction notes.

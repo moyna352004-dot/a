@@ -9,8 +9,7 @@ description: Convert a broad request into a safe, executable sequence.
 goal, constraints, dependencies, available tools.
 
 ## Workflow
-1. 1.
-2. Define done.
+1. 2. Define done.
 3. 2.
 4. Break work into ordered milestones.
 5. 3.
@@ -22,7 +21,7 @@ goal, constraints, dependencies, available tools.
 11. 6.
 12. Choose the shortest reliable path.
 13. 7.
-14. State the next action..
+14. State the next action.
 
 ## Output contract
 Plan with milestones, risks, and acceptance criteria.

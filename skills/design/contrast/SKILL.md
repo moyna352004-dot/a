@@ -9,8 +9,7 @@ description: Evaluate text and UI contrast and recommend accessible corrections.
 foreground/background pairs, font size/weight, UI context.
 
 ## Workflow
-1. 1.
-2. Identify text and non-text elements.
+1. 2. Identify text and non-text elements.
 3. 2.
 4. Calculate contrast ratio using a reliable method.
 5. 3.
@@ -20,7 +19,7 @@ foreground/background pairs, font size/weight, UI context.
 9. 5.
 10. Check focus indicators and disabled states separately.
 11. 6.
-12. Re-test actual rendered combinations..
+12. Re-test actual rendered combinations.
 
 ## Output contract
 Contrast ratios, pass/fail context, revised colors.

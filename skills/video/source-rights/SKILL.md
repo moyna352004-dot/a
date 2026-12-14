@@ -9,8 +9,7 @@ description: Check whether source media and assets may be edited and published.
 source URL/files, ownership, license, platform, intended use.
 
 ## Workflow
-1. 1.
-2. Identify source owner and applicable license/permission.
+1. 2. Identify source owner and applicable license/permission.
 3. 2.
 4. Distinguish viewing access from reuse rights.
 5. 3.
@@ -18,7 +17,7 @@ source URL/files, ownership, license, platform, intended use.
 7. 4.
 8. Note platform terms and attribution requirements.
 9. 5.
-10. If unclear, pause publication and request permission or replacement assets..
+10. If unclear, pause publication and request permission or replacement assets.
 
 ## Output contract
 Rights checklist with known, unknown, and restricted uses.

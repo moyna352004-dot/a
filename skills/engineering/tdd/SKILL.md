@@ -9,8 +9,7 @@ description: Build regression-safe changes through focused tests.
 behavior, reproduction, test framework.
 
 ## Workflow
-1. 1.
-2. Write a failing test for the required behavior.
+1. 2. Write a failing test for the required behavior.
 3. 2.
 4. Confirm it fails for the expected reason.
 5. 3.
@@ -22,7 +21,7 @@ behavior, reproduction, test framework.
 11. 6.
 12. Run adjacent and full tests.
 13. 7.
-14. Include edge cases and failure paths..
+14. Include edge cases and failure paths.
 
 ## Output contract
 Tests and implementation with actual run results.

@@ -9,8 +9,7 @@ description: Turn a request into testable product requirements and acceptance cr
 user goals, roles, constraints, existing product.
 
 ## Workflow
-1. 1.
-2. Identify actors and outcomes.
+1. 2. Identify actors and outcomes.
 3. 2.
 4. Write user stories and edge cases.
 5. 3.
@@ -20,7 +19,7 @@ user goals, roles, constraints, existing product.
 9. 5.
 10. Write observable acceptance criteria.
 11. 6.
-12. Record assumptions and open questions..
+12. Record assumptions and open questions.
 
 ## Output contract
 Requirements brief and acceptance-test list.

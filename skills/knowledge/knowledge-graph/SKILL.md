@@ -9,8 +9,7 @@ description: Connect related concepts, projects, decisions, and sources meaningf
 existing notes, entities, topic relationships.
 
 ## Workflow
-1. 1.
-2. Identify entities and relationships.
+1. 2. Identify entities and relationships.
 3. 2.
 4. Link notes where a reader benefits from navigation.
 5. 3.
@@ -20,7 +19,7 @@ existing notes, entities, topic relationships.
 9. 5.
 10. Surface orphan notes and conflicting claims.
 11. 6.
-12. Keep graph useful without relying on its visual appearance..
+12. Keep graph useful without relying on its visual appearance.
 
 ## Output contract
 Linking conventions and curated index.

@@ -9,8 +9,7 @@ description: Write portable, structured Markdown notes.
 topic, audience, source, note purpose.
 
 ## Workflow
-1. 1.
-2. Use a descriptive title.
+1. 2. Use a descriptive title.
 3. 2.
 4. Start with a concise summary.
 5. 3.
@@ -20,7 +19,7 @@ topic, audience, source, note purpose.
 9. 5.
 10. Add links and source citations.
 11. 6.
-12. Keep files portable and avoid app-specific syntax unless needed..
+12. Keep files portable and avoid app-specific syntax unless needed.
 
 ## Output contract
 Clean Markdown note with links and provenance.

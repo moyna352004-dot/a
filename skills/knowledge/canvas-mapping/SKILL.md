@@ -9,8 +9,7 @@ description: Represent spatial plans and relationships in a visual canvas.
 project plan, concepts, flow, JSON Canvas-compatible tool.
 
 ## Workflow
-1. 1.
-2. Decide whether spatial layout adds value.
+1. 2. Decide whether spatial layout adds value.
 3. 2.
 4. Group related nodes.
 5. 3.
@@ -20,7 +19,7 @@ project plan, concepts, flow, JSON Canvas-compatible tool.
 9. 5.
 10. Keep a Markdown outline as an accessible fallback.
 11. 6.
-12. Update the map when decisions change..
+12. Update the map when decisions change.
 
 ## Output contract
 Canvas structure plus text equivalent.

@@ -9,8 +9,7 @@ description: Create database-like views over notes using supported metadata.
 vault schema, fields, desired filters/sorts.
 
 ## Workflow
-1. 1.
-2. Verify current Bases syntax and app version.
+1. 2. Verify current Bases syntax and app version.
 3. 2.
 4. Normalize fields in source notes.
 5. 3.
@@ -20,7 +19,7 @@ vault schema, fields, desired filters/sorts.
 9. 5.
 10. Test missing metadata and large vault behavior.
 11. 6.
-12. Preserve underlying Markdown as source of truth..
+12. Preserve underlying Markdown as source of truth.
 
 ## Output contract
 View definitions and metadata requirements.

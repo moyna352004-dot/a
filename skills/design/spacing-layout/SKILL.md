@@ -9,8 +9,7 @@ description: Create consistent spacing, grid, and sizing rules.
 screens, content density, breakpoints, component inventory.
 
 ## Workflow
-1. 1.
-2. Inspect repeated distances and alignments.
+1. 2. Inspect repeated distances and alignments.
 3. 2.
 4. Define a practical spacing scale.
 5. 3.
@@ -20,7 +19,7 @@ screens, content density, breakpoints, component inventory.
 9. 5.
 10. Map component padding and gaps to tokens.
 11. 6.
-12. Check real content and edge cases..
+12. Check real content and edge cases.
 
 ## Output contract
 Spacing scale, grid rules, and component mapping.

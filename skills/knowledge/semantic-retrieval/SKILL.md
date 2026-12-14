@@ -9,8 +9,7 @@ description: Find relevant knowledge across notes using concepts as well as exac
 question, vault/library, source constraints.
 
 ## Workflow
-1. 1.
-2. Restate the question and resolve ambiguous references.
+1. 2. Restate the question and resolve ambiguous references.
 3. 2.
 4. Search exact names and related concepts.
 5. 3.
@@ -20,7 +19,7 @@ question, vault/library, source constraints.
 9. 5.
 10. Report gaps and conflicting sources.
 11. 6.
-12. Cite the note or file passage..
+12. Cite the note or file passage.
 
 ## Output contract
 Ranked answer with source references and uncertainty.

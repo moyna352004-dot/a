@@ -9,8 +9,7 @@ description: Check whether tools, dependencies, assets, and workflows fit free/o
 tool list, dependency files, asset sources, deployment plan.
 
 ## Workflow
-1. 1.
-2. Identify direct and indirect costs.
+1. 2. Identify direct and indirect costs.
 3. 2.
 4. Check license of each dependency and asset.
 5. 3.
@@ -20,7 +19,7 @@ tool list, dependency files, asset sources, deployment plan.
 9. 5.
 10. Identify lock-in and data export.
 11. 6.
-12. Recommend a free alternative where practical..
+12. Recommend a free alternative where practical.
 
 ## Output contract
 Cost/license matrix with dated sources and caveats.
