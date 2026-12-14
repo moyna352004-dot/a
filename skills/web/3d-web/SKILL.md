@@ -9,17 +9,17 @@ description: Use WebGL or 3D scenes only when they improve the product experienc
 3D concept, performance budget, device targets, assets.
 
 ## Workflow
-1. 2. Confirm a 3D scene is necessary.
-3. 2.
-4. Choose the lightest suitable renderer.
-5. 3.
-6. Compress geometry and textures.
-7. 4.
-8. Lazy-load and provide static fallback.
-9. 5.
-10. Limit draw calls and shader complexity.
-11. 6.
-12. Test GPU/memory on mobile and reduced-motion settings.
+1. Confirm a 3D scene is necessary.
+
+2. Choose the lightest suitable renderer.
+
+3. Compress geometry and textures.
+
+4. Lazy-load and provide static fallback.
+
+5. Limit draw calls and shader complexity.
+
+6. Test GPU/memory on mobile and reduced-motion settings.
 
 ## Output contract
 Scene plan, asset budget, fallback, performance test plan.

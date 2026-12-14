@@ -9,17 +9,17 @@ description: Write useful setup, usage, architecture, and recovery documentation
 project, audience, commands, architecture, constraints.
 
 ## Workflow
-1. 2. Identify reader and task.
-3. 2.
-4. Document prerequisites and versions.
-5. 3.
-6. Provide copyable commands and expected outcomes.
-7. 4.
-8. Explain configuration without exposing secrets.
-9. 5.
-10. Include common failures and recovery.
-11. 6.
-12. Keep docs aligned with actual implementation.
+1. Identify reader and task.
+
+2. Document prerequisites and versions.
+
+3. Provide copyable commands and expected outcomes.
+
+4. Explain configuration without exposing secrets.
+
+5. Include common failures and recovery.
+
+6. Keep docs aligned with actual implementation.
 
 ## Output contract
 Task-oriented documentation with verified commands.

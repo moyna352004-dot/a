@@ -9,17 +9,17 @@ description: Capture information with provenance and useful context.
 source files, links, notes, project context, privacy constraints.
 
 ## Workflow
-1. 2. Identify source and owner.
-3. 2.
-4. Record capture date and original publication date if known.
-5. 3.
-6. Extract key facts without losing qualifiers.
-7. 4.
-8. Link to original source.
-9. 5.
-10. Label uncertainty and sensitivity.
-11. 6.
-12. Route content to the correct project/topic note.
+1. Identify source and owner.
+
+2. Record capture date and original publication date if known.
+
+3. Extract key facts without losing qualifiers.
+
+4. Link to original source.
+
+5. Label uncertainty and sensitivity.
+
+6. Route content to the correct project/topic note.
 
 ## Output contract
 Source-linked note and metadata.

@@ -9,17 +9,17 @@ description: Review changes for correctness, maintainability, security, and regr
 diff, requirements, tests, architecture.
 
 ## Workflow
-1. 2. Read the diff and surrounding code.
-3. 2.
-4. Check correctness and edge cases.
-5. 3.
-6. Inspect auth/data boundaries and error handling.
-7. 4.
-8. Review performance and accessibility.
-9. 5.
-10. Check tests for meaningful assertions.
-11. 6.
-12. Report only actionable findings with file/line evidence.
+1. Read the diff and surrounding code.
+
+2. Check correctness and edge cases.
+
+3. Inspect auth/data boundaries and error handling.
+
+4. Review performance and accessibility.
+
+5. Check tests for meaningful assertions.
+
+6. Report only actionable findings with file/line evidence.
 
 ## Output contract
 Findings prioritized by severity and confidence.

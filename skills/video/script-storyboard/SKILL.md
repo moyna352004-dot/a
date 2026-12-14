@@ -9,17 +9,17 @@ description: Create a compelling script and timecoded visual plan.
 brief, source material, language, runtime.
 
 ## Workflow
-1. 2. Write a clear hook.
-3. 2.
-4. Build a beginning-middle-end beat structure.
-5. 3.
-6. Draft voiceover/dialogue and on-screen text.
-7. 4.
-8. Assign each beat a visual and approximate timecode.
-9. 5.
-10. Mark source footage needs, transitions, and sound cues.
-11. 6.
-12. Check pacing against runtime.
+1. Write a clear hook.
+
+2. Build a beginning-middle-end beat structure.
+
+3. Draft voiceover/dialogue and on-screen text.
+
+4. Assign each beat a visual and approximate timecode.
+
+5. Mark source footage needs, transitions, and sound cues.
+
+6. Check pacing against runtime.
 
 ## Output contract
 Script, beat sheet, and timecoded storyboard.

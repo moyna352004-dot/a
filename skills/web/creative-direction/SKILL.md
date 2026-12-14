@@ -9,15 +9,15 @@ description: Set a distinctive visual concept before designing or coding.
 audience, product promise, category, brand personality, references, content, constraints.
 
 ## Workflow
-1. 2. Identify the primary audience and job-to-be-done.
-3. 2.
-4. Define the emotional promise and differentiator.
-5. 3.
-6. Select a visual metaphor and art direction.
-7. 4.
-8. Specify layout rhythm, density, typography character, palette direction, imagery, and motion.
-9. 5.
-10. Translate the brief into concrete UI decisions and reject elements that do not support the concept.
+1. Identify the primary audience and job-to-be-done.
+
+2. Define the emotional promise and differentiator.
+
+3. Select a visual metaphor and art direction.
+
+4. Specify layout rhythm, density, typography character, palette direction, imagery, and motion.
+
+5. Translate the brief into concrete UI decisions and reject elements that do not support the concept.
 
 ## Output contract
 A one-page art-direction brief and design principles.

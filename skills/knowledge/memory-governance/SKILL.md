@@ -9,17 +9,17 @@ description: Manage retained context with privacy, usefulness, and user control.
 memory request, sensitivity, retention purpose.
 
 ## Workflow
-1. 2. Determine whether retention is explicitly requested or genuinely useful.
-3. 2.
-4. Exclude sensitive details unless explicitly requested and supported by policy.
-5. 3.
-6. Store only minimal durable context.
-7. 4.
-8. Respect corrections and requests not to mention information.
-9. 5.
-10. Explain available user controls accurately.
-11. 6.
-12. Keep source chats/files in mind when explaining full deletion.
+1. Determine whether retention is explicitly requested or genuinely useful.
+
+2. Exclude sensitive details unless explicitly requested and supported by policy.
+
+3. Store only minimal durable context.
+
+4. Respect corrections and requests not to mention information.
+
+5. Explain available user controls accurately.
+
+6. Keep source chats/files in mind when explaining full deletion.
 
 ## Output contract
 Minimal memory policy and user-control explanation.

@@ -9,19 +9,19 @@ description: Convert a broad request into a safe, executable sequence.
 goal, constraints, dependencies, available tools.
 
 ## Workflow
-1. 2. Define done.
-3. 2.
-4. Break work into ordered milestones.
-5. 3.
-6. Identify blockers and permissions.
-7. 4.
-8. Separate reversible from irreversible actions.
-9. 5.
-10. Estimate cost and risk.
-11. 6.
-12. Choose the shortest reliable path.
-13. 7.
-14. State the next action.
+1. Define done.
+
+2. Break work into ordered milestones.
+
+3. Identify blockers and permissions.
+
+4. Separate reversible from irreversible actions.
+
+5. Estimate cost and risk.
+
+6. Choose the shortest reliable path.
+
+7. State the next action.
 
 ## Output contract
 Plan with milestones, risks, and acceptance criteria.

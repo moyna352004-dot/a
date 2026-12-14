@@ -9,17 +9,17 @@ description: Maintain a clean, portable, searchable knowledge base.
 vault, naming rules, archive policy.
 
 ## Workflow
-1. 2. Find duplicate and orphan notes.
-3. 2.
-4. Repair broken links.
-5. 3.
-6. Identify stale facts and mark review dates.
-7. 4.
-8. Archive rather than silently erase historical decisions.
-9. 5.
-10. Check metadata consistency.
-11. 6.
-12. Verify backups and exportability.
+1. Find duplicate and orphan notes.
+
+2. Repair broken links.
+
+3. Identify stale facts and mark review dates.
+
+4. Archive rather than silently erase historical decisions.
+
+5. Check metadata consistency.
+
+6. Verify backups and exportability.
 
 ## Output contract
 Hygiene report and safe cleanup proposal.

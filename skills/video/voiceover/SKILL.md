@@ -9,17 +9,17 @@ description: Prepare or generate voiceover with language, consent, and licensing
 script, language, voice preference, consent, delivery format.
 
 ## Workflow
-1. 2. Confirm pronunciation, language, dialect, pace, and emotional direction.
-3. 2.
-4. Use a voice the user owns or is authorized to use.
-5. 3.
-6. Do not clone a real person's voice without explicit informed permission.
-7. 4.
-8. Record or generate a clean take.
-9. 5.
-10. Normalize levels and remove noise conservatively.
-11. 6.
-12. Review names and timing.
+1. Confirm pronunciation, language, dialect, pace, and emotional direction.
+
+2. Use a voice the user owns or is authorized to use.
+
+3. Do not clone a real person's voice without explicit informed permission.
+
+4. Record or generate a clean take.
+
+5. Normalize levels and remove noise conservatively.
+
+6. Review names and timing.
 
 ## Output contract
 Voice script, pronunciation notes, and audio delivery checklist.
