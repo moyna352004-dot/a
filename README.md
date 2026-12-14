@@ -3,24 +3,48 @@
 A free-first, portable skill library for creative production, web development, full-stack engineering, design systems, video workflows, and personal knowledge management.
 
 ## Start here
-1. Read [Master Brain](MASTER_BRAIN.md).
-2. Choose a department in [Skills Index](SKILLS_INDEX.md).
-3. Follow the relevant workflow and its quality checklist.
-4. Keep secrets, passwords, private data, and API keys out of this public repository.
+1. Read [Agent instructions](AGENTS.md).
+2. Read [Master Brain](MASTER_BRAIN.md).
+3. Use the [Task Router](docs/ROUTER.md) to choose only relevant skills.
+4. Follow [Usage](docs/USAGE.md) and the [Quality Assurance Matrix](docs/QA_MATRIX.md).
+5. Use a project brief from [templates](templates/) when starting substantial work.
 
-## Design principles
-- Portable Markdown instructions; no dependency on a single AI vendor.
-- Route each task to only the skills it needs.
-- Research before recommending tools; verify current documentation and licenses.
-- Prefer free and open-source tools, but disclose compute/API costs.
-- Never claim a task is tested, deployed, or completed without evidence.
+## Specialist skills
+- [Frontend design](skills/web/frontend-design/SKILL.md)
+- [Motion design](skills/web/motion-design/SKILL.md)
+- [Video creative strategy](skills/video/creative-strategy/SKILL.md)
+- [Video editing pipeline](skills/video/editing-pipeline/SKILL.md)
+- [Captions and audio](skills/video/captions-audio/SKILL.md)
+- [Full-stack engineering](skills/engineering/fullstack/SKILL.md)
+- [Debugging](skills/engineering/debugging/SKILL.md)
+- [Security review](skills/engineering/security-review/SKILL.md)
+- [Color system](skills/design/color-system/SKILL.md)
+- [Visual audit](skills/design/visual-audit/SKILL.md)
+- [Knowledge management](skills/knowledge/knowledge-management/SKILL.md)
+- [Evidence research](skills/shared/research/SKILL.md)
+- [Release QA](skills/shared/release-qa/SKILL.md)
 
-## Departments
+## Department overviews
 - [Web & Frontend](skills/WEB_FRONTEND.md)
 - [Video & Motion](skills/VIDEO_MOTION.md)
 - [Full-Stack Engineering](skills/FULLSTACK.md)
 - [Color & Design Systems](skills/DESIGN_SYSTEMS.md)
 - [Knowledge Brain](skills/KNOWLEDGE_BRAIN.md)
 
+## Architecture and setup
+- [Architecture](docs/ARCHITECTURE.md)
+- [Installation and portability](docs/INSTALLATION.md)
+- [Project templates](templates/)
+
+## Important limitations
+This repository contains portable instructions. It does not modify ChatGPT's underlying model and does not automatically install skills into every ChatGPT conversation. Compatible agent environments must load the files explicitly. Some workflows may need local software, compute, or external services; disclose costs and permissions before use.
+
+## Free-first and safety principles
+- Prefer local/open-source options; verify current licenses and costs.
+- Keep secrets, passwords, private data, and API keys out of this public repository.
+- Do not publish, spend money, delete data, overwrite user work, or expose private information without explicit approval.
+- Never claim a task is tested, deployed, or completed without evidence.
+- Respect copyright, privacy, accessibility, and platform terms.
+
 ## License
-MIT. Third-party tools and referenced projects retain their own licenses and terms.
+MIT for original repository content. Third-party tools and referenced projects retain their own licenses and terms.
