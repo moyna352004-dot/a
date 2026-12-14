@@ -13,54 +13,71 @@ async function walk(dir) {
     if (entry.isDirectory()) await walk(path);
     else if (entry.isFile() && entry.name === "SKILL.md") {
       const content = await readFile(path, "utf8");
-      const fm = content.match(/^---\\n([\\s\\S]*?)\\n---\\n/);
-      const name = fm?.[1].match(/^name:\\s*([a-z0-9-]+)$/m)?.[1];
-      const description = fm?.[1].match(/^description:\\s*(.+)$/m)?.[1] ?? "";
-      if (!name) throw new Error(`Missing valid skill name: ${relative(root, path)}`);
-      skills.push({ name, description, path: relative(root, path).replaceAll("\\\\", "/") });
+      const frontmatter = content.split("---")[1] ?? "";
+      const lines = frontmatter.split(/\r?\n/);
+      const name = lines.find(line => line.startsWith("name:"))?.slice(5).trim();
+      const description = lines.find(line => line.startsWith("description:"))?.slice(12).trim() ?? "";
+      if (!name || !/^[a-z0-9-]+$/.test(name)) throw new Error("Missing valid skill name: " + relative(root, path));
+      skills.push({ name, description, path: relative(root, path).replaceAll("\\", "/") });
     }
   }
 }
 
-const variations = [
-  "Create a concise beginner task and define the expected deliverable.",
-  "Handle a realistic intermediate task with explicit constraints and edge cases.",
-  "Handle an advanced task with competing requirements; explain trade-offs.",
-  "Review a flawed sample brief, identify missing information, and state safe assumptions.",
-  "Produce a production-oriented result with accessibility, security, and maintainability checks.",
-  "Adapt the workflow for a mobile-first, low-resource environment.",
-  "Adapt the workflow for a multilingual audience and preserve meaning.",
-  "Create a reusable template and explain when not to use it.",
-  "Diagnose a failure report; isolate root cause before proposing a fix.",
-  "Compare two viable approaches using evidence and a decision matrix."
+const contexts = [
+  "a personal learning project",
+  "a small business with a limited budget",
+  "a creator publishing to multiple platforms",
+  "a production application with real users",
+  "a school or community organization",
+  "a multilingual Bangladesh-based audience",
+  "a mobile-first workflow on modest hardware",
+  "an inherited project with incomplete documentation",
+  "a time-sensitive launch with a fixed deadline",
+  "a recovery task after a failed previous attempt"
 ];
-
+const taskTypes = [
+  "Create a complete deliverable from a short brief.",
+  "Audit an existing deliverable and produce a prioritized correction plan.",
+  "Diagnose a reproducible failure and verify the proposed root cause.",
+  "Compare at least two approaches and recommend one with explicit trade-offs.",
+  "Turn an ambiguous request into acceptance criteria, then produce the artifact."
+];
+const constraints = [
+  "Keep dependencies minimal and free-first; disclose any unavoidable cost.",
+  "Include accessibility, privacy, and security considerations where relevant.",
+  "Preserve existing behavior and avoid destructive changes.",
+  "Include edge cases, failure states, and a rollback or recovery path.",
+  "Make the result maintainable and explain how another person can verify it."
+];
 const acceptance = [
-  "Inputs and assumptions are explicit.",
-  "The output follows the skill's stated output contract.",
-  "Important risks, edge cases, and limitations are disclosed.",
-  "A concrete quality check is included; no unperformed test is claimed.",
-  "The result is actionable and avoids unnecessary paid dependencies."
+  "Inputs, assumptions, and scope are explicit.",
+  "The output follows this skill's documented output contract.",
+  "The requested artifact or a concrete reproducible plan is provided.",
+  "Risks, edge cases, and limitations are disclosed.",
+  "Verification steps are measurable; no unperformed test is claimed."
 ];
 
 await walk(skillRoot);
 skills.sort((a, b) => a.name.localeCompare(b.name));
-if (skills.length !== 67) throw new Error(`Expected 67 skills, found ${skills.length}`);
-if (new Set(skills.map(s => s.name)).size !== skills.length) throw new Error("Duplicate skill names found");
+if (skills.length !== 67) throw new Error("Expected 67 skills, found " + skills.length);
+if (new Set(skills.map(skill => skill.name)).size !== skills.length) throw new Error("Duplicate skill names found");
 
 const cases = [];
 for (const skill of skills) {
   for (let i = 0; i < CASES_PER_SKILL; i++) {
     const level = i < 15 ? "foundation" : i < 35 ? "applied" : "advanced";
-    const variant = variations[i % variations.length];
+    const context = contexts[i % contexts.length];
+    const taskType = taskTypes[Math.floor(i / contexts.length)];
+    const constraint = constraints[(i * 3 + Math.floor(i / 5)) % constraints.length];
     cases.push({
-      id: `${skill.name}-${String(i + 1).padStart(2, "0")}`,
+      id: skill.name + "-" + String(i + 1).padStart(2, "0"),
       skill: skill.name,
       skill_path: skill.path,
       description: skill.description,
       attempt: i + 1,
       level,
-      task: `For the "${skill.name}" skill: ${variant} Scenario ${i + 1}/${CASES_PER_SKILL}. Build a distinct task relevant to this skill, not a repeated answer. Include a concrete input/example, requested artifact, and measurable acceptance criteria. Rotate the scenario context: personal project, small business, education, creator workflow, production system, failure recovery, and constrained-budget delivery.`,
+      context,
+      task: "For the " + skill.name + " skill, in the context of " + context + ": " + taskType + " " + constraint + " Make the task specific to the skill description, include a concrete input/example, a requested artifact, and measurable acceptance criteria. This is challenge " + (i + 1) + " of " + CASES_PER_SKILL + ".",
       acceptance_criteria: acceptance,
       execution_status: "NOT_RUN",
       evidence: null
@@ -75,20 +92,20 @@ const manifest = {
   skill_count: skills.length,
   cases_per_skill: CASES_PER_SKILL,
   total_cases: cases.length,
-  important_note: "These are generated distinct challenge specifications, not completed practice runs. A case becomes PASS only after a compatible agent actually executes it and evidence is reviewed.",
-  skills: skills.map(s => ({ name: s.name, path: s.path, case_count: CASES_PER_SKILL })),
+  important_note: "These are distinct challenge specifications, not completed practice runs. Every case begins NOT_RUN and needs execution evidence before it can pass.",
+  skills: skills.map(skill => ({ name: skill.name, path: skill.path, case_count: CASES_PER_SKILL })),
   cases
 };
-await writeFile(join(outDir, "skill-challenges.json"), JSON.stringify(manifest, null, 2) + "\\n");
+await writeFile(join(outDir, "skill-challenges.json"), JSON.stringify(manifest, null, 2) + "\n");
 await writeFile(join(outDir, "README.md"), [
   "# Generated Skill Challenge Pack",
   "",
-  `- Skills: ${skills.length}`,
-  `- Distinct challenge specifications per skill: ${CASES_PER_SKILL}`,
-  `- Total challenge specifications: ${cases.length}`,
+  "- Skills: " + skills.length,
+  "- Distinct challenge specifications per skill: " + CASES_PER_SKILL,
+  "- Total challenge specifications: " + cases.length,
   "- Initial execution status: NOT_RUN for every case.",
   "",
-  "Do not convert generated scenarios into PASS/mastery without execution evidence. Record agent/model, date, input, output artifact, checks, and evidence for each run.",
+  "These are test specifications, not evidence of practice or mastery. Record agent/model, date, input, output artifact, checks, and evidence for every execution.",
   ""
-].join("\\n"));
-console.log(`Generated ${cases.length} distinct challenge specifications across ${skills.length} skills. All execution statuses remain NOT_RUN.`);
+].join("\n"));
+console.log("Generated " + cases.length + " distinct challenge specifications across " + skills.length + " skills. All execution statuses remain NOT_RUN.");
