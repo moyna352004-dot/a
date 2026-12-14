@@ -18,7 +18,7 @@ Run these with a compatible agent that can read repository files. Record the age
 - [ ] Design: produce light/dark semantic tokens and contrast results for actual foreground/background pairs.
 - [ ] Knowledge: create a portable Markdown vault structure with metadata, backlinks, source provenance, and backup guidance.
 
-## Manual review still required
+## 50-case challenge generation\nThe GitHub Actions workflow runs `scripts/generate-skill-benchmarks.mjs` and uploads a 50-challenge-per-skill pack as the `super-brain-skill-challenges` artifact. This generates distinct test specifications only; all cases start as NOT_RUN. See [Benchmark & Mastery Protocol](BENCHMARK_MASTERY_PROTOCOL.md).\n\n## Manual review still required
 Automated Markdown checks cannot prove that a skill is expert-level, current, executable, visually polished, or compatible with every agent. A real task must be run in the target environment and its output inspected.
 
 ## Result vocabulary
