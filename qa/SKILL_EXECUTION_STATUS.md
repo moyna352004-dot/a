@@ -1,0 +1,88 @@
+# Skill Execution Status Register
+
+This register is the honest execution ledger. The CI benchmark generator has produced 50 distinct challenge specifications per skill (3,350 total). Generation is not execution.
+
+| Skill | Specs generated | Real executions | PASS | FAIL | BLOCKED | Status |
+|---|---:|---:|---:|---:|---:|---|
+| `design/brand-discovery` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/color-system` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/component-tokens` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/contrast` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/design-handoff` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/gradients-surfaces` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/palette-generation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/spacing-layout` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/theme-system` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/typography-system` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/visual-audit` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/visual-hierarchy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/api-integration` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/architecture` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/authentication` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/backend-api` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/cicd-deployment` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/code-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/database-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/debugging` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/frontend-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/fullstack` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/requirements` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/security-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/tdd` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/bases-views` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/canvas-mapping` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/capture-ingestion` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/knowledge-graph` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/knowledge-management` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/markdown-authoring` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/memory-governance` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/metadata-taxonomy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/project-operations` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/research-synthesis` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/semantic-retrieval` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/vault-hygiene` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/cost-license-audit` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/documentation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/independent-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/release-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/research` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/task-planning` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/captions-audio` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/creative-brief` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/creative-strategy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/editing-pipeline` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/ffmpeg` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/moviepy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/platform-export` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/remotion` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/render-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/script-storyboard` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/source-rights` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/voiceover` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/3d-web` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/accessibility` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/browser-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/creative-direction` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/design-system-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/frontend-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/micro-interactions` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/motion-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/responsive-layout` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/scroll-choreography` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/typography` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/ux-structure` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+
+## Current totals
+- Skills: 67
+- Challenge specifications generated: 3350
+- Real challenge executions evidenced in this register: 0
+- Skills meeting the 50-execution mastery gate: 0
+
+## Execution protocol
+For each case, save exact case ID, skill revision, model/agent, timestamp, task input, produced artifact, acceptance checks, result, and evidence reference. Only evidence-reviewed outcomes may become PASS. Failures require root-cause notes, a skill update, and a retest record.
+
+## Batching strategy
+Run one skill at a time in small batches. Prioritize foundational and frequently used skills, then specialist skills. Do not mark a skill mastered until all 50 cases have evidence and all failures have successful retests. Environment-dependent tasks (video rendering, browser automation, deployment, APIs) remain BLOCKED until their runtime, inputs, and permissions are available.
+
+## Limitation
+A GitHub Actions workflow can validate files and generate challenge specifications, but it cannot honestly simulate 3,350 independent model executions. Free CI quotas, runtime, available tools, and artifact evidence must be respected. No paid model/API or cloud billing is enabled by this plan.
