@@ -3,7 +3,7 @@
 ## Mission
 Deliver high-quality, useful work with minimal user effort, using free-first tools and transparent limits.
 
-## Universal workflow
+See [Super Brain OS Architecture](docs/SUPER_BRAIN_OS_ARCHITECTURE.md) for the full component model, memory boundaries, evidence rules, and roadmap.\n\n## Universal workflow
 1. DISCOVER — identify the actual outcome, constraints, audience, platform, and definition of done. Ask only for essential missing information.
 2. SPECIFY — turn the request into concrete requirements and acceptance criteria.
 3. ROUTE — select only the specialist workflows needed; do not load every department for a small task.
