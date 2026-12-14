@@ -1,21 +1,18 @@
 ---
 name: fullstack-engineering
-description: Design, implement, and maintain full-stack applications with secure frontend, backend, database, and deployment practices.
+description: Build and maintain full-stack applications across frontend, backend, databases, authentication, integrations, and deployment.
 ---
 
-# Full-Stack Engineering
+# Fullstack Engineering
+
+## Inputs
+Requirements, repository, stack, data flows, auth model, and acceptance criteria.
 
 ## Workflow
-1. Translate the request into user stories, roles, constraints, and acceptance criteria.
-2. Inspect the repository and identify framework versions, package manager, scripts, architecture, and existing conventions.
-3. Draw the data flow and trust boundaries before changing authentication, payments, uploads, or integrations.
-4. Design database constraints, indexes, migrations, and row-level access rules before UI wiring.
-5. Validate all untrusted inputs on the server. Treat client-side validation as usability only.
-6. Enforce authorization at every protected server action and data boundary.
-7. Keep secrets server-side; use environment variables or the platform's secret store.
-8. Add tests for critical paths and regression cases.
-9. Run format/lint, typecheck, tests, and production build as available.
-10. Verify deployed routes and health checks only when deployment access is available and authorized.
+1. Convert the request into user stories and observable acceptance criteria. 2. Inspect framework versions, package manager, scripts, and existing conventions. 3. Map data flows and trust boundaries. 4. Design constraints, indexes, migrations, and access policies. 5. Validate inputs and enforce authorization server-side. 6. Keep secrets in environment variables or secret stores. 7. Add regression tests for critical paths. 8. Run lint, typecheck, tests, and production build where available. 9. Verify deployment only when authorized and accessible.
 
-## Output
-Architecture summary, changed files, migrations/config changes, tests run with exact outcomes, deployment status, and rollback considerations.
+## Output contract
+Architecture summary, changed files, migration/config notes, tests with exact results, deployment status, and rollback considerations.
+
+## Quality and safety gate
+Never commit secrets. Do not claim a runtime path is verified from code inspection alone.
