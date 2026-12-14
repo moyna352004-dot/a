@@ -5,16 +5,14 @@ description: Diagnose and fix reproducible software defects, failed builds, runt
 
 # Debugging
 
-## Workflow
-1. Capture the exact error, route/action, environment, recent changes, and reproduction steps.
-2. Reproduce before editing. If not reproducible, gather logs and mark hypotheses as unconfirmed.
-3. Trace the failure from UI through network, server, database, and third-party boundary.
-4. Form ranked hypotheses and design the smallest test that distinguishes them.
-5. Fix the root cause; avoid broad rewrites and speculative configuration changes.
-6. Add a regression test for the reproduced failure.
-7. Run the smallest relevant test first, then the broader suite.
-8. Verify the original reproduction path and inspect adjacent flows.
-9. Report cause, patch, test evidence, and remaining uncertainty.
+## Inputs
+Exact error, reproduction steps, environment, recent changes, and sanitized logs.
 
-## Rules
-Never claim "fixed" from code inspection alone when runtime verification is required. Do not expose tokens, cookies, personal data, or full sensitive logs.
+## Workflow
+1. Capture exact error and reproduction path. 2. Reproduce before editing. 3. Trace UI, network, server, database, and provider boundaries. 4. Rank hypotheses and run the smallest distinguishing test. 5. Fix root cause rather than symptoms. 6. Add regression coverage. 7. Run focused then broader tests. 8. Verify the original path and adjacent flows.
+
+## Output contract
+Root cause, patch summary, regression test, commands/results, and remaining uncertainty.
+
+## Quality and safety gate
+Do not expose tokens, cookies, personal data, or sensitive logs. Never claim fixed without required runtime verification.
