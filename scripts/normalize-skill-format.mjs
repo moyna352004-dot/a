@@ -9,15 +9,34 @@ async function walk(dir) {
     const path = join(dir, entry.name);
     if (entry.isDirectory()) {
       await walk(path);
-    } else if (entry.isFile() && entry.name === "SKILL.md") {
-      const before = await readFile(path, "utf8");
-      const after = before
-        .replace(/(^|\s)(\d+)\.\s*\2\.\s*/g, "$1$2. ")
-        .replace(/\.\.(?=\s*(?:\n|$))/g, ".");
-      if (after !== before) {
-        await writeFile(path, after, "utf8");
-        changed.push(path);
-      }
+      continue;
+    }
+    if (!entry.isFile() || entry.name !== "SKILL.md") continue;
+
+    const before = await readFile(path, "utf8");
+    let after = before.replace(/\.\.(?=\s*(?:\n|$))/g, ".");
+
+    const start = after.indexOf("## Workflow");
+    if (start !== -1) {
+      const next = after.indexOf("\n## ", start + 4);
+      const end = next === -1 ? after.length : next;
+      let section = after.slice(start, end);
+
+      // Older generated files duplicated or interleaved list counters.
+      section = section.replace(/^\s*\d+\.\s*\d+\.\s*$/gm, "");
+      section = section.replace(/(^|\s)(\d+)\.\s*\d+\.\s*/g, "$1$2. ");
+
+      let step = 0;
+      section = section.replace(/(^|\s)\d+\.\s+/g, (_match, prefix) => {
+        step += 1;
+        return `${prefix}${step}. `;
+      });
+      after = after.slice(0, start) + section + after.slice(end);
+    }
+
+    if (after !== before) {
+      await writeFile(path, after, "utf8");
+      changed.push(path);
     }
   }
 }
