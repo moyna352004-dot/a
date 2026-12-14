@@ -6,26 +6,21 @@ description: Implement secure sign-in, sessions, OAuth, and account lifecycle fl
 # Authentication and Sessions
 
 ## Inputs
-identity provider, app routes, redirect domains, roles.
+Identity provider, application routes, exact production and preview domains, redirect configuration, session model, user roles, and acceptance criteria.
 
 ## Workflow
-1. 1.
-2. Separate authentication from authorization.
-3. 2.
-4. Use official SDKs and current docs.
-5. 3.
-6. Validate exact redirect URIs and OAuth state.
-7. 4.
-8. Store sessions securely and rotate/revoke tokens appropriately.
-9. 5.
-10. Protect callbacks from CSRF and replay.
-11. 6.
-12. Enforce roles server-side.
-13. 7.
-14. Test sign-in, sign-out, refresh, expired sessions, and account deletion..
+1. Separate authentication (who the user is) from authorization (what the user may do).
+2. Use the provider's official SDK and current documentation; identify server-side and client-side responsibilities.
+3. Register exact redirect and callback URIs for each required environment; avoid broad wildcard redirects unless the provider explicitly supports and the threat model permits them.
+4. Validate OAuth state and PKCE where supported; validate issuer, audience, nonce, and token signature according to the protocol and provider.
+5. Store sessions in secure, HttpOnly, SameSite cookies where appropriate; protect refresh tokens and rotate or revoke credentials safely.
+6. Protect callbacks from CSRF, replay, open redirects, and account-linking confusion.
+7. Enforce roles and resource ownership on the server for every protected operation.
+8. Test sign-in, sign-out, refresh, expired/revoked sessions, denied consent, callback errors, multiple accounts, and account deletion.
+9. Log security-relevant outcomes without recording passwords, authorization codes, access tokens, or secrets.
 
 ## Output contract
-Auth flow diagram, configuration checklist, and regression tests.
+Provide an auth-flow diagram or sequence, provider configuration checklist, secure storage notes, regression tests, and unresolved risks.
 
 ## Quality and safety gate
-Never expose client secrets or trust a client-supplied role.
+Never expose client secrets or trust a client-supplied role. Do not weaken redirect validation to make an OAuth error disappear.
