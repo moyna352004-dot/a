@@ -1,22 +1,84 @@
 # Skills Index
 
-Each department file contains specialist workflows, execution guidance, and a quality gate. Use the relevant workflow rather than treating this index as a prompt to do everything.
+This library contains **60 department specialist skills** across five departments, plus **6 shared operating skills**. Each specialist is an independent portable `SKILL.md`.
 
-| Department | Specialist workflows |
-|---|---|
-| Web & Frontend | Creative direction; UX; responsive layout; design systems; typography; color; motion; scroll choreography; micro-interactions; 3D; accessibility; browser QA |
-| Video & Motion | Brief; concept; script; storyboard; source/rights check; FFmpeg; Remotion; MoviePy; captions; voice/audio; motion graphics; platform export and render QA |
-| Full-Stack | Requirements; architecture; frontend; backend; database; auth; API integration; tests; debugging; code review; security; CI/CD and deployment |
-| Design Systems | Brand discovery; color theory; palette; contrast; theme; typography; spacing; tokens; surfaces; hierarchy; consistency audit; handoff |
-| Knowledge Brain | Capture; Markdown; metadata; taxonomy; graph; Canvas; Obsidian Bases; retrieval; research synthesis; memory governance; project operations; cleanup |
+## Web & Frontend (12)
+1. [Creative direction](skills/web/creative-direction/SKILL.md)
+2. [UX structure](skills/web/ux-structure/SKILL.md)
+3. [Frontend design](skills/web/frontend-design/SKILL.md)
+4. [Responsive layout](skills/web/responsive-layout/SKILL.md)
+5. [Design-system implementation](skills/web/design-system-implementation/SKILL.md)
+6. [Typography](skills/web/typography/SKILL.md)
+7. [Motion design](skills/web/motion-design/SKILL.md)
+8. [Scroll choreography](skills/web/scroll-choreography/SKILL.md)
+9. [Micro-interactions](skills/web/micro-interactions/SKILL.md)
+10. [3D web](skills/web/3d-web/SKILL.md)
+11. [Accessibility](skills/web/accessibility/SKILL.md)
+12. [Browser QA](skills/web/browser-qa/SKILL.md)
 
-## Shared workflows
-- Research: establish the question, prioritize primary sources, check dates, cite evidence, separate fact from inference.
-- Planning: define outcome, scope, dependencies, risks, milestones, acceptance tests.
-- Routing: choose the smallest set of specialist skills that can complete the task.
-- Documentation: explain setup, usage, assumptions, decisions, and recovery steps.
-- Independent review: challenge assumptions, inspect edge cases, identify security/accessibility issues.
-- Release QA: run tests, verify build and routes, inspect responsive behavior, report exact status.
+## Video & Motion (12)
+1. [Creative brief](skills/video/creative-brief/SKILL.md)
+2. [Creative strategy](skills/video/creative-strategy/SKILL.md)
+3. [Script and storyboard](skills/video/script-storyboard/SKILL.md)
+4. [Source rights](skills/video/source-rights/SKILL.md)
+5. [FFmpeg](skills/video/ffmpeg/SKILL.md)
+6. [Remotion](skills/video/remotion/SKILL.md)
+7. [MoviePy](skills/video/moviepy/SKILL.md)
+8. [Editing pipeline](skills/video/editing-pipeline/SKILL.md)
+9. [Captions and audio](skills/video/captions-audio/SKILL.md)
+10. [Voiceover](skills/video/voiceover/SKILL.md)
+11. [Platform export](skills/video/platform-export/SKILL.md)
+12. [Render QA](skills/video/render-qa/SKILL.md)
 
-## Skill format
-Every new skill should include: purpose, when to use, inputs, steps, output contract, quality checklist, failure modes, safety/cost notes.
+## Full-Stack Engineering (12)
+1. [Requirements](skills/engineering/requirements/SKILL.md)
+2. [Architecture](skills/engineering/architecture/SKILL.md)
+3. [Frontend implementation](skills/engineering/frontend-implementation/SKILL.md)
+4. [Backend API](skills/engineering/backend-api/SKILL.md)
+5. [Database design](skills/engineering/database-design/SKILL.md)
+6. [Authentication](skills/engineering/authentication/SKILL.md)
+7. [API integration](skills/engineering/api-integration/SKILL.md)
+8. [Test-driven development](skills/engineering/tdd/SKILL.md)
+9. [Debugging](skills/engineering/debugging/SKILL.md)
+10. [Code review](skills/engineering/code-review/SKILL.md)
+11. [Security review](skills/engineering/security-review/SKILL.md)
+12. [CI/CD and deployment](skills/engineering/cicd-deployment/SKILL.md)
+
+## Color & Design Systems (12)
+1. [Brand discovery](skills/design/brand-discovery/SKILL.md)
+2. [Color system](skills/design/color-system/SKILL.md)
+3. [Palette generation](skills/design/palette-generation/SKILL.md)
+4. [Contrast and readability](skills/design/contrast/SKILL.md)
+5. [Theme system](skills/design/theme-system/SKILL.md)
+6. [Typography](skills/web/typography/SKILL.md)
+7. [Spacing and layout](skills/design/spacing-layout/SKILL.md)
+8. [Component tokens](skills/design/component-tokens/SKILL.md)
+9. [Gradients and surfaces](skills/design/gradients-surfaces/SKILL.md)
+10. [Visual hierarchy](skills/design/visual-hierarchy/SKILL.md)
+11. [Visual audit](skills/design/visual-audit/SKILL.md)
+12. [Design handoff](skills/design/design-handoff/SKILL.md)
+
+## Knowledge Brain (12)
+1. [Capture and ingestion](skills/knowledge/capture-ingestion/SKILL.md)
+2. [Markdown authoring](skills/knowledge/markdown-authoring/SKILL.md)
+3. [Metadata and taxonomy](skills/knowledge/metadata-taxonomy/SKILL.md)
+4. [Knowledge graph](skills/knowledge/knowledge-graph/SKILL.md)
+5. [Canvas mapping](skills/knowledge/canvas-mapping/SKILL.md)
+6. [Bases and structured views](skills/knowledge/bases-views/SKILL.md)
+7. [Semantic retrieval](skills/knowledge/semantic-retrieval/SKILL.md)
+8. [Research synthesis](skills/knowledge/research-synthesis/SKILL.md)
+9. [Memory governance](skills/knowledge/memory-governance/SKILL.md)
+10. [Project operations](skills/knowledge/project-operations/SKILL.md)
+11. [Vault hygiene](skills/knowledge/vault-hygiene/SKILL.md)
+12. [Knowledge management](skills/knowledge/knowledge-management/SKILL.md)
+
+## Shared workflows (6)
+1. [Evidence research](skills/shared/research/SKILL.md)
+2. [Task planning](skills/shared/task-planning/SKILL.md)
+3. [Documentation](skills/shared/documentation/SKILL.md)
+4. [Independent review](skills/shared/independent-review/SKILL.md)
+5. [Release QA](skills/shared/release-qa/SKILL.md)
+6. [Cost and license audit](skills/shared/cost-license-audit/SKILL.md)
+
+## Usage
+Read [AGENTS.md](AGENTS.md), [Master Brain](MASTER_BRAIN.md), and [Task Router](docs/ROUTER.md). Load only the relevant specialists. See [Usage](docs/USAGE.md) and [Installation](docs/INSTALLATION.md).
