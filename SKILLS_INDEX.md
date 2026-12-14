@@ -1,6 +1,6 @@
 # Skills Index
 
-This library contains **60 department specialist skills** across five departments, plus **6 shared operating skills**. Each specialist is an independent portable `SKILL.md`.
+This library contains **61 department specialist skills** across five departments, plus **6 shared operating skills**. Each specialist is an independent portable `SKILL.md`.
 
 ## Web & Frontend (12)
 1. [Creative direction](skills/web/creative-direction/SKILL.md)
@@ -30,7 +30,7 @@ This library contains **60 department specialist skills** across five department
 11. [Platform export](skills/video/platform-export/SKILL.md)
 12. [Render QA](skills/video/render-qa/SKILL.md)
 
-## Full-Stack Engineering (12)
+## Full-Stack Engineering (13)
 1. [Requirements](skills/engineering/requirements/SKILL.md)
 2. [Architecture](skills/engineering/architecture/SKILL.md)
 3. [Frontend implementation](skills/engineering/frontend-implementation/SKILL.md)
@@ -43,6 +43,7 @@ This library contains **60 department specialist skills** across five department
 10. [Code review](skills/engineering/code-review/SKILL.md)
 11. [Security review](skills/engineering/security-review/SKILL.md)
 12. [CI/CD and deployment](skills/engineering/cicd-deployment/SKILL.md)
+13. [Full-stack engineering](skills/engineering/fullstack/SKILL.md)
 
 ## Color & Design Systems (12)
 1. [Brand discovery](skills/design/brand-discovery/SKILL.md)
@@ -81,4 +82,4 @@ This library contains **60 department specialist skills** across five department
 6. [Cost and license audit](skills/shared/cost-license-audit/SKILL.md)
 
 ## Usage
-Read [AGENTS.md](AGENTS.md), [Master Brain](MASTER_BRAIN.md), and [Task Router](docs/ROUTER.md). Load only the relevant specialists. See [Usage](docs/USAGE.md) and [Installation](docs/INSTALLATION.md).
+Read [AGENTS.md](AGENTS.md), [Master Brain](MASTER_BRAIN.md), and [Task Router](docs/ROUTER.md). Load only the relevant specialists. See [Usage](docs/USAGE.md), [Installation](docs/INSTALLATION.md), [Free-First Toolchain](docs/FREE_TOOLCHAIN.md), and [Skill QA Plan](docs/SKILL_QA_PLAN.md).
