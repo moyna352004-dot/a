@@ -5,20 +5,14 @@ description: Review application code, APIs, authentication, uploads, and integra
 
 # Security Review
 
-## Review checklist
-- Authentication and authorization are distinct; enforce least privilege server-side.
-- Check IDOR/BOLA, insecure direct object access, tenant boundaries, and row-level security.
-- Validate and normalize inputs; defend against injection and unsafe deserialization.
-- For URL fetchers, defend against SSRF, private IP ranges, DNS rebinding, redirects, and protocol confusion.
-- For uploads, enforce size/type limits, inspect actual content, randomize storage names, and isolate processing.
-- Protect OAuth state, exact redirect URIs, token storage, refresh, revocation, and callback errors.
-- Keep secrets out of client bundles, logs, commits, screenshots, and error messages.
-- Apply rate limits, abuse controls, timeouts, retries, and idempotency to sensitive operations.
-- Check dependency provenance, maintenance, license, and known vulnerabilities.
-- Ensure logs and analytics minimize personal data.
+## Inputs
+Repository/diff, threat boundaries, auth model, uploads, external integrations, and target environment.
 
-## Method
-Prioritize by exploitability and impact. Cite the exact code path and propose a minimal fix. Do not run destructive tests against production or access data beyond authorization.
+## Workflow
+1. Review authentication and server-side authorization separately. 2. Check IDOR/BOLA and tenant boundaries. 3. Validate inputs and defend against injection. 4. For URL fetchers, inspect SSRF, redirects, private IPs, and DNS rebinding. 5. For uploads, enforce size/type limits and isolate processing. 6. Review OAuth state, redirect URIs, token storage, and revocation. 7. Search for secret leakage. 8. Review rate limits, timeouts, retries, and dependency provenance. 9. Prioritize findings by impact and exploitability.
 
-## Output
-Findings ranked Critical/High/Medium/Low, evidence, impact, remediation, and retest status. A review is not a penetration test unless authorized testing actually occurred.
+## Output contract
+Findings ranked Critical/High/Medium/Low with code evidence, impact, remediation, and retest status.
+
+## Quality and safety gate
+Do not run destructive tests against production or access data beyond authorization. A review is not a penetration test unless authorized testing actually occurred.
