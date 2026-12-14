@@ -1,21 +1,18 @@
 ---
 name: knowledge-management
-description: Build and maintain a portable Markdown knowledge base for projects, research, decisions, and personal workflows.
+description: Build and maintain a portable Markdown knowledge base for projects, research, decisions, and workflows.
 ---
 
 # Knowledge Management
 
-## Workflow
-1. Identify what needs to be remembered, why, who may access it, and how long it remains useful.
-2. Capture source, date, context, confidence, and owner for important facts.
-3. Keep notes in portable Markdown; use a small folder taxonomy and stable links.
-4. Separate facts, interpretations, decisions, and open questions.
-5. Use tags sparingly; prefer meaningful links and indexes over deep folder nesting.
-6. Create project notes with status, goals, decisions, blockers, and next action.
-7. Make retrieval source-aware: return the note and the exact supporting passage.
-8. Review stale or conflicting facts and preserve history rather than silently rewriting decisions.
-9. Exclude passwords, API keys, financial identifiers, sensitive health details, and private third-party data unless a secure system explicitly requires and protects them.
-10. Respect requests not to retain or repeat information.
+## Inputs
+Vault purpose, source material, privacy constraints, note types, and retrieval needs.
 
-## Output
-Folder map, note templates, index, retrieval conventions, backup/export guidance, and privacy rules.
+## Workflow
+1. Capture sources, dates, decisions, and provenance. 2. Use a small folder taxonomy and consistent metadata. 3. Keep notes portable in Markdown. 4. Separate facts, interpretations, decisions, and open questions. 5. Use meaningful links and tags sparingly. 6. Retrieve exact supporting passages. 7. Mark stale or conflicting facts. 8. Exclude credentials and sensitive data. 9. Respect requests not to retain or repeat information.
+
+## Output contract
+Navigable Markdown structure, index, metadata conventions, retrieval rules, and backup/export guidance.
+
+## Quality and safety gate
+Do not invent remembered facts. Never promise deletion if the system cannot perform it.
