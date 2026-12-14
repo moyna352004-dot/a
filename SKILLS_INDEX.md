@@ -50,7 +50,7 @@ This library contains **60 department specialist skills** across five department
 3. [Palette generation](skills/design/palette-generation/SKILL.md)
 4. [Contrast and readability](skills/design/contrast/SKILL.md)
 5. [Theme system](skills/design/theme-system/SKILL.md)
-6. [Typography](skills/web/typography/SKILL.md)
+6. [Typography system](skills/design/typography-system/SKILL.md)
 7. [Spacing and layout](skills/design/spacing-layout/SKILL.md)
 8. [Component tokens](skills/design/component-tokens/SKILL.md)
 9. [Gradients and surfaces](skills/design/gradients-surfaces/SKILL.md)
