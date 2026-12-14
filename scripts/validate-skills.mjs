@@ -50,7 +50,7 @@ for (const skill of skills) {
   }
 }
 
-if (skills.length !== 66) errors.push(`Expected 66 SKILL.md files (60 specialist + 6 shared), found ${skills.length}`);
+if (skills.length !== 67) errors.push(`Expected 67 SKILL.md files (61 specialist + 6 shared), found ${skills.length}`);
 
 const index = await readFile(indexPath, "utf8");
 const indexedPaths = [...index.matchAll(/\]\((skills\/[^)]+\/SKILL\.md)\)/g)].map(match => match[1]);
