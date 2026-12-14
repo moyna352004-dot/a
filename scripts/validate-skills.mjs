@@ -1,5 +1,6 @@
 import { readdir, readFile } from "node:fs/promises";
-import { join, relative } from "node:path";
+import { join, relative, resolve, dirname } from "node:path";
+import { stat } from "node:fs/promises";
 
 const root = process.cwd();
 const skillRoot = join(root, "skills");
@@ -60,6 +61,35 @@ for (const path of indexedPaths) {
 for (const skill of skills) {
   const indexed = indexedPaths.includes(skill.path);
   if (!indexed) errors.push(`SKILLS_INDEX.md: skill missing from index ${skill.path}`);
+}
+
+// Validate relative Markdown links across the repository so documentation cannot silently drift.
+const markdownFiles = [];
+async function walkMarkdown(dir) {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    if (entry.name === ".git" || entry.name === "node_modules") continue;
+    const path = join(dir, entry.name);
+    if (entry.isDirectory()) await walkMarkdown(path);
+    else if (entry.isFile() && entry.name.endsWith(".md")) markdownFiles.push(path);
+  }
+}
+await walkMarkdown(root);
+
+for (const file of markdownFiles) {
+  const content = await readFile(file, "utf8");
+  const links = [...content.matchAll(/\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g)];
+  for (const match of links) {
+    const rawTarget = match[1];
+    if (/^(?:https?:|mailto:|tel:|#)/i.test(rawTarget)) continue;
+    const target = decodeURIComponent(rawTarget.split("#")[0].split("?")[0]);
+    if (!target) continue;
+    const resolved = resolve(dirname(file), target);
+    try {
+      await stat(resolved);
+    } catch {
+      errors.push(`${relative(root, file)}: broken relative Markdown link "${rawTarget}"`);
+    }
+  }
 }
 
 if (errors.length) {
