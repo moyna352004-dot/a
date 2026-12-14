@@ -46,3 +46,12 @@ jobs:
         run: node scripts/normalize-skill-format.mjs
       - name: Validate skill files
         run: node scripts/validate-skills.mjs
+      - name: Generate 50 challenge specifications per skill
+        run: node scripts/generate-skill-benchmarks.mjs
+      - name: Upload challenge pack
+        uses: actions/upload-artifact@v4
+        with:
+          name: super-brain-skill-challenges
+          path: qa/generated/
+          if-no-files-found: error
+          retention-days: 30
