@@ -1,0 +1,612 @@
+{
+  "title": "Skill execution status register",
+  "skill_count": 67,
+  "challenge_specs": 3350,
+  "real_executions_evidenced": 0,
+  "mastered_skills": 0,
+  "skills": [
+    {
+      "skill": "design/brand-discovery",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/color-system",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/component-tokens",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/contrast",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/design-handoff",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/gradients-surfaces",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/palette-generation",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/spacing-layout",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/theme-system",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/typography-system",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/visual-audit",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "design/visual-hierarchy",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/api-integration",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/architecture",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/authentication",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/backend-api",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/cicd-deployment",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/code-review",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/database-design",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/debugging",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/frontend-implementation",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/fullstack",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/requirements",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "engineering/security-review",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/tdd",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/bases-views",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/canvas-mapping",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/capture-ingestion",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/knowledge-graph",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/knowledge-management",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/markdown-authoring",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/memory-governance",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/metadata-taxonomy",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/project-operations",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/research-synthesis",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/semantic-retrieval",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "knowledge/vault-hygiene",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "shared/cost-license-audit",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "shared/documentation",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "shared/independent-review",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "shared/release-qa",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "shared/research",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "shared/task-planning",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/captions-audio",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/creative-brief",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/creative-strategy",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/editing-pipeline",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/ffmpeg",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/moviepy",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/platform-export",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/remotion",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/render-qa",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/script-storyboard",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/source-rights",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/voiceover",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "video/3d-web",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/accessibility",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/browser-qa",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/creative-direction",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/design-system-implementation",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/frontend-design",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/micro-interactions",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/motion-design",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/responsive-layout",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/scroll-choreography",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/typography",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    },
+    {
+      "skill": "web/ux-structure",
+      "challenge_specs": 50,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "status": "NOT_RUN"
+    }
+  ]
+}
