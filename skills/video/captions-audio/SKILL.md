@@ -3,17 +3,16 @@ name: captions-audio
 description: Produce accurate multilingual subtitles and clear audio mixes for video projects.
 ---
 
-# Captions and Audio
+# Captions Audio
+
+## Inputs
+Spoken languages, dialects, speaker count, script, source audio, and delivery format.
 
 ## Workflow
-1. Identify spoken languages, dialects, speaker count, names, and terminology.
-2. Use an approved transcription path; disclose whether processing is local or cloud-based.
-3. Preserve original-language wording unless translation is requested. Never silently translate or normalize names.
-4. Review transcript against audio; automatic speech recognition is a draft, not proof.
-5. Create timed captions with readable line lengths, safe margins, and adequate display duration.
-6. Check spelling, punctuation, speaker labels, and synchronization.
-7. Mix dialogue clearly above music/effects; check peaks and clipping. Use only licensed or authorized audio.
-8. Inspect captions and audio in the rendered export, not only the subtitle file.
+1. Identify languages, dialects, speakers, names, and terminology. 2. Use an approved local or cloud transcription path and disclose which. 3. Preserve original wording unless translation is requested. 4. Review transcript against audio. 5. Create timed captions with readable lines and safe margins. 6. Check spelling, speaker labels, and synchronization. 7. Mix dialogue clearly above music/effects and check clipping. 8. Inspect captions and audio in the rendered export.
 
-## Output
-SRT/VTT or burned-in caption plan, language notes, audio settings, and verification report.
+## Output contract
+SRT/VTT or caption plan, language notes, audio settings, and verification report.
+
+## Quality and safety gate
+Automatic speech recognition is a draft, not proof. Use only licensed or authorized audio.
