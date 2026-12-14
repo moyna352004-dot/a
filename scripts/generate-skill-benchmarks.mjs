@@ -77,7 +77,8 @@ for (const skill of skills) {
       attempt: i + 1,
       level,
       context,
-      task: "For the " + skill.name + " skill, in the context of " + context + ": " + taskType + " " + constraint + " Make the task specific to the skill description, include a concrete input/example, a requested artifact, and measurable acceptance criteria. This is challenge " + (i + 1) + " of " + CASES_PER_SKILL + ".",
+      skill_focus: skill.description,
+      task: "Apply this capability: " + skill.description + " For the " + skill.name + " skill, in the context of " + context + ": " + taskType + " " + constraint + " Use a concrete input/example relevant to the capability, produce the requested artifact, and define measurable acceptance checks. This is challenge " + (i + 1) + " of " + CASES_PER_SKILL + ".",
       acceptance_criteria: acceptance,
       execution_status: "NOT_RUN",
       evidence: null
@@ -86,12 +87,17 @@ for (const skill of skills) {
 }
 
 await mkdir(outDir, { recursive: true });
+const uniqueTaskCount = new Set(cases.map(item => item.task)).size;
+if (uniqueTaskCount !== cases.length) throw new Error("Challenge tasks are not unique");
+const levelCounts = Object.fromEntries(["foundation", "applied", "advanced"].map(level => [level, cases.filter(item => item.level === level).length]));
 const manifest = {
   title: "Super Brain Skill Benchmark Challenge Pack",
   generated_at: new Date().toISOString(),
   skill_count: skills.length,
   cases_per_skill: CASES_PER_SKILL,
   total_cases: cases.length,
+  unique_task_count: uniqueTaskCount,
+  level_counts: levelCounts,
   important_note: "These are distinct challenge specifications, not completed practice runs. Every case begins NOT_RUN and needs execution evidence before it can pass.",
   skills: skills.map(skill => ({ name: skill.name, path: skill.path, case_count: CASES_PER_SKILL })),
   cases
@@ -103,6 +109,9 @@ await writeFile(join(outDir, "README.md"), [
   "- Skills: " + skills.length,
   "- Distinct challenge specifications per skill: " + CASES_PER_SKILL,
   "- Total challenge specifications: " + cases.length,
+  "- Unique task prompts: " + uniqueTaskCount,
+  "- Levels: foundation " + levelCounts.foundation + ", applied " + levelCounts.applied + ", advanced " + levelCounts.advanced,
+  "- Every prompt includes the skill capability description to improve domain relevance.",
   "- Initial execution status: NOT_RUN for every case.",
   "",
   "These are test specifications, not evidence of practice or mastery. Record agent/model, date, input, output artifact, checks, and evidence for every execution.",
