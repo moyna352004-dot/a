@@ -12,7 +12,9 @@
       "passed": 3,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/color-system",
@@ -21,7 +23,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/component-tokens",
@@ -30,7 +34,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/contrast",
@@ -39,7 +45,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/design-handoff",
@@ -48,7 +56,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/gradients-surfaces",
@@ -57,7 +67,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/palette-generation",
@@ -66,7 +78,9 @@
       "passed": 2,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/spacing-layout",
@@ -75,7 +89,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/theme-system",
@@ -84,7 +100,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/typography-system",
@@ -93,7 +111,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/visual-audit",
@@ -102,7 +122,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "design/visual-hierarchy",
@@ -111,7 +133,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/api-integration",
@@ -120,7 +144,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 1,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/architecture",
@@ -129,7 +155,9 @@
       "passed": 2,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/authentication",
@@ -138,7 +166,9 @@
       "passed": 2,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/backend-api",
@@ -147,7 +177,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/cicd-deployment",
@@ -156,7 +188,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/code-review",
@@ -165,7 +199,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/database-design",
@@ -174,7 +210,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/debugging",
@@ -183,7 +221,9 @@
       "passed": 3,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/frontend-implementation",
@@ -192,7 +232,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 1,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/fullstack",
@@ -201,7 +243,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 1,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/requirements",
@@ -210,7 +254,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/security-review",
@@ -219,7 +265,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "engineering/tdd",
@@ -228,7 +276,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/bases-views",
@@ -237,7 +287,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/canvas-mapping",
@@ -246,7 +298,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/capture-ingestion",
@@ -255,7 +309,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/knowledge-graph",
@@ -264,7 +320,9 @@
       "passed": 2,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/knowledge-management",
@@ -273,7 +331,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/markdown-authoring",
@@ -282,7 +342,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/memory-governance",
@@ -291,7 +353,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/metadata-taxonomy",
@@ -300,7 +364,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/project-operations",
@@ -309,7 +375,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/research-synthesis",
@@ -318,7 +386,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/semantic-retrieval",
@@ -327,7 +397,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "knowledge/vault-hygiene",
@@ -336,7 +408,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "shared/cost-license-audit",
@@ -345,7 +419,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "shared/documentation",
@@ -354,7 +430,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "shared/independent-review",
@@ -363,7 +441,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "shared/release-qa",
@@ -372,7 +452,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 1,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "shared/research",
@@ -381,7 +463,9 @@
       "passed": 2,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "shared/task-planning",
@@ -390,7 +474,9 @@
       "passed": 3,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/captions-audio",
@@ -399,7 +485,9 @@
       "passed": 0,
       "failed": 0,
       "blocked": 1,
-      "status": "BLOCKED"
+      "status": "BLOCKED",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/creative-brief",
@@ -408,7 +496,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/creative-strategy",
@@ -417,7 +507,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/editing-pipeline",
@@ -426,7 +518,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 1,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/ffmpeg",
@@ -435,7 +529,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/moviepy",
@@ -444,7 +540,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/platform-export",
@@ -453,7 +551,9 @@
       "passed": 2,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/remotion",
@@ -462,7 +562,9 @@
       "passed": 0,
       "failed": 0,
       "blocked": 1,
-      "status": "BLOCKED"
+      "status": "BLOCKED",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/render-qa",
@@ -471,7 +573,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/script-storyboard",
@@ -480,7 +584,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/source-rights",
@@ -489,7 +595,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "video/voiceover",
@@ -498,7 +606,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/3d-web",
@@ -507,7 +617,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/accessibility",
@@ -516,7 +628,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 1,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/browser-qa",
@@ -525,7 +639,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 1,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/creative-direction",
@@ -534,7 +650,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/design-system-implementation",
@@ -543,7 +661,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/frontend-design",
@@ -552,7 +672,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/micro-interactions",
@@ -561,7 +683,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/motion-design",
@@ -570,7 +694,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/responsive-layout",
@@ -579,7 +705,9 @@
       "passed": 2,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/scroll-choreography",
@@ -588,7 +716,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 1,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/typography",
@@ -597,7 +727,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     },
     {
       "skill": "web/ux-structure",
@@ -606,7 +738,9 @@
       "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "IN_PROGRESS"
+      "status": "IN_PROGRESS",
+      "challenge_linked_passed": 0,
+      "advanced_challenge_passed": 0
     }
   ],
   "total_passed": 78,
@@ -615,5 +749,6 @@
   "last_execution_batch": "qa/execution-batches/2026-12-15-batch-010.md",
   "mastery_pass_threshold_per_skill": 35,
   "mastery_challenge_pool_per_skill": 50,
-  "challenge_linked_agent_passes": 0
+  "challenge_linked_agent_passes": 0,
+  "advanced_challenge_passes": 0
 }
