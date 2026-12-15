@@ -1,0 +1,35 @@
+# Benchmark-to-skill alignment audit
+
+**Date:** 2026-12-15  
+**Branch:** `main`
+
+## Automated coverage check
+
+- Skill files discovered from the repository tree: 67.
+- Skill-specific benchmark mappings in `scripts/generate-skill-benchmarks.mjs`: 67.
+- Missing mappings: 0.
+- The generator throws if a skill has no skill-specific acceptance checks.
+- Each of the 3,350 generated challenges includes the mapped checks in both its task prompt and acceptance criteria, in addition to the shared criteria.
+
+## Manual spot-check
+
+The following ten skill instructions were read directly and compared with their benchmark-specific checks:
+
+| Skill | Alignment observed |
+|---|---|
+| `design/brand-discovery` | Audience/job, promise/proof, personality, voice and visual boundaries, evidence-aware positioning. |
+| `design/contrast` | Contrast ratios, WCAG context, smallest adjustment, focus/disabled states, rendered retest. |
+| `engineering/api-integration` | Current provider docs, minimum scopes, server-side credentials, webhook signatures, rate limits, idempotency, revocation. |
+| `engineering/security-review` | Authorization, IDOR/BOLA, injection, SSRF, uploads, OAuth, secret leakage, impact-ranked findings. |
+| `knowledge/capture-ingestion` | Source owner, capture/publication dates, source links, uncertainty/sensitivity, privacy-safe routing. |
+| `knowledge/semantic-retrieval` | Exact terms then concepts, contextual retrieval, authority/recency ranking, conflict handling, source citations. |
+| `video/captions-audio` | Multilingual transcript provenance, caption timing, final-export sync, audio quality, required listening review. |
+| `video/render-qa` | Container/codec probing, full decode/playback, audio/caption checks, timecoded defects, retest evidence. |
+| `web/accessibility` | Semantic structure, keyboard/focus, contrast, 320px reflow, zoom, reduced motion, manual assistive-technology limits. |
+| `shared/independent-review` | Success criteria, assumptions, edge cases, privacy/security/accessibility/cost, independent evidence-based findings. |
+
+All ten sampled checks were materially aligned with the corresponding skill's inputs, workflow, output contract, or quality gate.
+
+## Limits
+
+This was a targeted spot-check, not a line-by-line human review of all 67 skill documents. Automated mapping coverage proves that every skill has checks, not that every check is perfectly worded or that any skill has been executed. The benchmark pack remains specifications only until actual evidence records are created and validated.
