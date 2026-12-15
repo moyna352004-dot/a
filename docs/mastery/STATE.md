@@ -151,3 +151,13 @@ Continue improving remaining skill definitions and add deterministic fixture tes
 
 ## Next
 Continue auditing and improving the remaining skill files in batches; add fixture tests only for real deterministic fixtures. Keep model execution unconfigured until provider authorization and secure credentials are available. Resolve human audio review and Remotion runtime/license blockers when possible.
+
+## Revised mastery target and evidence separation (2026-12-15)
+
+- Decision: retain 50 challenge specifications per skill as a selection pool, but require 35 distinct challenge-linked agent PASS outcomes per skill for practical mastery (67 × 35 = 2,345).
+- At least five of the 35 PASS outcomes must be advanced-level final-exam challenges. Mastery also requires no unresolved FAIL/BLOCKED state or critical issue.
+- The historical aggregate ledger still shows 88 attempts / 78 PASS / 0 FAIL / 10 BLOCKED. Those legacy PASS counts are not yet mapped to generated challenge IDs and do not automatically count toward the new challenge-linked mastery target.
+- Added per-skill `challenge_linked_passed` and `advanced_challenge_passed` fields; both currently remain zero for all 67 skills. Aggregate challenge-linked PASS=0, advanced PASS=0, mastered skills=0.
+- The skill validator now requires 35 challenge-linked PASS plus five advanced PASS, rather than using legacy aggregate PASS counts, before a skill can be labelled MASTERED.
+- Added round-robin `--spread` planning so the first 67 selected challenges can cover all 67 skill paths before repeating a skill. This is ordering only; execution remains sequential.
+- Provider-backed agent execution is still not configured or authorized. Do not count fixtures, generated prompts, or legacy unlinked records toward the new challenge-linked mastery target.
