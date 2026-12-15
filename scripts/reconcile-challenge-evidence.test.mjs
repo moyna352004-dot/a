@@ -98,3 +98,34 @@ test("preserves one verified agent PASS when a later retry is BLOCKED", async ()
     spawnSync(process.execPath, [reconciler], { cwd: root, encoding: "utf8" });
   }
 });
+
+
+test("rejects evidence whose acceptance criteria differ from its challenge", async () => {
+  const { readFile, mkdtemp, writeFile, rm } = await import("node:fs/promises");
+  const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+  const challenge = manifest.cases[0];
+  const dir = await mkdtemp(join(evidenceRoot, ".reconcile-mismatch-test-"));
+  try {
+    await writeFile(join(dir, "mismatch.json"), JSON.stringify({
+      case_id: "SB-TST-9101",
+      challenge_id: challenge.id,
+      execution_type: "automated_fixture_test",
+      skill_path: challenge.skill_path,
+      skill_revision: "0000000000000000000000000000000000000000",
+      timestamp_utc: "2026-12-15T00:00:00Z",
+      input: { task: challenge.task },
+      output: { outcome: "mismatch" },
+      acceptance_criteria: ["A deliberately incorrect criterion."],
+      result: "FAIL",
+      reason: "Negative reconciliation test.",
+      environment: { platform: "CI", runtime: "Node.js", runtime_version: "22" },
+      artifact_refs: ["qa/evidence/README.md"]
+    }));
+    const run = spawnSync(process.execPath, [reconciler], { cwd: root, encoding: "utf8" });
+    assert.equal(run.status, 1);
+    assert.match(run.stderr, /acceptance_criteria do not match challenge/);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+    spawnSync(process.execPath, [reconciler], { cwd: root, encoding: "utf8" });
+  }
+});
