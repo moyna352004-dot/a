@@ -55,8 +55,9 @@ for (const file of files) {
       fail(file, "each record must be a JSON object");
       continue;
     }
-    const required = ["case_id","execution_type","skill_path","skill_revision","timestamp_utc","input","output","acceptance_criteria","result","reason","environment","artifact_refs"];
+    const required = ["case_id","challenge_id","execution_type","skill_path","skill_revision","timestamp_utc","input","output","acceptance_criteria","result","reason","environment","artifact_refs"];
     for (const key of required) if (!(key in record)) fail(file, "missing required field " + key);
+    if (typeof record.challenge_id !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]{2}$/.test(record.challenge_id)) fail(file, "invalid challenge_id");
     if (typeof record.case_id !== "string" || !/^SB-[A-Z0-9]{2,12}-[0-9]{2,6}$/.test(record.case_id)) fail(file, "invalid case_id");
     else if (seen.has(record.case_id)) fail(file, "duplicate case_id " + record.case_id + " (also in " + seen.get(record.case_id) + ")");
     else seen.set(record.case_id, relative(root, file));
