@@ -36,3 +36,14 @@ python -m pytest -q qa/fixtures/fullstack/test_browser_bridge.py
 ```
 
 This exercises a real headless Chromium page against the local FastAPI TestClient through a Playwright route bridge. It verifies the visible task form, saved status, persistence, and tenant boundary. The bridge is a controlled test adapter; it is not a deployed network integration or proof of production browser/API connectivity.
+
+
+## Synthetic FFmpeg render
+
+CI installs FFmpeg and runs:
+
+```sh
+bash qa/fixtures/generate-demo-video.sh qa/generated/fixture-results/demo-video
+```
+
+The script creates a generated test pattern with a tone, scales/encodes a portrait export, probes metadata, and decodes the final file. This verifies an automated synthetic render path only; it does not establish editorial quality, source-rights clearance for real media, or human audio intelligibility.
