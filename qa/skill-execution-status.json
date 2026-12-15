@@ -222,7 +222,7 @@
       "status": "IN_PROGRESS"
     },
     {
-      "skill": "knowledge/tdd",
+      "skill": "engineering/tdd",
       "challenge_specs": 50,
       "executed": 0,
       "passed": 0,
@@ -501,7 +501,7 @@
       "status": "NOT_RUN"
     },
     {
-      "skill": "video/3d-web",
+      "skill": "web/3d-web",
       "challenge_specs": 50,
       "executed": 0,
       "passed": 0,
