@@ -2,75 +2,75 @@
 
 This register is the honest execution ledger. The CI benchmark generator has produced a 50-case challenge pool per skill (3,350 total); practical mastery requires 35 distinct evidence-backed PASS executions per skill. Generation is not execution.
 
-| Skill | Specs generated | Real executions | PASS | FAIL | BLOCKED | Status |
-|---|---:|---:|---:|---:|---:|---|
-| `design/brand-discovery` | 50 | 3 | 3 | 0 | 0 | IN_PROGRESS |
-| `design/color-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/component-tokens` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/contrast` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/design-handoff` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/gradients-surfaces` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/palette-generation` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
-| `design/spacing-layout` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/theme-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/typography-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/visual-audit` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/visual-hierarchy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/api-integration` | 50 | 2 | 1 | 0 | 1 | IN_PROGRESS |
-| `engineering/architecture` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
-| `engineering/authentication` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
-| `engineering/backend-api` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/cicd-deployment` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/code-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/database-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/debugging` | 50 | 3 | 3 | 0 | 0 | IN_PROGRESS |
-| `engineering/frontend-implementation` | 50 | 2 | 1 | 0 | 1 | IN_PROGRESS |
-| `engineering/fullstack` | 50 | 2 | 1 | 0 | 1 | IN_PROGRESS |
-| `engineering/requirements` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/security-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/tdd` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/bases-views` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/canvas-mapping` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/capture-ingestion` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/knowledge-graph` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
-| `knowledge/knowledge-management` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/markdown-authoring` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/memory-governance` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/metadata-taxonomy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/project-operations` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/research-synthesis` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/semantic-retrieval` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/vault-hygiene` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `shared/cost-license-audit` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `shared/documentation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `shared/independent-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `shared/release-qa` | 50 | 2 | 1 | 0 | 1 | IN_PROGRESS |
-| `shared/research` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
-| `shared/task-planning` | 50 | 3 | 3 | 0 | 0 | IN_PROGRESS |
-| `video/captions-audio` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
-| `video/creative-brief` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/creative-strategy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/editing-pipeline` | 50 | 2 | 1 | 0 | 1 | IN_PROGRESS |
-| `video/ffmpeg` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/moviepy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/platform-export` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
-| `video/remotion` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
-| `video/render-qa` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/script-storyboard` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/source-rights` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/voiceover` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/3d-web` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/accessibility` | 50 | 2 | 1 | 0 | 1 | IN_PROGRESS |
-| `web/browser-qa` | 50 | 2 | 1 | 0 | 1 | IN_PROGRESS |
-| `web/creative-direction` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/design-system-implementation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/frontend-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/micro-interactions` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/motion-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/responsive-layout` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
-| `web/scroll-choreography` | 50 | 2 | 1 | 0 | 1 | IN_PROGRESS |
-| `web/typography` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/ux-structure` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| Skill | Specs generated | Real executions | PASS | FAIL | BLOCKED | Challenge-linked PASS | Advanced PASS | Status |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| `design/brand-discovery` | 50 | 3 | 3 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/color-system` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/component-tokens` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/contrast` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/design-handoff` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/gradients-surfaces` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/palette-generation` | 50 | 2 | 2 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/spacing-layout` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/theme-system` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/typography-system` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/visual-audit` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `design/visual-hierarchy` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/api-integration` | 50 | 2 | 1 | 0 | 1 | 0 | 0 | IN_PROGRESS |
+| `engineering/architecture` | 50 | 2 | 2 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/authentication` | 50 | 2 | 2 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/backend-api` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/cicd-deployment` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/code-review` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/database-design` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/debugging` | 50 | 3 | 3 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/frontend-implementation` | 50 | 2 | 1 | 0 | 1 | 0 | 0 | IN_PROGRESS |
+| `engineering/fullstack` | 50 | 2 | 1 | 0 | 1 | 0 | 0 | IN_PROGRESS |
+| `engineering/requirements` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/security-review` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `engineering/tdd` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/bases-views` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/canvas-mapping` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/capture-ingestion` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/knowledge-graph` | 50 | 2 | 2 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/knowledge-management` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/markdown-authoring` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/memory-governance` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/metadata-taxonomy` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/project-operations` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/research-synthesis` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/semantic-retrieval` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `knowledge/vault-hygiene` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `shared/cost-license-audit` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `shared/documentation` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `shared/independent-review` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `shared/release-qa` | 50 | 2 | 1 | 0 | 1 | 0 | 0 | IN_PROGRESS |
+| `shared/research` | 50 | 2 | 2 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `shared/task-planning` | 50 | 3 | 3 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `video/captions-audio` | 50 | 1 | 0 | 0 | 1 | 0 | 0 | BLOCKED |
+| `video/creative-brief` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `video/creative-strategy` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `video/editing-pipeline` | 50 | 2 | 1 | 0 | 1 | 0 | 0 | IN_PROGRESS |
+| `video/ffmpeg` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `video/moviepy` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `video/platform-export` | 50 | 2 | 2 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `video/remotion` | 50 | 1 | 0 | 0 | 1 | 0 | 0 | BLOCKED |
+| `video/render-qa` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `video/script-storyboard` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `video/source-rights` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `video/voiceover` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `web/3d-web` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `web/accessibility` | 50 | 2 | 1 | 0 | 1 | 0 | 0 | IN_PROGRESS |
+| `web/browser-qa` | 50 | 2 | 1 | 0 | 1 | 0 | 0 | IN_PROGRESS |
+| `web/creative-direction` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `web/design-system-implementation` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `web/frontend-design` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `web/micro-interactions` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `web/motion-design` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `web/responsive-layout` | 50 | 2 | 2 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `web/scroll-choreography` | 50 | 2 | 1 | 0 | 1 | 0 | 0 | IN_PROGRESS |
+| `web/typography` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
+| `web/ux-structure` | 50 | 1 | 1 | 0 | 0 | 0 | 0 | IN_PROGRESS |
 
 ## Current totals
 - Skills: 67
