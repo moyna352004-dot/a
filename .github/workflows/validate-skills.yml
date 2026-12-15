@@ -81,6 +81,12 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Run browser-to-API bridge fixture
         run: python -m pytest -q qa/fixtures/fullstack/test_browser_bridge.py | tee qa/generated/fixture-results/browser-tests.txt
+      - name: Install FFmpeg fixture tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Run deterministic FFmpeg render fixture
+        run: bash qa/fixtures/generate-demo-video.sh qa/generated/fixture-results/demo-video | tee qa/generated/fixture-results/ffmpeg-render.txt
       - name: Test resumable runner safe default
         run: node --test scripts/run-skill-benchmarks.test.mjs
       - name: Test challenge evidence reconciliation
