@@ -1,6 +1,6 @@
 # Skill Execution Status Register
 
-This register is the honest execution ledger. The CI benchmark generator has produced 50 distinct challenge specifications per skill (3,350 total). Generation is not execution.
+This register is the honest execution ledger. The CI benchmark generator has produced a 50-case challenge pool per skill (3,350 total); practical mastery requires 35 distinct evidence-backed PASS executions per skill. Generation is not execution.
 
 | Skill | Specs generated | Real executions | PASS | FAIL | BLOCKED | Status |
 |---|---:|---:|---:|---:|---:|---|
