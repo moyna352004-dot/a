@@ -33,3 +33,21 @@ All ten sampled checks were materially aligned with the corresponding skill's in
 ## Limits
 
 This was a targeted spot-check, not a line-by-line human review of all 67 skill documents. Automated mapping coverage proves that every skill has checks, not that every check is perfectly worded or that any skill has been executed. The benchmark pack remains specifications only until actual evidence records are created and validated.
+
+
+## Skill instruction improvements
+
+Following the spot-check, ten concise skill files were expanded with more operational steps, stronger output contracts, and clearer safety/verification gates:
+
+- `knowledge/vault-hygiene`
+- `video/creative-brief`
+- `knowledge/markdown-authoring`
+- `design/component-tokens`
+- `video/script-storyboard`
+- `knowledge/research-synthesis`
+- `engineering/requirements`
+- `shared/documentation`
+- `design/contrast`
+- `design/design-handoff`
+
+These edits improve the instructions but do not count as skill executions or mastery evidence.
