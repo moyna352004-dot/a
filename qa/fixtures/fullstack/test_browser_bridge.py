@@ -1,12 +1,14 @@
 import os
 from pathlib import Path
+import importlib
 from fastapi.testclient import TestClient
 from playwright.sync_api import sync_playwright
 
 DB = Path(__file__).with_name("browser-test.sqlite")
 DB.unlink(missing_ok=True)
 os.environ["PULSEBOARD_DB"] = str(DB)
-from app import app
+import app as app_module
+app = importlib.reload(app_module).app
 
 client = TestClient(app)
 A = {"Authorization": "Bearer test-token-team-a"}
