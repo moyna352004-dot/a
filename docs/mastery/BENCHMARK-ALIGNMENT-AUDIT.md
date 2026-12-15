@@ -51,3 +51,16 @@ Following the spot-check, ten concise skill files were expanded with more operat
 - `design/design-handoff`
 
 These edits improve the instructions but do not count as skill executions or mastery evidence.
+
+
+## Additional instruction refinements
+
+A second pass expanded five more concise skill files with clearer workflows, richer output contracts, and explicit review/safety gates:
+
+- `shared/independent-review`
+- `knowledge/capture-ingestion`
+- `web/ux-structure`
+- `engineering/api-integration`
+- `knowledge/memory-governance`
+
+Total expanded in this continuation: 15 skill definitions. These are documentation improvements, not execution evidence.
