@@ -9,20 +9,20 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `design/component-tokens` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/contrast` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/design-handoff` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/gradients-surfaces` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `design/palette-generation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `design/spacing-layout` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `design/theme-system` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `design/typography-system` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/gradients-surfaces` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `design/palette-generation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `design/spacing-layout` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `design/theme-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `design/typography-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/visual-audit` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `design/visual-hierarchy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/visual-hierarchy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/api-integration` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `engineering/architecture` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/authentication` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `engineering/backend-api` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/authentication` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `engineering/backend-api` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/cicd-deployment` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `engineering/code-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `engineering/database-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/database-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/debugging` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
 | `engineering/frontend-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `engineering/fullstack` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -32,7 +32,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `knowledge/bases-views` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/canvas-mapping` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/capture-ingestion` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/knowledge-graph` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/knowledge-graph` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/knowledge-management` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/markdown-authoring` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/memory-governance` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -113,3 +113,10 @@ A GitHub Actions workflow can validate files and generate challenge specificatio
 - [2026-12-15-batch-004.md](execution-batches/2026-12-15-batch-004.md)
 - Added 7 evidence-reviewed PASS results and 3 honest BLOCKED results (missing provider docs, source media, or running browser target).
 - Cumulative evidence: 30 executions, 26 PASS, 0 FAIL, 4 BLOCKED. No skill has reached 50/50.
+
+
+## Latest real execution batch 005
+- [2026-12-15-batch-005.md](execution-batches/2026-12-15-batch-005.md)
+- 10 applied skill executions, all PASS: design/gradients-surfaces, design/palette-generation, design/spacing-layout, design/theme-system, design/typography-system, design/visual-hierarchy, engineering/authentication, engineering/backend-api, engineering/database-design, knowledge/knowledge-graph.
+- The same 10 skill instructions were materially upgraded and their exact revisions are recorded in the batch report.
+- Cumulative evidence: 40 executions, 36 PASS, 0 FAIL, 4 BLOCKED. No skill has reached 50/50.
