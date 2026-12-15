@@ -100,7 +100,7 @@ const manifest = {
   unique_task_count: uniqueTaskCount,
   level_counts: levelCounts,
   important_note: "These are distinct challenge specifications, not completed practice runs. Every case begins NOT_RUN and needs execution evidence before it can pass.",
-  skills: skills.map(skill => ({ name: skill.name, path: skill.path, case_count: CASES_PER_SKILL })),
+  skills: skills.map(skill => ({ name: skill.name, skill_path: skill.path.replace(/^skills\\//, "").replace(/\\/SKILL\\.md$/, ""), skill_file_path: skill.path, case_count: CASES_PER_SKILL })),
   cases
 };
 await writeFile(join(outDir, "skill-challenges.json"), JSON.stringify(manifest, null, 2) + "\n");
