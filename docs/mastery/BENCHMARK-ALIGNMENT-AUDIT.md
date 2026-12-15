@@ -152,3 +152,16 @@ Five additional skill definitions were strengthened with more explicit inputs, e
 - `video/render-qa`
 
 Total expanded during this continuation: 50 of the 67 skill definitions. These edits do not count as skill executions or mastery evidence.
+
+
+## Eleventh instruction-refinement pass
+
+Five more skill definitions were strengthened, including explicit licensing and runtime checks for Remotion and asset-clearance requirements for video sources:
+
+- `design/typography-system`
+- `web/3d-web`
+- `video/source-rights`
+- `video/remotion`
+- `design/palette-generation`
+
+Total expanded during this continuation: 55 skill definitions. The Remotion skill now requires license/runtime verification before production use; the runtime/license blocker itself remains unresolved.
