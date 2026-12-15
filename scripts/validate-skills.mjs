@@ -42,13 +42,12 @@ for (const skill of skills) {
 
   const workflowSection = skill.content.match(/## Workflow\s*([\s\S]*?)(?=\n## |$)/);
   const workflowSteps = workflowSection ? [...workflowSection[1].matchAll(/\b(\d+)\.\s+/g)].map(match => Number(match[1])) : [];
-  if (workflowSteps.length < 5) errors.push(\`${skill.path}: workflow must define at least five numbered steps\`);
-  if (workflowSteps.some((step, index) => step !== index + 1)) errors.push(\`${skill.path}: workflow steps must be numbered sequentially from 1\`);
+  if (workflowSteps.length < 5) errors.push(`${skill.path}: workflow must define at least five numbered steps`);
+  if (workflowSteps.some((step, index) => step !== index + 1)) errors.push(`${skill.path}: workflow steps must be numbered sequentially from 1`);
   for (const section of ["## Output contract", "## Quality and safety gate"]) {
     const body = skill.content.split(section)[1]?.split(/\n## /)[0]?.trim() ?? "";
-    if (body.length < 40) errors.push(\`${skill.path}: section "\${heading}" is too brief to guide verification\`);
+    if (body.length < 40) errors.push(`${skill.path}: section "${section}" is too brief to guide verification`);
   }
-
   if (/^\s*\d+\.\s*\d+\./m.test(skill.content)) {
     errors.push(`${skill.path}: malformed duplicated step numbering`);
   }
