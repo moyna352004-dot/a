@@ -59,3 +59,21 @@ This is static skill-library validation, ledger/register reconciliation, and ben
 3. Add a resumable execution runner that executes real, varied tasks rather than counting generated challenge prompts.
 4. Resolve the two current blockers with an audio-listening-capable environment and a Remotion-capable runtime/license check.
 5. Work skill-by-skill toward 50 distinct evidence-backed PASS executions; mark MASTERED only at verified 50 PASS.
+
+
+## Structured evidence controls added (2026-12-15)
+
+- Added `qa/evidence/evidence-record.schema.json` and policy documentation.
+- Added `scripts/validate-evidence.mjs` to check evidence record fields, evidence-type-specific environment metadata, unique case IDs, UTC timestamps, skill membership, and artifact existence.
+- Added `scripts/validate-evidence.test.mjs` covering valid records, duplicate IDs, missing artifacts, non-UTC timestamps, and missing model identity.
+- CI now serializes same-ref runs and executes the validator regression tests plus evidence validation.
+- Verified CI run [49548235848](https://github.com/moyna352004-dot/a/actions/runs/49548235848) succeeded, including both new test/validation steps.
+- These are QA infrastructure changes, not skill executions. The evidence ledger remains 88 executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. No challenge specification has been promoted to an execution.
+
+## Remaining work
+
+1. Build a resumable challenge-to-evidence reconciliation layer that leaves every challenge `NOT_RUN` until matching validated evidence exists.
+2. Add a real execution runner only with an explicitly authorized and cost-approved model/runtime provider; do not run or bill without credentials and authorization.
+3. Continue independent, genuinely runnable skill tests and keep fixture tests distinct from agent executions.
+4. Resolve the human audio review and Remotion runtime/license blockers.
+5. Update the mastery ledger only from reviewed, validated execution evidence; 50 PASS per skill remains the mastery threshold.
