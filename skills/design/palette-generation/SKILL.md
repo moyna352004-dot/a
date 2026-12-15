@@ -1,24 +1,26 @@
 ---
 name: palette-generation
-description: Create balanced, accessible color palettes with functional semantic roles.
+description: Create balanced, accessible color systems with semantic roles and verified contrast.
 ---
 
 # Palette Generation
 
 ## Inputs
-Brand direction, audience, product context, supported languages, cultural context, light/dark requirements, and accessibility target.
+Brand direction, audience, product content, supported scripts, cultural context, theme modes, and accessibility target.
 
 ## Workflow
-1. Choose a palette strategy from the product's content and brand personality, not isolated swatches.
-2. Define primary, secondary, accent, neutral, and semantic status families with explicit intended uses.
-3. Assign semantic roles: canvas, surface, raised surface, text, muted text, border, focus ring, primary action, and destructive action.
-4. Define light and dark mappings independently; do not mechanically invert values.
-5. Calculate text contrast using relative luminance and the applicable WCAG threshold; record each exact pair and ratio.
-6. Test component combinations, disabled/focus states, color-vision simulation, and non-color status cues.
-7. Deliver tokens in the target format with examples and migration notes.
+1. Derive the palette from brand meaning and content context, not isolated swatches.
+2. Define primary, secondary, accent, neutral, and semantic status families.
+3. Assign semantic roles for canvas, surface, text, muted text, border, focus, actions, and status.
+4. Build light/dark mappings independently; preserve hierarchy rather than mechanically inverting colors.
+5. Calculate relative-luminance contrast for each real foreground/background pair and record ratios.
+6. Check normal text (4.5:1), large text (3:1), and non-text UI boundaries/indicators (3:1) where WCAG 2.2 AA applies.
+7. Test hover, focus, disabled, selected, error, chart, and overlay combinations.
+8. Add icons/labels so status never depends on color alone; provide color-vision-safe distinctions.
+9. Deliver tokens, sample components, rationale, and pairs needing rendered verification.
 
 ## Output contract
-HEX values, semantic roles, rationale, light/dark mappings, contrast calculations, token implementation, and combinations requiring rendered verification.
+HEX tokens, semantic roles, rationale, light/dark maps, contrast table, token implementation, and verification gaps.
 
 ## Quality and safety gate
-Do not encode status by color alone. Distinguish normal text (4.5:1), large text (3:1), and non-text UI boundaries/indicators (3:1) where WCAG 2.2 AA applies. Palette review alone is not a complete accessibility audit.
+Do not encode status by color alone. Palette review is not a complete accessibility audit; rendered components still require testing.
