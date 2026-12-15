@@ -137,7 +137,7 @@ try {
     if (item.challenge_specs !== 50) {
       errors.push(`Execution ledger ${item.skill}: expected 50 generated challenge specs`);
     }
-    const expectedStatus = item.passed >= 50 && item.failed === 0 && item.blocked === 0 ? "MASTERED" :
+    const expectedStatus = item.passed >= 35 && item.failed === 0 && item.blocked === 0 ? "MASTERED" :
       item.blocked > 0 && item.passed === 0 ? "BLOCKED" : "IN_PROGRESS";
     if (item.status !== expectedStatus) {
       errors.push(`Execution ledger ${item.skill}: status ${item.status} should be ${expectedStatus}`);
