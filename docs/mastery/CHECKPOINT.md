@@ -107,3 +107,17 @@ The connected GitHub interface supports repository contents and workflow-run rea
 
 ## Resume instruction
 On the next `continue`, re-read this file and the current JSON ledger, verify commit and workflow status, then resume at **Exact next task**. Do not restart from the audit.
+
+
+## Continuation update — structured evidence guard
+
+- Main branch HEAD at this update: `2305b2d4f0326e91e92435243d698719424c9140`.
+- Added `qa/evidence/evidence-record.schema.json` defining structured evidence fields and separating `agent_skill_execution`, `automated_fixture_test`, and `human_review`.
+- Added `qa/evidence/README.md` documenting evidence rules and explicitly stating that schema validation does not judge task quality or grant mastery credit.
+- Added `scripts/validate-evidence.mjs`: scans structured JSON evidence, validates required fields, skill path, 40-character skill revision, UTC timestamp, result, environment requirements by evidence type, unique case IDs, and repository-relative artifact existence. Empty evidence directories report zero records without inventing executions.
+- Updated `.github/workflows/validate-skills.yml` with per-ref concurrency serialization and a CI step for the structured evidence validator.
+- CI run [49548043164](https://github.com/moyna352004-dot/a/actions/runs/49548043164): the `validate` job completed all steps successfully, including the new evidence validator and challenge generation; the separate `normalize` job was still in progress at last observation. Do not call the whole workflow successful until its final conclusion is available.
+- This change adds no skill execution records and does not alter the execution ledger: still 88 recorded executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. No new mastery credit.
+
+## Next exact task
+Build a resumable execution mechanism only where a real execution engine and authorized runtime are available. The current GitHub connector can edit/read repository contents and inspect Actions, but cannot dispatch workflows or execute a repository terminal. Do not fabricate 50 agent runs. Next safe repository work: add focused automated tests for the evidence validator itself, inspect and improve the benchmark-to-evidence mapping, and design an opt-in model runner that requires an explicitly configured provider credential and never runs or bills without it. Keep deterministic fixture evidence separate from agent execution counts.
