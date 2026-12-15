@@ -38,6 +38,10 @@ for (const file of files) {
       errors.push(relative(root, file) + ": skill_path does not match challenge " + record.challenge_id);
       continue;
     }
+    if (JSON.stringify(record.acceptance_criteria) !== JSON.stringify(challenge.acceptance_criteria)) {
+      errors.push(relative(root, file) + ": acceptance_criteria do not match challenge " + record.challenge_id);
+      continue;
+    }
     const prior = evidenceByChallenge.get(record.challenge_id) || [];
     prior.push(record);
     evidenceByChallenge.set(record.challenge_id, prior);
