@@ -1,26 +1,26 @@
 ---
 name: release-qa
-description: Verify a software or creative deliverable before release and report evidence-based readiness.
+description: Verify a software or creative deliverable against acceptance criteria and produce an evidence-based release recommendation.
 ---
 
 # Release QA
 
 ## Inputs
-Acceptance criteria, target environment, build artifact or deployment URL, test commands, permissions, and release constraints.
+Exact commit/artifact, acceptance criteria, target environment, test commands, permissions, and release constraints.
 
 ## Workflow
-1. Confirm outcome, scope, and acceptance criteria before testing.
-2. Inspect the exact commit/artifact and environment configuration being released.
-3. Run relevant formatting/lint, typecheck, unit, integration, and end-to-end tests where available.
-4. Verify critical user journeys, including authentication, authorization, data persistence, and error states.
-5. Inspect mobile/desktop layouts, keyboard access, labels, focus, contrast, and reduced motion when UI is involved.
-6. Review secrets, environment variables, migrations, backups, rollback, monitoring, and deployment configuration.
-7. Open the actual release artifact or URL and verify it when access is available.
-8. Record each check as PASS, FAIL, BLOCKED, or NOT RUN with exact evidence and environment.
-9. Make a release recommendation only after distinguishing tested paths from untested assumptions.
+1. Freeze the release candidate identity (commit, artifact hash, version, and environment).
+2. Map each acceptance criterion to a specific test or inspection.
+3. Run formatting/lint, typecheck, unit, integration, and end-to-end tests where available.
+4. Verify critical journeys, including auth, authorization, persistence, exports, and error states.
+5. Inspect responsive layouts, keyboard access, labels, focus, contrast, reduced motion, and localization for UI releases.
+6. Review secrets/configuration, migrations, backups, monitoring, rollback, and quota/cost exposure.
+7. Open and inspect the actual release artifact or URL; record browser/player versions.
+8. Mark every check PASS, FAIL, BLOCKED, or NOT RUN with exact evidence.
+9. Make a go/no-go recommendation that distinguishes tested scope from unverified assumptions.
 
 ## Output contract
-Release report with commit/artifact identity, check status, exact commands, environment, date, evidence, blockers, recommendation, and rollback considerations.
+Release report with artifact identity/hash, check matrix, exact commands/environment, evidence, blockers, recommendation, and rollback plan.
 
 ## Quality and safety gate
-A check is PASS only when evidence exists. Never convert NOT RUN into PASS. A successful build does not prove runtime correctness. Do not deploy, spend money, or change production without authorization.
+PASS requires evidence. Never convert NOT RUN into PASS. A green build does not prove runtime correctness. Do not deploy or spend money without authorization.
