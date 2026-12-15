@@ -1,18 +1,27 @@
 ---
 name: video-editing-pipeline
-description: Plan and execute authorized video edits and short-form exports with local or approved tools.
+description: Plan and execute authorized, non-destructive video edits with reproducible exports and quality evidence.
 ---
 
 # Video Editing Pipeline
 
 ## Inputs
-Source file/path, rights status, edit plan, target platform, output dimensions, and tool environment.
+Authorized source path, rights status, edit brief, target platform, dimensions/fps, subtitle/audio assets, and available tools.
 
 ## Workflow
-1. Inspect source metadata and file integrity. 2. Confirm source rights and permitted use. 3. Create a non-destructive edit plan. 4. Choose FFmpeg, Remotion, or MoviePy based on task needs. 5. Preserve quality and specify codecs, frame rate, pixel format, and audio settings. 6. Keep project assets organized. 7. Render a short sample. 8. Inspect final output for black frames, missing assets, sync drift, clipping, and crop errors. 9. Report paths, settings, versions, and unverified checks.
+1. Verify source file integrity and inspect streams/metadata with ffprobe.
+2. Confirm rights for footage, music, overlays, fonts, and identifiable likenesses.
+3. Create a non-destructive edit decision list with exact in/out points and track/layer order.
+4. Choose FFmpeg for deterministic cuts/filters, MoviePy for Python composition, or Remotion for React-driven timelines.
+5. Define aspect ratio, crop/safe areas, frame rate, codec, pixel format, audio sample rate, and loudness targets.
+6. Render a short sample before the full export; preserve original source and intermediates.
+7. Integrate captions/voiceover with explicit timestamps and language/font coverage.
+8. Probe the final file; inspect representative frames and full playback/audio where possible.
+9. Check black/frozen frames, crop, clipping, A/V sync, subtitle timing, duration, and file size.
+10. Record tool versions, commands, output path/hash, and all unverified checks.
 
 ## Output contract
-Edit plan or project files, render settings, asset/license notes, and verification report.
+Edit decision list or project files, asset/rights notes, reproducible render command, output metadata, and QA report.
 
 ## Quality and safety gate
-Never overwrite source by default or claim a render exists unless actually rendered and inspected. Disclose cloud/API costs.
+Never overwrite source by default or claim a render exists unless actually rendered and inspected. Disclose cloud/API costs and use only authorized media.
