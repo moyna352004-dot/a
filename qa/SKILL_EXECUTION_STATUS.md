@@ -75,8 +75,8 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 ## Current totals
 - Skills: 67
 - Challenge specifications generated: 3350
-- Real challenge executions evidenced in this register: 30
-- PASS: 26; FAIL: 0; BLOCKED: 4
+- Real challenge executions evidenced in this register: 50
+- PASS: 43; FAIL: 0; BLOCKED: 7
 - Skills meeting the 50-execution mastery gate: 0
 
 ## Execution protocol
