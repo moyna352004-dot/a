@@ -238,3 +238,10 @@ Next: verify the newest documentation-only CI run, then add fixture coverage for
 
 ## Resume point
 Verify the latest CI run after the runner limit and ledger/register changes. If it passes, inspect the workflow artifact and confirm the challenge-linked counts remain zero. Actual agent practice still needs an approved provider adapter and secure credentials; do not fabricate PASS or claim 35-case mastery.
+
+## Verification update — 35-pass policy and balanced plan (2026-12-15)
+
+- Full CI run [49578244227](https://github.com/moyna352004-dot/a/actions/runs/49578244227) completed SUCCESS on commit `bf6f5b8c77152c7906befca281998598be1d7f3f`. Both jobs succeeded; all validation, ledger/register reconciliation, evidence checks, challenge generation, runner tests (including 67-skill spread and symlink containment), deterministic Node/FastAPI/Playwright fixtures, FFmpeg render/decode, Bengali synthetic render/decode, reconciliation, and artifact upload steps passed.
+- This run validates the 35-pass mastery policy and the separate challenge-linked counters; it did not execute agent skill challenges. Challenge-linked PASS=0, advanced PASS=0, mastered=0.
+- Added a CI step to save the balanced 67-skill first-pass plan to `qa/generated/skill-first-pass-plan.txt` inside the workflow artifact. Follow-up run [49578547984](https://github.com/moyna352004-dot/a/actions/runs/49578547984) is in progress at the time of this checkpoint.
+- Next: verify that the plan artifact contains one challenge for each of the 67 skill paths, then keep provider-backed practice explicitly blocked until an authorized provider adapter and secure credentials exist.
