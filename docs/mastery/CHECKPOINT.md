@@ -175,3 +175,16 @@ Next: add focused tests for the runner's approval gates, adapter path restrictio
 
 ## Resume point
 Next: inspect whether each specialist skill file's actual instructions align with its new challenge-specific checks; strengthen any mismatches and add focused validator tests for challenge ID, skill path, and acceptance-criteria mismatch. After that, the runner is ready for an operator-provided provider adapter, but no provider is configured or authorized in this session. Do not start paid or external model calls without explicit authorization and secure credentials.
+
+
+## Continuation update — skill alignment spot-check and evidence integrity
+
+- Verified all 67 skill paths have exactly one skill-specific benchmark mapping; generator now fails if any mapping is missing. Each of the 3,350 challenge specs includes two skill-specific checks in its task and acceptance criteria, in addition to the shared checks.
+- Manually spot-checked 10 skill files across design, engineering, knowledge, video, web, and shared workflows. Their new checks align with their inputs, workflows, output contracts, or quality gates. The spot-check is not a full line-by-line audit of all 67 skills; see `docs/mastery/BENCHMARK-ALIGNMENT-AUDIT.md`.
+- Reconciliation now rejects evidence whose acceptance criteria differ from the referenced challenge. Regression tests cover mismatched criteria, fixture-only PASS separation, and preserving a validated agent PASS through a later BLOCKED retry.
+- Runner safety regression coverage includes approval refusal, adapter directory restriction, resume/skip behavior, and converting an unsupported PASS to BLOCKED. Evidence validation rejects model self-review.
+- Verified full CI run [49564023075](https://github.com/moyna352004-dot/a/actions/runs/49564023075) completed SUCCESS. Both normalize and validate jobs succeeded; the validate job passed all evidence, review, runner, challenge generation, reconciliation, and artifact-upload steps.
+- JSON ledger re-read after the work: 67 skills / 88 actual executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. No persistent agent execution records were added.
+
+## Resume point
+Next: review and improve remaining skill definitions and add deeper per-skill fixture tests only where real, deterministic test fixtures exist. Keep agent execution separate. An actual 3,350-task run still requires a configured provider adapter, securely supplied credentials, and explicit approval of any usage/cost. Continue resolving the audio human-review and Remotion runtime/license blockers when suitable capabilities are available.
