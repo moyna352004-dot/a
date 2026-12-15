@@ -22,6 +22,7 @@ function validRecord(overrides = {}) {
     output: { outcome: "completed" },
     acceptance_criteria: ["The evidence record is structurally valid."],
     result: "PASS",
+    review: { reviewer: "Independent QA", method: "automated_checks", approved: true, criteria_results: ["The evidence record is structurally valid."].map(criterion => ({ criterion, passed: true })) },
     reason: "Validator self-test only; not a skill execution record.",
     environment: { platform: "GitHub Actions", runtime: "Node.js", runtime_version: "22" },
     artifact_refs: ["qa/evidence/README.md"],
