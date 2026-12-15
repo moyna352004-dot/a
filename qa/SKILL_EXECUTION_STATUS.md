@@ -4,7 +4,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 
 | Skill | Specs generated | Real executions | PASS | FAIL | BLOCKED | Status |
 |---|---:|---:|---:|---:|---:|---|
-| `design/brand-discovery` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/brand-discovery` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/color-system` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `design/component-tokens` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `design/contrast` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -23,7 +23,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `engineering/cicd-deployment` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `engineering/code-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `engineering/database-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `engineering/debugging` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/debugging` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/frontend-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `engineering/fullstack` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `engineering/requirements` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -34,7 +34,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `knowledge/capture-ingestion` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/knowledge-graph` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/knowledge-management` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `knowledge/markdown-authoring` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/markdown-authoring` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/memory-governance` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/metadata-taxonomy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/project-operations` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -46,9 +46,9 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `shared/independent-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `shared/release-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `shared/research` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `shared/task-planning` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/task-planning` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/captions-audio` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `video/creative-brief` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/creative-brief` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/creative-strategy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/editing-pipeline` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/ffmpeg` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -60,7 +60,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `video/source-rights` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/voiceover` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/3d-web` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `web/accessibility` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/accessibility` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `web/browser-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/creative-direction` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/design-system-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -75,7 +75,8 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 ## Current totals
 - Skills: 67
 - Challenge specifications generated: 3350
-- Real challenge executions evidenced in this register: 0
+- Real challenge executions evidenced in this register: 6
+- PASS: 5; FAIL: 0; BLOCKED: 1
 - Skills meeting the 50-execution mastery gate: 0
 
 ## Execution protocol
