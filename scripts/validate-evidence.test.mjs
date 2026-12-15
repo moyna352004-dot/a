@@ -13,6 +13,7 @@ const here = fileURLToPath(new URL(".", import.meta.url));
 function validRecord(overrides = {}) {
   return {
     case_id: "SB-TST-0001",
+    challenge_id: "brand-discovery-01",
     execution_type: "automated_fixture_test",
     skill_path: "design/brand-discovery",
     skill_revision: "0000000000000000000000000000000000000000",
