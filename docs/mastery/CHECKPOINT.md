@@ -147,3 +147,17 @@ Next: review generated challenge pack and add a resumable mapping/ingestion laye
 
 ## Resume point
 Next: inspect the per-skill skill definitions and benchmark quality; add skill-specific acceptance/validation contracts where possible. Then add an opt-in, provider-agnostic runner interface that can resume by challenge ID and requires an explicitly configured model/runtime provider. No provider credentials or execution authorization are currently available in this session, so do not simulate agent executions. Continue to resolve independent environment blockers (human audio review and Remotion runtime/license verification) only when suitable authorized capabilities exist.
+
+
+## Continuation update — opt-in resumable runner and skill-specific benchmarks
+
+- Added `scripts/run-skill-benchmarks.mjs`. Default mode is read-only planning; execution requires `--execute`, an adapter module under `scripts/providers/`, and explicit `SKILL_RUN_APPROVED=YES`. It skips challenges already backed by an agent PASS, runs sequentially with a bounded batch size, writes output artifacts plus unique evidence records, and runs evidence validation/reconciliation afterward.
+- The runner converts an unsupported provider-declared PASS to BLOCKED unless an identified independent review approves every acceptance criterion. The evidence schema and validator now require this review for every PASS.
+- Added `docs/mastery/AGENT-RUNNER.md` and `scripts/providers/README.md` documenting adapter contract, secret handling, explicit approval, and cost safeguards. No provider adapter, API key, or provider execution is configured by this change.
+- Added `scripts/run-skill-benchmarks.test.mjs` proving the default runner path is read-only and requires no provider credentials. Added validator regression coverage rejecting PASS without independent review.
+- Expanded benchmark generation with 67 skill-specific acceptance-check mappings. Each of the 3,350 challenges now carries capability-specific checks, in addition to generic acceptance criteria; generator fails if any skill lacks a mapping.
+- Verified full CI run [49562307465](https://github.com/moyna352004-dot/a/actions/runs/49562307465) completed SUCCESS at commit `28aa9383667e105fe4c1bbe8e9880aadf7c3d406`. It passed skill validation, evidence-validator tests, evidence validation, benchmark generation, runner safe-default test, challenge reconciliation test, reconciliation, and artifact upload.
+- Re-read the JSON ledger after these changes: 67 skills, 88 recorded executions, 78 PASS, 0 FAIL, 10 BLOCKED, 0 mastered. No persistent skill execution evidence was added; QA regression records were temporary and removed.
+
+## Resume point
+Next: add focused tests for the runner's approval gates, adapter path restriction, PASS review enforcement, and resume/skip behavior. Then consider a real provider adapter only after a provider and its cost are explicitly authorized and credentials are supplied through secrets/environment (never committed). Continue to distinguish automated fixture tests from agent executions. Audio human-review and Remotion runtime/license blockers remain unresolved.
