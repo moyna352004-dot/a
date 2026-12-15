@@ -92,6 +92,84 @@ for (const file of markdownFiles) {
   }
 }
 
+
+// Reconcile the machine-readable execution ledger with the Markdown register.
+// Challenge specifications are not executions; only recorded per-skill outcomes count.
+const ledgerPath = join(root, "qa", "skill-execution-status.json");
+const registerPath = join(root, "qa", "SKILL_EXECUTION_STATUS.md");
+try {
+  const ledger = JSON.parse(await readFile(ledgerPath, "utf8"));
+  const register = await readFile(registerPath, "utf8");
+  const ledgerSkills = Array.isArray(ledger.skills) ? ledger.skills : [];
+  const skillNames = new Set(skills.map(skill => skill.path.replace(/^skills\//, "").replace(/\/SKILL\.md$/, "")));
+
+  if (ledger.skill_count !== skills.length) {
+    errors.push(`Execution ledger skill_count ${ledger.skill_count} does not match discovered skill count ${skills.length}`);
+  }
+  if (ledgerSkills.length !== skills.length) {
+    errors.push(`Execution ledger has ${ledgerSkills.length} rows; expected ${skills.length}`);
+  }
+
+  const seenLedger = new Set();
+  const sums = { executed: 0, passed: 0, failed: 0, blocked: 0 };
+  for (const item of ledgerSkills) {
+    if (!skillNames.has(item.skill)) errors.push(`Execution ledger contains unknown skill ${item.skill}`);
+    if (seenLedger.has(item.skill)) errors.push(`Execution ledger contains duplicate skill ${item.skill}`);
+    seenLedger.add(item.skill);
+    for (const field of ["executed", "passed", "failed", "blocked"]) {
+      if (!Number.isInteger(item[field]) || item[field] < 0) {
+        errors.push(`Execution ledger ${item.skill}: invalid ${field} count`);
+      } else {
+        sums[field] += item[field];
+      }
+    }
+    if (item.executed !== item.passed + item.failed + item.blocked) {
+      errors.push(`Execution ledger ${item.skill}: executed does not equal PASS + FAIL + BLOCKED`);
+    }
+    if (item.challenge_specs !== 50) {
+      errors.push(`Execution ledger ${item.skill}: expected 50 generated challenge specs`);
+    }
+    const expectedStatus = item.passed >= 50 && item.failed === 0 && item.blocked === 0 ? "MASTERED" :
+      item.blocked > 0 && item.passed === 0 ? "BLOCKED" : "IN_PROGRESS";
+    if (item.status !== expectedStatus) {
+      errors.push(`Execution ledger ${item.skill}: status ${item.status} should be ${expectedStatus}`);
+    }
+  }
+  for (const name of skillNames) {
+    if (!seenLedger.has(name)) errors.push(`Execution ledger is missing skill ${name}`);
+  }
+  const aggregateFields = [
+    ["real_executions_evidenced", sums.executed],
+    ["total_passed", sums.passed],
+    ["total_failed", sums.failed],
+    ["total_blocked", sums.blocked],
+  ];
+  for (const [field, total] of aggregateFields) {
+    if (ledger[field] !== total) errors.push(`Execution ledger aggregate ${field}=${ledger[field]} does not match per-skill sum ${total}`);
+  }
+
+  const registerRows = [...register.matchAll(/^\| \`([^\`]+)\` \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| ([A-Z_]+) \|$/gm)];
+  if (registerRows.length !== ledgerSkills.length) {
+    errors.push(`Markdown execution register has ${registerRows.length} skill rows; expected ${ledgerSkills.length}`);
+  }
+  const registerBySkill = new Map(registerRows.map(match => [match[1], {
+    specs: Number(match[2]), executed: Number(match[3]), passed: Number(match[4]),
+    failed: Number(match[5]), blocked: Number(match[6]), status: match[7],
+  }]));
+  for (const item of ledgerSkills) {
+    const row = registerBySkill.get(item.skill);
+    if (!row) {
+      errors.push(`Markdown execution register is missing ${item.skill}`);
+      continue;
+    }
+    for (const [field, ledgerField] of [["specs", "challenge_specs"], ["executed", "executed"], ["passed", "passed"], ["failed", "failed"], ["blocked", "blocked"], ["status", "status"]]) {
+      if (row[field] !== item[ledgerField]) errors.push(`Markdown register ${item.skill}: ${field} does not match JSON ledger`);
+    }
+  }
+} catch (error) {
+  errors.push(`Could not validate execution ledger/register: ${error.message}`);
+}
+
 if (errors.length) {
   console.error("Skill library validation failed:");
   for (const error of errors) console.error("- " + error);
