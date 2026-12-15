@@ -1,25 +1,25 @@
 ---
 name: ffmpeg
-description: Use FFmpeg for reproducible media inspection, cutting, scaling, encoding, and muxing.
+description: Use FFmpeg and ffprobe for reproducible media inspection, editing, encoding, and verification.
 ---
 
 # FFmpeg Media Operations
 
 ## Inputs
-Input media path or authorized source, intended edit, target platform and format, FFmpeg version, quality/size constraints, and output location.
+Authorized source media, edit decision list, target platform/format, FFmpeg version, quality/size constraints, and output path.
 
 ## Workflow
-1. Inspect the source with `ffprobe`: duration, streams, codecs, frame rate, dimensions, sample rate, and rotation.
-2. Preserve the original and create a separate output path; never overwrite source media by default.
-3. Decide whether stream-copy is safe or whether re-encoding is required for the requested edit.
-4. Set explicit video and audio codecs, bitrate or quality mode, frame rate, pixel format, scaling/cropping, audio sample rate, and channel layout.
-5. Quote file paths safely and avoid shell interpolation of untrusted names.
-6. For cuts, distinguish keyframe-accurate stream-copy cuts from frame-accurate re-encoded cuts.
-7. Render a short sample first when settings are uncertain; then render the complete timeline.
-8. Validate output with `ffprobe`, inspect duration and streams, and play the file to check sync, black frames, clipping, and visual quality.
+1. Record `ffmpeg -version` and inspect every input with `ffprobe` (streams, duration, codec, frame rate, dimensions, rotation, audio).
+2. Preserve source files; write to a new output path and use safe shell quoting for untrusted filenames.
+3. Decide stream-copy versus re-encode based on keyframe accuracy, filters, codec compatibility, and requested precision.
+4. Set explicit codec, quality/bitrate, pixel format, frame rate, scaling/cropping, audio layout, and metadata behavior.
+5. Use filter graphs for repeatable crop, scale, subtitles, overlays, and audio processing; document filter order.
+6. Render a short sample first, then the full timeline; capture exit code and stderr.
+7. Probe output and inspect representative frames plus full playback where possible.
+8. Check A/V sync, black/frozen frames, clipping, caption timing, dimensions, duration, and file size.
 
 ## Output contract
-Provide reproducible commands or a script, explain quality/size trade-offs, identify output paths, and report actual metadata/playback checks.
+Reproducible commands/script, version, source/output metadata, quality/size trade-offs, actual playback checks, and output path.
 
 ## Quality and safety gate
-Never overwrite source files by default. Use only media the user owns or is authorized to process. Do not claim playback verification unless the output was actually inspected.
+Never overwrite originals by default. Use only authorized media. Encoding success alone is not playback or quality verification.
