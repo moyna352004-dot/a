@@ -28,7 +28,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `engineering/fullstack` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `engineering/requirements` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/security-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/tdd` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/tdd` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/bases-views` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/canvas-mapping` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/capture-ingestion` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -59,7 +59,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `video/script-storyboard` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/source-rights` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/voiceover` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `video/3d-web` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/3d-web` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/accessibility` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `web/browser-qa` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `web/creative-direction` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
