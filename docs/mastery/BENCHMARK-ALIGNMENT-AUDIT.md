@@ -82,3 +82,16 @@ Two additional batches expanded ten skill definitions with clearer end-to-end st
 - `knowledge/semantic-retrieval`
 
 Total skill definitions expanded during this continuation: 25. The edits improve instructions; they do not create practice runs or mastery evidence.
+
+
+## Fifth instruction-refinement pass
+
+Five additional skill files were expanded with deeper task flows, explicit state coverage, and measurable verification outputs:
+
+- `web/browser-qa`
+- `web/micro-interactions`
+- `shared/task-planning`
+- `design/theme-system`
+- `knowledge/project-operations`
+
+Total expanded during this continuation: 30 skill definitions. No mastery or execution credit is awarded for documentation edits.
