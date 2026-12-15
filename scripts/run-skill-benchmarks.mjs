@@ -46,7 +46,30 @@ for (const file of await walk(evidenceRoot)) {
 const passed = new Set(existing.filter(x => x?.execution_type === "agent_skill_execution" && x.result === "PASS").map(x => x.challenge_id));
 let candidates = manifest.cases.filter(x => !passed.has(x.id));
 if (requestedSkill) candidates = candidates.filter(x => x.skill_path === requestedSkill || x.skill === requestedSkill);
-candidates = candidates.slice(0, limit);
+if (args.includes("--spread") && !requestedSkill) {
+  const bySkill = new Map();
+  for (const item of candidates) {
+    const group = bySkill.get(item.skill_path) || [];
+    group.push(item);
+    bySkill.set(item.skill_path, group);
+  }
+  const spread = [];
+  const groups = [...bySkill.values()];
+  for (let round = 0; spread.length < limit; round++) {
+    let added = false;
+    for (const group of groups) {
+      if (group[round]) {
+        spread.push(group[round]);
+        added = true;
+        if (spread.length >= limit) break;
+      }
+    }
+    if (!added) break;
+  }
+  candidates = spread;
+} else {
+  candidates = candidates.slice(0, limit);
+}
 
 if (!execute) {
   console.log("PLAN ONLY — no model/provider call and no evidence written.");
