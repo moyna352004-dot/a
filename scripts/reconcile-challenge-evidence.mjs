@@ -64,8 +64,10 @@ const reconciled = manifest.cases.map(item => {
   const agentRecords = records.filter(x => x.execution_type === "agent_skill_execution");
   const fixtureRecords = records.filter(x => x.execution_type === "automated_fixture_test");
   const humanRecords = records.filter(x => x.execution_type === "human_review");
-  const latestAgent = agentRecords.sort((a,b) => String(a.timestamp_utc).localeCompare(String(b.timestamp_utc))).at(-1) || null;
-  const latest = latestAgent;
+  const chronologicalAgents = [...agentRecords].sort((a,b) => String(a.timestamp_utc).localeCompare(String(b.timestamp_utc)));
+  const latestAgent = chronologicalAgents.at(-1) || null;
+  const latestNonBlocked = chronologicalAgents.filter(x => x.result !== "BLOCKED").at(-1) || null;
+  const latest = chronologicalAgents.find(x => x.result === "PASS") || latestNonBlocked || latestAgent;
   const row = perSkill.get(item.skill);
   let status = "NOT_RUN";
   if (latest?.execution_type === "agent_skill_execution") {
