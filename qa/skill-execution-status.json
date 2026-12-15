@@ -612,5 +612,8 @@
   "total_passed": 78,
   "total_failed": 0,
   "total_blocked": 10,
-  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-010.md"
+  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-010.md",
+  "mastery_pass_threshold_per_skill": 35,
+  "mastery_challenge_pool_per_skill": 50,
+  "challenge_linked_agent_passes": 0
 }
