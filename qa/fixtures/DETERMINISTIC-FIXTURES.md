@@ -25,3 +25,14 @@ The local-only FastAPI/SQLite fixture covers unauthenticated access rejection, i
 The browser bridge and synthetic media render scripts remain separately documented fixtures. Browser bridging is not a deployed network integration, and generated speech must be human-listened to before any intelligibility claim.
 
 Results are reported by CI and remain separate from the agent-skill mastery ledger. Do not increment an agent PASS count from these tests.
+
+
+## Browser-to-API fixture
+
+CI also installs a pinned Playwright version and Chromium, then runs:
+
+```sh
+python -m pytest -q qa/fixtures/fullstack/test_browser_bridge.py
+```
+
+This exercises a real headless Chromium page against the local FastAPI TestClient through a Playwright route bridge. It verifies the visible task form, saved status, persistence, and tenant boundary. The bridge is a controlled test adapter; it is not a deployed network integration or proof of production browser/API connectivity.
