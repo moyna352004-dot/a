@@ -137,7 +137,15 @@ try {
     if (item.challenge_specs !== 50) {
       errors.push(`Execution ledger ${item.skill}: expected 50 generated challenge specs`);
     }
-    const expectedStatus = item.passed >= 35 && item.failed === 0 && item.blocked === 0 ? "MASTERED" :
+    for (const field of ["challenge_linked_passed", "advanced_challenge_passed"]) {
+      if (!Number.isInteger(item[field]) || item[field] < 0) {
+        errors.push(`Execution ledger ${item.skill}: invalid ${field} count`);
+      }
+    }
+    if (item.advanced_challenge_passed > item.challenge_linked_passed) {
+      errors.push(`Execution ledger ${item.skill}: advanced challenge PASS cannot exceed challenge-linked PASS`);
+    }
+    const expectedStatus = item.challenge_linked_passed >= 35 && item.advanced_challenge_passed >= 5 && item.failed === 0 && item.blocked === 0 ? "MASTERED" :
       item.blocked > 0 && item.passed === 0 ? "BLOCKED" : "IN_PROGRESS";
     if (item.status !== expectedStatus) {
       errors.push(`Execution ledger ${item.skill}: status ${item.status} should be ${expectedStatus}`);
@@ -151,6 +159,8 @@ try {
     ["total_passed", sums.passed],
     ["total_failed", sums.failed],
     ["total_blocked", sums.blocked],
+    ["challenge_linked_agent_passes", ledgerSkills.reduce((n, item) => n + (Number.isInteger(item.challenge_linked_passed) ? item.challenge_linked_passed : 0), 0)],
+    ["advanced_challenge_passes", ledgerSkills.reduce((n, item) => n + (Number.isInteger(item.advanced_challenge_passed) ? item.advanced_challenge_passed : 0), 0)],
   ];
   for (const [field, total] of aggregateFields) {
     if (ledger[field] !== total) errors.push(`Execution ledger aggregate ${field}=${ledger[field]} does not match per-skill sum ${total}`);
@@ -162,7 +172,8 @@ try {
   }
   const registerBySkill = new Map(registerRows.map(match => [match[1], {
     specs: Number(match[2]), executed: Number(match[3]), passed: Number(match[4]),
-    failed: Number(match[5]), blocked: Number(match[6]), status: match[7],
+    failed: Number(match[5]), blocked: Number(match[6]), challenge_linked_passed: Number(match[7]),
+    advanced_challenge_passed: Number(match[8]), status: match[9],
   }]));
   for (const item of ledgerSkills) {
     const row = registerBySkill.get(item.skill);
@@ -170,7 +181,7 @@ try {
       errors.push(`Markdown execution register is missing ${item.skill}`);
       continue;
     }
-    for (const [field, ledgerField] of [["specs", "challenge_specs"], ["executed", "executed"], ["passed", "passed"], ["failed", "failed"], ["blocked", "blocked"], ["status", "status"]]) {
+    for (const [field, ledgerField] of [["specs", "challenge_specs"], ["executed", "executed"], ["passed", "passed"], ["failed", "failed"], ["blocked", "blocked"], ["challenge_linked_passed", "challenge_linked_passed"], ["advanced_challenge_passed", "advanced_challenge_passed"], ["status", "status"]]) {
       if (row[field] !== item[ledgerField]) errors.push(`Markdown register ${item.skill}: ${field} does not match JSON ledger`);
     }
   }
