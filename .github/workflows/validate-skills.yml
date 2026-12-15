@@ -1,5 +1,9 @@
 name: Validate Skill Library
 
+concurrency:
+  group: skill-library-${{ github.ref }}
+  cancel-in-progress: false
+
 on:
   push:
     branches: [main]
@@ -49,6 +53,8 @@ jobs:
         run: node scripts/normalize-skill-format.mjs
       - name: Validate skill files
         run: node scripts/validate-skills.mjs
+      - name: Validate structured execution evidence
+        run: node scripts/validate-evidence.mjs
       - name: Generate 50 challenge specifications per skill
         run: node scripts/generate-skill-benchmarks.mjs
       - name: Upload challenge pack
