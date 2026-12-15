@@ -6,22 +6,22 @@ description: Implement frontend features with predictable state, working control
 # Frontend Implementation
 
 ## Inputs
-Framework/version, requirements, design tokens, API contract, supported viewports, and acceptance criteria.
+Framework/version, requirements, design tokens, API contract, supported viewports, existing architecture, and acceptance criteria.
 
 ## Workflow
-1. Inspect components, routing, state patterns, dependencies, and runtime before editing.
+1. Inspect components, routing, state patterns, dependencies, design tokens, and runtime before editing.
 2. Convert requirements into observable states: idle, loading, success, empty, validation error, server error, offline, and cancelled.
-3. Model state predictably; prevent stale responses and race conditions.
-4. Implement every visible control with a real action; remove decorative fake buttons/links.
-5. Validate inputs for usability on the client and independently on the server.
+3. Model state predictably; prevent stale responses, race conditions, and updates after unmount/navigation.
+4. Implement every visible control with a real action; remove decorative fake buttons/links and dead-end flows.
+5. Validate inputs for usability on the client and independently on the server; never treat client validation as security.
 6. Use semantic HTML, accessible names, keyboard interaction, visible focus, language tags, and live status announcements.
-7. Handle cancellation, retries, duplicate submissions, and idempotency.
-8. Test long text, localization, zoom, reflow, and touch targets at representative viewports.
-9. Add component and integration tests for positive, negative, and edge states.
-10. Verify against the actual API contract; document any mocked or untested path.
+7. Handle cancellation, retries, duplicate submissions, idempotency, and optimistic-update rollback.
+8. Test long text, localization, zoom, reflow, touch targets, and loading/error states at representative viewports.
+9. Add component and integration tests for positive, negative, and edge states; mock external services explicitly.
+10. Verify against the actual API contract; document changed files, exact test results, and any mocked or untested path.
 
 ## Output contract
-Implemented components, state model, working-control map, responsive/accessibility checklist, changed files, and exact test evidence.
+Implemented components, state model, working-control map, API assumptions, responsive/accessibility checklist, changed files, and exact test evidence.
 
 ## Quality and safety gate
-Never rely on frontend checks for security or authorization. Do not claim runtime or accessibility success from code inspection alone.
+Never rely on frontend checks for security or authorization. Do not claim runtime or accessibility success from code inspection alone. Preserve existing behavior unless a change is required.
