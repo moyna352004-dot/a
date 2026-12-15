@@ -20,7 +20,7 @@ async function walkEvidence(dir) {
   const files = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {
     const path = join(dir, entry.name);
-    if (entry.isDirectory()) files.push(...await walkEvidence(path));
+    if (entry.isDirectory() && entry.name !== "artifacts") files.push(...await walkEvidence(path));
     else if (entry.isFile() && entry.name.endsWith(".json") && !entry.name.endsWith(".schema.json")) files.push(path);
   }
   return files;
