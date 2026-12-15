@@ -1,6 +1,6 @@
 ---
 name: design-typography-system
-description: Define a brand-aligned typography system for product interfaces and design systems.
+description: Define a brand-aligned, multilingual typography system for product interfaces and design systems.
 ---
 
 # Design Typography System
@@ -9,17 +9,17 @@ description: Define a brand-aligned typography system for product interfaces and
 Brand personality, supported languages/scripts, product surfaces, font licensing constraints, accessibility needs, and existing components.
 
 ## Workflow
-1. Inventory scripts and languages the product must support.
-2. Verify font availability, weights, variable axes, file formats, and license.
-3. Assign type roles for display, headings, body, labels, data, and code.
-4. Define a responsive type scale with line heights, weights, letter spacing, and maximum text measure.
-5. Specify fallback stacks and loading behavior to avoid layout shifts.
-6. Test numerals, punctuation, mixed-script content, long labels, and dense mobile screens.
-7. Check hierarchy and readability in both light and dark themes.
-8. Publish tokens and component examples for implementation.
+1. Inventory required scripts, including mixed-script and numeral use cases.
+2. Verify font availability, script coverage, weights, variable axes, file formats, and license from authoritative metadata.
+3. Assign semantic roles for display, headings, body, labels, data, and code.
+4. Define a responsive type scale with size, line-height, weight, letter spacing, and maximum measure.
+5. Specify fallback stacks, font-display behavior, and layout-shift mitigation.
+6. Test punctuation, Bengali/Latin mixed text, numerals, long labels, dense mobile screens, and user zoom.
+7. Check hierarchy and readability in light/dark themes and high-contrast settings.
+8. Publish tokens, examples, and implementation notes.
 
 ## Output contract
-Font families and licensing notes, semantic type roles, responsive scale, fallback stack, sample usage, and readability findings.
+Font families and licensing caveats, script coverage, semantic type roles, responsive scale, fallback stack, sample usage, and readability findings.
 
 ## Quality and safety gate
-Use fonts with verified script coverage and permitted licensing. Do not claim readability or accessibility compliance without testing actual rendered combinations.
+Use fonts with verified script coverage and permitted licensing. Do not claim readability or accessibility compliance without testing rendered combinations at realistic sizes.
