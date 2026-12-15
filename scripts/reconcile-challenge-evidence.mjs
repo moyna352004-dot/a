@@ -9,6 +9,7 @@ const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
 const errors = [];
 const cases = new Map(manifest.cases.map(item => [item.id, item]));
 const evidenceByChallenge = new Map();
+let evidenceRecordCount = 0;
 
 async function walk(dir) {
   const files = [];
@@ -29,6 +30,7 @@ for (const file of files) {
   try { parsed = JSON.parse(await readFile(file, "utf8")); }
   catch (error) { errors.push(relative(root, file) + ": invalid JSON: " + error.message); continue; }
   for (const record of Array.isArray(parsed) ? parsed : [parsed]) {
+    evidenceRecordCount++;
     if (!record || typeof record !== "object") { errors.push(relative(root, file) + ": evidence item is not an object"); continue; }
     const challenge = cases.get(record.challenge_id);
     if (!challenge) { errors.push(relative(root, file) + ": unknown challenge_id " + record.challenge_id); continue; }
@@ -59,8 +61,11 @@ for (const skill of manifest.skills) {
 
 const reconciled = manifest.cases.map(item => {
   const records = evidenceByChallenge.get(item.id) || [];
-  records.sort((a,b) => String(a.timestamp_utc).localeCompare(String(b.timestamp_utc)));
-  const latest = records.at(-1) || null;
+  const agentRecords = records.filter(x => x.execution_type === "agent_skill_execution");
+  const fixtureRecords = records.filter(x => x.execution_type === "automated_fixture_test");
+  const humanRecords = records.filter(x => x.execution_type === "human_review");
+  const latestAgent = agentRecords.sort((a,b) => String(a.timestamp_utc).localeCompare(String(b.timestamp_utc))).at(-1) || null;
+  const latest = latestAgent;
   const row = perSkill.get(item.skill);
   let status = "NOT_RUN";
   if (latest?.execution_type === "agent_skill_execution") {
@@ -68,14 +73,16 @@ const reconciled = manifest.cases.map(item => {
     if (latest.result === "PASS") row.agent_pass++;
     else if (latest.result === "FAIL") row.agent_fail++;
     else if (latest.result === "BLOCKED") row.agent_blocked++;
-  } else if (latest?.execution_type === "automated_fixture_test") {
-    status = "FIXTURE_ONLY";
-    row.fixture_records++;
-  } else if (latest?.execution_type === "human_review") {
-    status = "HUMAN_REVIEW_ONLY";
-    row.human_review_records++;
+  } else if (fixtureRecords.length || humanRecords.length) {
+    status = fixtureRecords.length ? "FIXTURE_ONLY" : "HUMAN_REVIEW_ONLY";
+    row.fixture_records += fixtureRecords.length;
+    row.human_review_records += humanRecords.length;
   } else {
     row.not_run++;
+  }
+  if (latestAgent) {
+    row.fixture_records += fixtureRecords.length;
+    row.human_review_records += humanRecords.length;
   }
   return {
     challenge_id: item.id,
@@ -98,7 +105,7 @@ if (errors.length) {
   const report = {
     generated_at: new Date().toISOString(),
     challenge_specifications: manifest.total_cases,
-    evidence_records: files.length,
+    evidence_records: evidenceRecordCount,
     mastery_rule: "Only latest validated agent_skill_execution evidence with result PASS counts toward agent skill mastery. Fixture tests and human reviews remain separately reported.",
     totals: {
       agent_pass: [...perSkill.values()].reduce((n,x)=>n+x.agent_pass,0),
