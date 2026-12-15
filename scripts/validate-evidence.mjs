@@ -78,6 +78,7 @@ for (const file of files) {
       else {
         if (typeof review.reviewer !== "string" || !review.reviewer.trim()) fail(file, "review.reviewer is required");
         if (!["independent_model","human","automated_checks"].includes(review.method)) fail(file, "review.method must identify an independent reviewer");
+        if (review.method === "independent_model" && review.reviewer === record.environment?.model) fail(file, "independent reviewer must differ from the executing model");
         if (typeof review.approved !== "boolean") fail(file, "review.approved must be boolean");
         if (!Array.isArray(review.criteria_results)) fail(file, "review.criteria_results must be an array");
         else for (const item of review.criteria_results) {
