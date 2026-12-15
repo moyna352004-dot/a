@@ -60,3 +60,50 @@ test("skips a challenge that already has an agent PASS when resuming", async () 
     await rm(dir, { recursive: true, force: true });
   }
 });
+
+
+test("converts a provider-declared PASS without independent review to BLOCKED", async () => {
+  const { readFile, readdir, mkdtemp, writeFile, rm, stat } = await import("node:fs/promises");
+  const { join, relative } = await import("node:path");
+  const providerDir = join(root, "scripts", "providers");
+  const adapterPath = join(providerDir, "test-no-review.mjs");
+  const evidenceRoot = join(root, "qa", "evidence");
+  const before = new Set();
+  for (const entry of await readdir(evidenceRoot, { withFileTypes: true })) {
+    if (entry.isDirectory()) {
+      for (const file of await readdir(join(evidenceRoot, entry.name)).catch(() => [])) before.add(join(entry.name, file));
+    }
+  }
+  await writeFile(adapterPath, [
+    'export const metadata = { model: "test-model", model_version: "test-version", platform: "CI test" };',
+    'export async function runChallenge() { return { output: { sample: "completed" }, result: "PASS", reason: "Deliberately missing independent review." }; }'
+  ].join("\n"));
+  try {
+    const result = spawnSync(process.execPath, [runner, "--execute", "--limit=1"], {
+      cwd: root,
+      encoding: "utf8",
+      env: { ...process.env, SKILL_RUN_APPROVED: "YES", SKILL_AGENT_ADAPTER: "scripts/providers/test-no-review.mjs", GITHUB_SHA: "0000000000000000000000000000000000000000" }
+    });
+    assert.equal(result.status, 0, result.stderr + result.stdout);
+    assert.match(result.stdout, /=> BLOCKED/);
+    const found = [];
+    for (const entry of await readdir(evidenceRoot, { withFileTypes: true })) {
+      if (!entry.isDirectory() || entry.name === "artifacts") continue;
+      for (const file of await readdir(join(evidenceRoot, entry.name))) {
+        if (!file.endsWith(".json")) continue;
+        const path = join(evidenceRoot, entry.name, file);
+        const record = JSON.parse(await readFile(path, "utf8"));
+        if (record.reason?.includes("independent review did not approve")) found.push({ path, record });
+      }
+    }
+    assert.equal(found.length, 1);
+    assert.equal(found[0].record.result, "BLOCKED");
+    await rm(found[0].path, { force: true });
+    const artifact = found[0].record.artifact_refs[0];
+    await rm(join(root, artifact), { force: true });
+  } finally {
+    await rm(adapterPath, { force: true });
+    const check = spawnSync(process.execPath, [join(root, "scripts", "reconcile-challenge-evidence.mjs")], { cwd: root, encoding: "utf8" });
+    assert.equal(check.status, 0, check.stderr + check.stdout);
+  }
+});
