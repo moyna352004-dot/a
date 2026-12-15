@@ -2,14 +2,14 @@
   "title": "Skill execution status register",
   "skill_count": 67,
   "challenge_specs": 3350,
-  "real_executions_evidenced": 12,
+  "real_executions_evidenced": 20,
   "mastered_skills": 0,
   "skills": [
     {
       "skill": "design/brand-discovery",
       "challenge_specs": 50,
-      "executed": 1,
-      "passed": 1,
+      "executed": 2,
+      "passed": 2,
       "failed": 0,
       "blocked": 0,
       "status": "IN_PROGRESS"
@@ -35,11 +35,11 @@
     {
       "skill": "design/contrast",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "design/design-handoff",
@@ -179,8 +179,8 @@
     {
       "skill": "engineering/debugging",
       "challenge_specs": 50,
-      "executed": 1,
-      "passed": 1,
+      "executed": 2,
+      "passed": 2,
       "failed": 0,
       "blocked": 0,
       "status": "IN_PROGRESS"
@@ -215,11 +215,11 @@
     {
       "skill": "engineering/security-review",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "knowledge/tdd",
@@ -314,11 +314,11 @@
     {
       "skill": "knowledge/research-synthesis",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "knowledge/semantic-retrieval",
@@ -332,11 +332,11 @@
     {
       "skill": "knowledge/vault-hygiene",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "shared/cost-license-audit",
@@ -386,8 +386,8 @@
     {
       "skill": "shared/task-planning",
       "challenge_specs": 50,
-      "executed": 1,
-      "passed": 1,
+      "executed": 2,
+      "passed": 2,
       "failed": 0,
       "blocked": 0,
       "status": "IN_PROGRESS"
@@ -575,11 +575,11 @@
     {
       "skill": "web/responsive-layout",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "web/scroll-choreography",
@@ -609,8 +609,8 @@
       "status": "IN_PROGRESS"
     }
   ],
-  "total_passed": 11,
+  "total_passed": 19,
   "total_failed": 0,
   "total_blocked": 1,
-  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-002.md"
+  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-003.md"
 }
