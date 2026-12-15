@@ -2,7 +2,7 @@
   "title": "Skill execution status register",
   "skill_count": 67,
   "challenge_specs": 3350,
-  "real_executions_evidenced": 30,
+  "real_executions_evidenced": 40,
   "mastered_skills": 0,
   "skills": [
     {
@@ -53,47 +53,47 @@
     {
       "skill": "design/gradients-surfaces",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "design/palette-generation",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "design/spacing-layout",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "design/theme-system",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "design/typography-system",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "design/visual-audit",
@@ -107,11 +107,11 @@
     {
       "skill": "design/visual-hierarchy",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "engineering/api-integration",
@@ -134,20 +134,20 @@
     {
       "skill": "engineering/authentication",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "engineering/backend-api",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "engineering/cicd-deployment",
@@ -170,11 +170,11 @@
     {
       "skill": "engineering/database-design",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "engineering/debugging",
@@ -260,11 +260,11 @@
     {
       "skill": "knowledge/knowledge-graph",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "knowledge/knowledge-management",
@@ -609,8 +609,8 @@
       "status": "IN_PROGRESS"
     }
   ],
-  "total_passed": 26,
+  "total_passed": 36,
   "total_failed": 0,
   "total_blocked": 4,
-  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-004.md"
+  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-005.md"
 }
