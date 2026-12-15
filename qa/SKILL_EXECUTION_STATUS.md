@@ -28,12 +28,12 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `engineering/fullstack` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `engineering/requirements` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/security-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/tdd` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/tdd` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/bases-views` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/canvas-mapping` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/capture-ingestion` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/knowledge-graph` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/knowledge-management` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/knowledge-management` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/markdown-authoring` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/memory-governance` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/metadata-taxonomy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -45,38 +45,38 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `shared/documentation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/independent-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/release-qa` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
-| `shared/research` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/research` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/task-planning` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
-| `video/captions-audio` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/captions-audio` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `video/creative-brief` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/creative-strategy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/editing-pipeline` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `video/ffmpeg` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/moviepy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `video/platform-export` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/platform-export` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/remotion` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/render-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/script-storyboard` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/source-rights` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `video/voiceover` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/source-rights` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `video/voiceover` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/3d-web` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/accessibility` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `web/browser-qa` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
-| `web/creative-direction` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/creative-direction` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/design-system-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/frontend-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `web/micro-interactions` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/micro-interactions` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/motion-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/responsive-layout` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/scroll-choreography` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/scroll-choreography` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `web/typography` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/ux-structure` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 
 ## Current totals
 - Skills: 67
 - Challenge specifications generated: 3350
-- Real challenge executions evidenced in this register: 50
-- PASS: 43; FAIL: 0; BLOCKED: 7
+- Real challenge executions evidenced in this register: 60
+- PASS: 51; FAIL: 0; BLOCKED: 9
 - Skills meeting the 50-execution mastery gate: 0
 
 ## Execution protocol
@@ -127,3 +127,10 @@ A GitHub Actions workflow can validate files and generate challenge specificatio
 - 7 PASS and 3 BLOCKED: engineering/cicd-deployment, engineering/code-review, knowledge/bases-views, knowledge/canvas-mapping, knowledge/project-operations, knowledge/semantic-retrieval, shared/cost-license-audit passed; engineering/frontend-implementation, engineering/fullstack, shared/release-qa remain blocked pending a real application runtime or release target.
 - Ten skill instructions were upgraded; three concrete QA fixtures were added.
 - Cumulative evidence: 50 executions, 43 PASS, 0 FAIL, 7 BLOCKED. No skill has reached 50/50.
+
+
+## Latest real execution batch 007
+- [2026-12-15-batch-007.md](execution-batches/2026-12-15-batch-007.md)
+- 8 PASS and 2 BLOCKED: engineering/tdd, knowledge/knowledge-management, shared/research, video/platform-export, video/source-rights, video/voiceover, web/creative-direction, web/micro-interactions passed; video/captions-audio and web/scroll-choreography remain blocked pending authorized media/audio or a rendered browser target.
+- Ten skill instructions were upgraded; five reusable test artifacts were added.
+- Cumulative evidence: 60 executions, 51 PASS, 0 FAIL, 9 BLOCKED. No skill has reached 50/50.
