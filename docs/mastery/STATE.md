@@ -77,3 +77,17 @@ This is static skill-library validation, ledger/register reconciliation, and ben
 3. Continue independent, genuinely runnable skill tests and keep fixture tests distinct from agent executions.
 4. Resolve the human audio review and Remotion runtime/license blockers.
 5. Update the mastery ledger only from reviewed, validated execution evidence; 50 PASS per skill remains the mastery threshold.
+
+
+## Challenge/evidence reconciliation added (2026-12-15)
+
+- Evidence schema and validator now require a `challenge_id` tied to one generated benchmark case.
+- Benchmark manifest includes normalized skill paths and separate source skill-file paths.
+- `scripts/reconcile-challenge-evidence.mjs` produces per-challenge and per-skill status reports. Unknown challenge references and skill-path mismatches fail reconciliation.
+- Only the latest agent execution result per challenge contributes to the agent PASS/FAIL/BLOCKED counts. Automated fixture tests and human reviews are reported separately and cannot be counted as agent mastery.
+- Regression test verifies a fixture PASS remains FIXTURE_ONLY and does not increment agent PASS; temporary test evidence is removed after the test.
+- Full CI run [49561363097](https://github.com/moyna352004-dot/a/actions/runs/49561363097) succeeded, including validator tests, evidence validation, challenge generation, reconciliation regression test, reconciliation, and artifact upload.
+- No persistent execution evidence was added. Ledger remains 88 executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered.
+
+## Next
+Improve skill-specific challenge acceptance criteria, implement an opt-in resumable runner that refuses to run without an explicitly authorized provider, and keep human/runtime blockers explicit. Continue using validated evidence only for ledger changes.
