@@ -6,20 +6,22 @@ description: Research current questions using primary sources, dates, corroborat
 # Evidence Research
 
 ## Inputs
-Research question, time window, region, source requirements, and intended decision.
+Research question, time window, region, source requirements, intended decision, and acceptable uncertainty.
 
 ## Workflow
-1. Break the question into answerable claims and identify what would change the decision.
+1. Break the question into answerable claims and identify what evidence would change the decision.
 2. Search official/primary sources first; use independent secondary sources for context or corroboration.
-3. Record publication/update dates separately from the date an event or policy took effect.
-4. Verify that the source applies to the correct region, product, version, and user category.
+3. Record publication/update dates separately from the date an event, policy, or price took effect.
+4. Verify that each source applies to the correct region, product, version, jurisdiction, and user category.
 5. Corroborate consequential claims and investigate contradictions rather than averaging them away.
-6. Separate direct evidence, inference, opinion, and unknowns.
-7. Cite each material factual claim close to the claim and keep citations attached to the correct scope.
-8. Summarize only what answers the question; state the next verification date for volatile claims.
+6. Check source methodology, incentives, limitations, and whether the cited passage directly supports the claim.
+7. Separate direct evidence, inference, opinion, estimates, and unknowns.
+8. Cite each material factual claim close to the claim and keep citations attached to the correct scope.
+9. Summarize only what answers the question; avoid irrelevant background and unsupported certainty.
+10. State the next verification date or trigger for volatile claims such as policies, prices, availability, and releases.
 
 ## Output contract
-Conclusion, claim/evidence map, dated citations, source limitations, uncertainty, and open questions.
+Conclusion, claim/evidence map, dated citations, source limitations, uncertainty, conflicting evidence, and open questions.
 
 ## Quality and safety gate
-Do not treat stale or out-of-scope sources as current. Never flatten conflicting evidence into certainty.
+Do not treat stale or out-of-scope sources as current. Never flatten conflicting evidence into certainty or invent dates, quotations, or source details.
