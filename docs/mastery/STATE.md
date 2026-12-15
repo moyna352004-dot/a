@@ -104,3 +104,15 @@ Improve skill-specific challenge acceptance criteria, implement an opt-in resuma
 
 ## Next
 Test runner approval gates, adapter path validation, independent review enforcement, and resumable skip behavior. Configure a real provider only after explicit authorization and secure credential setup. Resolve human audio review and Remotion runtime/license blockers separately.
+
+
+## Runner and reconciliation hardening (2026-12-15)
+
+- Runner preflights existing evidence, refuses execution without explicit approval, restricts adapters to `scripts/providers/`, skips challenge IDs already passed, and requires a distinct independent reviewer for PASS.
+- Evidence validator rejects model self-review. Reconciliation requires exact challenge acceptance-criteria parity, keeps fixture/human review counts separate, and preserves an existing validated agent PASS through later BLOCKED retries.
+- Tests cover runner approval gates, adapter sandbox, resume/skip, missing-review PASS downgrade, fixture-only separation, durable PASS semantics, and self-review rejection. Temporary records/adapters are cleaned up.
+- Fixed output-artifact scanning and nested skill evidence lookup issues. Full CI run [49563455924](https://github.com/moyna352004-dot/a/actions/runs/49563455924) succeeded across all steps.
+- Ledger remains 88 executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. No persistent agent execution was created.
+
+## Next
+Audit specialist skill instructions against skill-specific benchmark checks and add integrity tests. Then wait for an explicitly authorized provider adapter before any model executions. Human audio review and Remotion runtime/license verification remain open blockers.
