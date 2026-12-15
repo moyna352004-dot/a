@@ -178,3 +178,18 @@ Five more skill definitions were strengthened with more complete workflows and t
 - `knowledge/metadata-taxonomy`
 
 Total expanded during this continuation: 60 of 67 skill definitions. These edits do not count as executions or mastery.
+
+
+## Final instruction-refinement pass — all 67 skill files covered
+
+The remaining seven skill definitions were expanded with more explicit workflows, acceptance outputs, and safety/verification gates:
+
+- `web/accessibility`
+- `engineering/cicd-deployment`
+- `engineering/frontend-implementation`
+- `video/editing-pipeline`
+- `engineering/authentication`
+- `shared/cost-license-audit`
+- `engineering/fullstack`
+
+**All 67 skill definitions have now been reviewed for structure and strengthened in this continuation.** This means the documentation has Inputs, Workflow, Output contract, and Quality/safety gates; it does not mean 67 skills have been independently executed or mastered.
