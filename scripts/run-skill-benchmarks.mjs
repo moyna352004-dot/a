@@ -1,4 +1,4 @@
-import { readdir, readFile, mkdir, writeFile, stat } from "node:fs/promises";
+import { readdir, readFile, mkdir, writeFile, stat, realpath } from "node:fs/promises";
 import { join, resolve, relative, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 import { randomInt } from "node:crypto";
@@ -58,10 +58,14 @@ if (!execute) {
 if (process.env.SKILL_RUN_APPROVED !== "YES") throw new Error("Execution refused. Set SKILL_RUN_APPROVED=YES only after approving provider usage and any cost.");
 const adapterRel = process.env.SKILL_AGENT_ADAPTER;
 if (!adapterRel) throw new Error("Execution refused. SKILL_AGENT_ADAPTER must point to an adapter inside scripts/providers/.");
-const providerRoot = resolve(root, "scripts", "providers") + sep;
+const providerRootPath = resolve(root, "scripts", "providers");
 const adapterPath = resolve(root, adapterRel);
-if (!adapterPath.startsWith(providerRoot)) throw new Error("Adapter must be located under scripts/providers/.");
-await stat(adapterPath);
+if (!adapterPath.startsWith(providerRootPath + sep)) throw new Error("Adapter must be located under scripts/providers/.");
+const providerRootReal = await realpath(providerRootPath);
+const adapterPathReal = await realpath(adapterPath);
+if (!adapterPathReal.startsWith(providerRootReal + sep)) throw new Error("Adapter symlinks must resolve inside scripts/providers/.");
+const adapterInfo = await stat(adapterPathReal);
+if (!adapterInfo.isFile()) throw new Error("Provider adapter must resolve to a regular file.");
 const adapter = await import(pathToFileURL(adapterPath).href);
 if (typeof adapter.runChallenge !== "function" || !adapter.metadata?.model || !adapter.metadata?.model_version) {
   throw new Error("Adapter must export metadata.model, metadata.model_version, and async runChallenge({ challenge, skillMarkdown }).");
