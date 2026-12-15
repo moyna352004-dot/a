@@ -212,3 +212,16 @@ Next: continue the same targeted audit/strengthening cycle for the remaining sho
 
 ## Resume point
 Continue improving the remaining skill definitions in small audited batches. Preserve skill-specific challenge alignment. Add deterministic fixture tests only where the repository has real executable fixtures. No model provider is configured, so do not claim or fabricate agent executions. Audio human-review and Remotion runtime/license blockers remain open.
+
+
+## Continuation update — all 67 skill instructions refined and deterministic fixtures executed
+
+- Expanded all 67 skill definitions with clearer Inputs, sequential Workflow, Output contract, and Quality/safety gates. The final seven were `web/accessibility`, `engineering/cicd-deployment`, `engineering/frontend-implementation`, `video/editing-pipeline`, `engineering/authentication`, `shared/cost-license-audit`, and `engineering/fullstack`. Full list and limits are documented in `docs/mastery/BENCHMARK-ALIGNMENT-AUDIT.md`.
+- Added CI execution of deterministic repository fixtures: 14 Node tests passed; 4 FastAPI/SQLite tests passed; 1 Playwright browser-to-API bridge test passed; synthetic FFmpeg render/decode passed; Bengali synthetic caption/audio render, ffprobe, and decode passed.
+- Verified [workflow run 49569811753](https://github.com/moyna352004-dot/a/actions/runs/49569811753) completed SUCCESS on Ubuntu 24.04. The CI artifact `super-brain-skill-challenges` (ID `16893802643`, 7,892,302 bytes) includes generated challenge pack and fixture outputs; it expires 2027-01-14.
+- Bengali output was technically rendered and decoded (720x1280 H.264/AAC, 30 fps, about 10.4 seconds, 2.49 MB), but no human listened to it. The audio intelligibility blocker remains unresolved; synthetic output is NOT_VERIFIED for pronunciation/intelligibility.
+- The benchmark alignment audit confirms 67/67 mappings and all 67 skill files have been strengthened. This is documentation/fixture coverage, not 67 mastered skills.
+- Ledger re-read: 67 skills / 88 recorded executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. Fixture tests are kept separate and add no agent mastery credit.
+
+## Resume point
+Next: verify the newest documentation-only CI run, then add fixture coverage for other deterministic assets only where they provide real value without excessive CI cost. A provider-backed 3,350 agent-execution run still requires a configured provider adapter, secure credentials, and explicit cost authorization. Keep the two environment blockers visible: human audio listening and Remotion runtime/license verification.
