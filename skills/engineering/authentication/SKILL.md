@@ -1,26 +1,26 @@
 ---
 name: authentication
-description: Implement secure sign-in, sessions, OAuth, and account lifecycle flows.
+description: Implement secure sign-in, sessions, OAuth callbacks, and account lifecycle flows.
 ---
 
 # Authentication and Sessions
 
 ## Inputs
-Identity provider, application routes, exact production/preview domains, redirect configuration, session model, user roles, and acceptance criteria.
+Identity provider, application routes, exact origins/callbacks, session model, user roles, data boundaries, and acceptance criteria.
 
 ## Workflow
-1. Separate authentication (identity) from authorization (permissions).
-2. Use the provider's official SDK and current documentation; separate browser, server, and provider responsibilities.
-3. Register exact redirect/callback URIs per environment; do not broaden redirects to hide mismatch errors.
-4. Validate OAuth state and PKCE where supported; validate issuer, audience, nonce, signature, and token expiry as required by the provider.
-5. Store sessions in secure HttpOnly cookies with appropriate SameSite/Secure settings; protect refresh tokens and rotate/revoke credentials.
-6. Protect callbacks against CSRF, replay, open redirects, and account-linking confusion.
-7. Enforce roles and resource ownership on the server for every protected operation; never trust client-supplied roles.
-8. Test sign-in/out, refresh, expiry/revocation, denied consent, callback mismatch, multiple accounts, session fixation, and account deletion.
-9. Log security outcomes with correlation IDs while redacting passwords, codes, tokens, cookies, and secrets.
+1. Separate identity verification from authorization and resource ownership.
+2. Use the provider's official SDK and current docs; map browser, server, and provider responsibilities.
+3. Allowlist exact callback origins and paths per environment; never use wildcard redirects to hide mismatch errors.
+4. Use state and PKCE where supported; validate issuer, audience, nonce, signature, expiry, and token type as required.
+5. Store sessions in secure HttpOnly cookies with deliberate Secure/SameSite settings; keep refresh tokens server-side and rotate/revoke them.
+6. Protect callbacks against CSRF, replay, open redirects, session fixation, and unsafe account linking.
+7. Enforce role and tenant/resource ownership on every server-side operation.
+8. Test denied consent, callback mismatch, invalid state, replay, expired/revoked sessions, cross-tenant access, multiple accounts, and deletion.
+9. Log outcomes with correlation IDs while redacting passwords, codes, tokens, cookies, and secrets.
 
 ## Output contract
-Auth sequence/diagram, exact provider configuration checklist, secure storage notes, threat cases, regression tests, and unresolved risks.
+Auth flow, exact provider configuration, session/storage model, threat matrix, negative/regression tests, and unresolved integration risks.
 
 ## Quality and safety gate
-Never expose client secrets or weaken redirect validation. Treat OAuth callback URLs and logs as sensitive operational data.
+Never expose client secrets or weaken redirect validation. A callback allowlist unit test is not proof of a live OAuth integration.
