@@ -44,3 +44,57 @@ test("fixture PASS is mapped but never counted as agent skill mastery", async ()
     spawnSync(process.execPath, [reconciler], { cwd: root, encoding: "utf8" });
   }
 });
+
+
+test("preserves one verified agent PASS when a later retry is BLOCKED", async () => {
+  const { readFile, mkdtemp, writeFile, rm } = await import("node:fs/promises");
+  const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+  const challenge = manifest.cases[0];
+  const dir = await mkdtemp(join(evidenceRoot, ".reconcile-pass-test-"));
+  const criteriaReview = {
+    reviewer: "Independent evaluator",
+    method: "independent_model",
+    approved: true,
+    criteria_results: challenge.acceptance_criteria.map(criterion => ({ criterion, passed: true }))
+  };
+  const base = {
+    challenge_id: challenge.id,
+    skill_path: challenge.skill_path,
+    skill_revision: "0000000000000000000000000000000000000000",
+    input: { task: challenge.task },
+    output: { outcome: "recorded" },
+    acceptance_criteria: challenge.acceptance_criteria,
+    environment: { platform: "CI test", model: "reviewed-agent", model_version: "1.0" },
+    artifact_refs: ["qa/evidence/README.md"]
+  };
+  try {
+    await writeFile(join(dir, "pass.json"), JSON.stringify({
+      ...base,
+      case_id: "SB-AGENT-800001",
+      execution_type: "agent_skill_execution",
+      timestamp_utc: "2026-12-15T00:00:00Z",
+      result: "PASS",
+      reason: "All challenge criteria independently reviewed.",
+      review: criteriaReview
+    }));
+    await writeFile(join(dir, "blocked.json"), JSON.stringify({
+      ...base,
+      case_id: "SB-AGENT-800002",
+      execution_type: "agent_skill_execution",
+      timestamp_utc: "2026-12-15T00:01:00Z",
+      result: "BLOCKED",
+      reason: "A later retry could not run.",
+      review: null
+    }));
+    const validate = spawnSync(process.execPath, [join(root, "scripts", "validate-evidence.mjs")], { cwd: root, encoding: "utf8" });
+    assert.equal(validate.status, 0, validate.stderr + validate.stdout);
+    const run = spawnSync(process.execPath, [reconciler], { cwd: root, encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr + run.stdout);
+    const report = JSON.parse(await (await import("node:fs/promises")).readFile(reportPath, "utf8"));
+    assert.equal(report.challenges[0].status, "PASS");
+    assert.equal(report.skills.find(x => x.skill_path === challenge.skill_path).agent_pass, 1);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+    spawnSync(process.execPath, [reconciler], { cwd: root, encoding: "utf8" });
+  }
+});
