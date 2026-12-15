@@ -14,3 +14,5 @@ The evidence validator checks structure and references. It does not independentl
 ## PASS review requirement
 
 A PASS record must include an explicit independent review. The reviewer must be identified, use `independent_model`, `human`, or `automated_checks`, approve the result, and mark every acceptance criterion as passed. The validator enforces this structure; it does not itself judge the quality or independence of a reviewer.
+
+Independent-model reviews must identify a model different from the executing model. The validator rejects a self-review presented as independent evidence.
