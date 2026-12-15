@@ -14,7 +14,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `design/spacing-layout` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/theme-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/typography-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/visual-audit` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/visual-audit` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/visual-hierarchy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/api-integration` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `engineering/architecture` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -51,32 +51,32 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `video/creative-brief` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/creative-strategy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/editing-pipeline` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
-| `video/ffmpeg` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `video/moviepy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/ffmpeg` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `video/moviepy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/platform-export` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/remotion` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `video/render-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/remotion` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
+| `video/render-qa` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/script-storyboard` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/source-rights` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/voiceover` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/3d-web` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/3d-web` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/accessibility` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `web/browser-qa` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `web/creative-direction` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/design-system-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `web/frontend-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/design-system-implementation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `web/frontend-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/micro-interactions` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/motion-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/motion-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/responsive-layout` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/scroll-choreography` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
-| `web/typography` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/typography` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/ux-structure` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 
 ## Current totals
 - Skills: 67
 - Challenge specifications generated: 3350
-- Real challenge executions evidenced in this register: 60
-- PASS: 51; FAIL: 0; BLOCKED: 9
+- Real challenge executions evidenced in this register: 70
+- PASS: 60; FAIL: 0; BLOCKED: 10
 - Skills meeting the 50-execution mastery gate: 0
 
 ## Execution protocol
@@ -134,3 +134,11 @@ A GitHub Actions workflow can validate files and generate challenge specificatio
 - 8 PASS and 2 BLOCKED: engineering/tdd, knowledge/knowledge-management, shared/research, video/platform-export, video/source-rights, video/voiceover, web/creative-direction, web/micro-interactions passed; video/captions-audio and web/scroll-choreography remain blocked pending authorized media/audio or a rendered browser target.
 - Ten skill instructions were upgraded; five reusable test artifacts were added.
 - Cumulative evidence: 60 executions, 51 PASS, 0 FAIL, 9 BLOCKED. No skill has reached 50/50.
+
+
+## Latest real execution batch 008
+- [2026-12-15-batch-008.md](execution-batches/2026-12-15-batch-008.md)
+- 9 PASS and 1 BLOCKED: design/visual-audit, video/ffmpeg, video/moviepy, video/render-qa, web/3d-web, web/design-system-implementation, web/frontend-design, web/motion-design, web/typography passed; video/remotion is blocked because its package/runtime is unavailable.
+- Ten skill instructions were upgraded; responsive browser and media QA fixtures/scripts were added.
+- All 67 distinct skill paths have now received at least one execution attempt.
+- Cumulative evidence: 70 executions, 60 PASS, 0 FAIL, 10 BLOCKED. No skill has reached 50/50.
