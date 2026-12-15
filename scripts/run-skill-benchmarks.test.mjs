@@ -18,6 +18,19 @@ test("defaults to a read-only plan and does not require provider credentials", (
 });
 
 
+test("spread plan gives first-pass coverage to all 67 skills", () => {
+  const result = spawnSync(process.execPath, [runner, "--limit=67", "--spread"], {
+    cwd: root,
+    encoding: "utf8"
+  });
+  assert.equal(result.status, 0, result.stderr + result.stdout);
+  const selectedPaths = result.stdout.split("\n")
+    .filter(line => line.includes(" | "))
+    .map(line => line.split(" | ")[1].trim());
+  assert.equal(selectedPaths.length, 67);
+  assert.equal(new Set(selectedPaths).size, 67);
+});
+
 test("refuses execution without explicit approval", () => {
   const result = spawnSync(process.execPath, [runner, "--execute", "--limit=1"], {
     cwd: root,
