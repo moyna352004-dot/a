@@ -20,31 +20,31 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `engineering/architecture` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/authentication` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/backend-api` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/cicd-deployment` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `engineering/code-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/cicd-deployment` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `engineering/code-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/database-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/debugging` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
-| `engineering/frontend-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `engineering/fullstack` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/frontend-implementation` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
+| `engineering/fullstack` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `engineering/requirements` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/security-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/tdd` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `knowledge/bases-views` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `knowledge/canvas-mapping` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/bases-views` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `knowledge/canvas-mapping` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/capture-ingestion` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/knowledge-graph` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/knowledge-management` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/markdown-authoring` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/memory-governance` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/metadata-taxonomy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/project-operations` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/project-operations` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/research-synthesis` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/semantic-retrieval` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/semantic-retrieval` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/vault-hygiene` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `shared/cost-license-audit` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/cost-license-audit` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/documentation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/independent-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `shared/release-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/release-qa` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `shared/research` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `shared/task-planning` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
 | `video/captions-audio` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -120,3 +120,10 @@ A GitHub Actions workflow can validate files and generate challenge specificatio
 - 10 applied skill executions, all PASS: design/gradients-surfaces, design/palette-generation, design/spacing-layout, design/theme-system, design/typography-system, design/visual-hierarchy, engineering/authentication, engineering/backend-api, engineering/database-design, knowledge/knowledge-graph.
 - The same 10 skill instructions were materially upgraded and their exact revisions are recorded in the batch report.
 - Cumulative evidence: 40 executions, 36 PASS, 0 FAIL, 4 BLOCKED. No skill has reached 50/50.
+
+
+## Latest real execution batch 006
+- [2026-12-15-batch-006.md](execution-batches/2026-12-15-batch-006.md)
+- 7 PASS and 3 BLOCKED: engineering/cicd-deployment, engineering/code-review, knowledge/bases-views, knowledge/canvas-mapping, knowledge/project-operations, knowledge/semantic-retrieval, shared/cost-license-audit passed; engineering/frontend-implementation, engineering/fullstack, shared/release-qa remain blocked pending a real application runtime or release target.
+- Ten skill instructions were upgraded; three concrete QA fixtures were added.
+- Cumulative evidence: 50 executions, 43 PASS, 0 FAIL, 7 BLOCKED. No skill has reached 50/50.
