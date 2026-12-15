@@ -6,23 +6,22 @@ description: Write portable, structured Markdown notes.
 # Markdown Knowledge Authoring
 
 ## Inputs
-topic, audience, source, note purpose.
+Topic, audience, source material, note purpose, destination system, and portability constraints.
 
 ## Workflow
-1. Use a descriptive title.
-
-2. Start with a concise summary.
-
-3. Organize with meaningful headings.
-
-4. Use tables only when comparison benefits.
-
-5. Add links and source citations.
-
-6. Keep files portable and avoid app-specific syntax unless needed.
+1. Choose a title that describes the subject rather than a vague label.
+2. Start with a short summary that states the note's purpose and key conclusion.
+3. Organize content from overview to detail with meaningful, non-redundant headings.
+4. Separate facts, decisions, instructions, examples, and open questions so readers can scan them.
+5. Use lists for sequences, tables for genuine comparisons, and code fences for literal commands or data.
+6. Add internal links, external sources, publication dates, and provenance close to the claims they support.
+7. Use frontmatter only for stable, useful metadata; follow the vault's property and date conventions.
+8. Keep links relative where portability requires it. Avoid app-specific embeds or syntax unless the destination explicitly supports them.
+9. Check heading order, link validity, code formatting, spelling, and readability on mobile-width screens.
+10. Split oversized notes when distinct topics need independent retrieval; link the resulting notes together.
 
 ## Output contract
-Clean Markdown note with links and provenance.
+A clean Markdown note with title, concise summary, structured sections, source links/provenance, useful metadata, and valid portable syntax.
 
 ## Quality and safety gate
-Avoid giant notes, excessive tags, and formatting that breaks outside one app.
+Do not invent citations or metadata. Avoid giant notes, excessive tags, empty headings, and formatting that breaks outside one application. Preserve quoted source meaning and mark uncertainty.
