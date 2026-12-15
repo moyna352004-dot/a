@@ -225,3 +225,16 @@ Continue improving the remaining skill definitions in small audited batches. Pre
 
 ## Resume point
 Next: verify the newest documentation-only CI run, then add fixture coverage for other deterministic assets only where they provide real value without excessive CI cost. A provider-backed 3,350 agent-execution run still requires a configured provider adapter, secure credentials, and explicit cost authorization. Keep the two environment blockers visible: human audio listening and Remotion runtime/license verification.
+
+## Deadline sprint update — balanced runner and 35-pass mastery target (2026-12-15)
+
+- Main branch work added provider-adapter realpath/symlink containment checks and a regression test proving an adapter symlink cannot escape `scripts/providers/`.
+- Added `--spread` round-robin planning and a regression test for first-pass coverage across all 67 skills. The batch limit was raised to 67 so a 67-skill first pass can be previewed.
+- Kept 50 challenge specifications per skill as a pool; changed the mastery target to 35 distinct challenge-linked agent PASS outcomes per skill (2,345 total), including at least five advanced-level PASS cases per skill.
+- Separated legacy aggregate PASS counts from new challenge-linked mastery evidence. The ledger currently has 88 historical executions / 78 PASS / 0 FAIL / 10 BLOCKED, but challenge-linked PASS=0, advanced PASS=0, mastered=0.
+- `scripts/validate-skills.mjs` now checks challenge-linked and advanced PASS totals, requires 35 plus 5 advanced cases for MASTERED, and checks the expanded Markdown register.
+- Verified CI run [49577185124](https://github.com/moyna352004-dot/a/actions/runs/49577185124) succeeded with runner symlink containment test and prior deterministic fixtures. The later spread-test run [49577457792](https://github.com/moyna352004-dot/a/actions/runs/49577457792) exposed a batch-limit mismatch (the runner cap was 50 while the spread test requested 67); the cap was corrected to 67. Latest full verification for the 35-pass ledger/register change is pending.
+- No new agent-skill execution evidence was created. No provider API, secret, paid inference, or background agent job has been started.
+
+## Resume point
+Verify the latest CI run after the runner limit and ledger/register changes. If it passes, inspect the workflow artifact and confirm the challenge-linked counts remain zero. Actual agent practice still needs an approved provider adapter and secure credentials; do not fabricate PASS or claim 35-case mastery.
