@@ -38,6 +38,26 @@ test("rejects adapters outside scripts/providers", () => {
   assert.match(result.stderr, /Adapter must be located under scripts\/providers/);
 });
 
+test("rejects provider adapter symlinks that escape scripts/providers", async () => {
+  const { mkdir, symlink, unlink, rm } = await import("node:fs/promises");
+  const providerDir = join(root, "scripts", "providers");
+  const linkPath = join(providerDir, "test-symlink-escape.mjs");
+  await mkdir(providerDir, { recursive: true });
+  await symlink(runner, linkPath);
+  try {
+    const result = spawnSync(process.execPath, [runner, "--execute", "--limit=1"], {
+      cwd: root,
+      encoding: "utf8",
+      env: { ...process.env, SKILL_RUN_APPROVED: "YES", SKILL_AGENT_ADAPTER: "scripts/providers/test-symlink-escape.mjs" }
+    });
+    assert.notEqual(result.status, 0);
+    assert.match(result.stderr, /Adapter symlinks must resolve inside scripts\/providers/);
+  } finally {
+    await unlink(linkPath).catch(() => {});
+    await rm(providerDir, { recursive: true, force: true }).catch(() => {});
+  }
+});
+
 test("skips a challenge that already has an agent PASS when resuming", async () => {
   const { readFile, mkdtemp, writeFile, rm } = await import("node:fs/promises");
   const { join } = await import("node:path");
