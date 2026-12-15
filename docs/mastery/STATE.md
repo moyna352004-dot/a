@@ -91,3 +91,16 @@ This is static skill-library validation, ledger/register reconciliation, and ben
 
 ## Next
 Improve skill-specific challenge acceptance criteria, implement an opt-in resumable runner that refuses to run without an explicitly authorized provider, and keep human/runtime blockers explicit. Continue using validated evidence only for ledger changes.
+
+
+## Opt-in execution runner and skill-specific benchmarks (2026-12-15)
+
+- Added bounded resumable runner `scripts/run-skill-benchmarks.mjs`; read-only plan is the default. Execution requires explicit `--execute`, a provider adapter inside `scripts/providers/`, and `SKILL_RUN_APPROVED=YES`.
+- Runner skips challenge IDs already having agent PASS evidence, runs sequentially, writes evidence/artifacts, and validates/reconciles after the batch. A proposed PASS without independent approval of every criterion is converted to BLOCKED.
+- Added adapter contract/security documentation and tests for the read-only default and independent-review requirement. No provider is configured, no secret was added, and no paid execution was started.
+- All 67 skills now have skill-specific acceptance checks in the benchmark generator; missing mappings fail generation.
+- Full CI run [49562307465](https://github.com/moyna352004-dot/a/actions/runs/49562307465) succeeded across all validation, test, generation, reconciliation, and artifact-upload steps.
+- Ledger remains 88 executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. QA tests created no persistent execution records.
+
+## Next
+Test runner approval gates, adapter path validation, independent review enforcement, and resumable skip behavior. Configure a real provider only after explicit authorization and secure credential setup. Resolve human audio review and Remotion runtime/license blockers separately.
