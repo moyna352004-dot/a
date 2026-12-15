@@ -6,20 +6,22 @@ description: Verify rendered interfaces, working interactions, navigation, and r
 # Browser QA
 
 ## Inputs
-Running app or HTML fixture, routes, target browsers/viewports, acceptance criteria, and test accounts if needed.
+Running app or HTML fixture, exact build/commit, routes, target browsers/viewports, acceptance criteria, and authorized test accounts.
 
 ## Workflow
-1. Identify the exact build/commit, route list, and critical user journeys.
-2. Test narrow, medium, and wide viewports; record viewport and document dimensions.
-3. Inspect console errors, failed requests, and page exceptions.
-4. Exercise navigation, links/deep links, forms, dialogs, downloads, keyboard focus, and status feedback.
-5. Test empty/error/loading/success states and repeated/rapid actions.
-6. Verify reload, back/forward, and direct route entry.
-7. Capture screenshots or exact reproduction notes for defects; distinguish fixture results from production.
-8. Re-run affected flows after fixes and record browser/version.
+1. Identify the exact build/commit, environment, route list, and critical user journeys.
+2. Define a route/viewport matrix and select representative narrow, medium, wide, and zoomed layouts.
+3. Open each route directly and through in-app navigation; verify reload, back/forward, and deep-link behavior.
+4. Inspect console errors, failed requests, page exceptions, and unexpected redirects.
+5. Exercise links, forms, validation, dialogs, downloads, keyboard focus, menus, and status feedback.
+6. Test empty, loading, error, success, permission, offline, and retry states.
+7. Test rapid repeated actions, cancellation, slow responses, and duplicate submissions.
+8. Verify responsive overflow, focus visibility, touch targets, and text scaling.
+9. Capture screenshots or exact reproduction notes with browser/version, viewport, and build identifier.
+10. Re-run affected journeys after fixes and record verified versus untested areas.
 
 ## Output contract
-Route/viewport matrix, interaction results, console/network findings, screenshots/reproduction notes, and unresolved risks.
+Route/viewport matrix, build/browser versions, interaction results, console/network findings, screenshots or reproduction notes, regression status, and unresolved risks.
 
 ## Quality and safety gate
-Never report a browser check that was not actually performed. A static fixture pass does not certify an unrelated production app.
+Never report a browser check that was not actually performed. A static fixture pass does not certify an unrelated production app. Use only authorized test accounts and avoid destructive production actions.
