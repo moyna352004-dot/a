@@ -166,7 +166,7 @@ try {
     if (ledger[field] !== total) errors.push(`Execution ledger aggregate ${field}=${ledger[field]} does not match per-skill sum ${total}`);
   }
 
-  const registerRows = [...register.matchAll(/^\| \`([^\`]+)\` \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| ([A-Z_]+) \|$/gm)];
+  const registerRows = [...register.matchAll(/^\| `([^`]+)` \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| ([A-Z_]+) \|$/gm)];
   if (registerRows.length !== ledgerSkills.length) {
     errors.push(`Markdown execution register has ${registerRows.length} skill rows; expected ${ledgerSkills.length}`);
   }
