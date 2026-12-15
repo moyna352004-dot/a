@@ -4,7 +4,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 
 | Skill | Specs generated | Real executions | PASS | FAIL | BLOCKED | Status |
 |---|---:|---:|---:|---:|---:|---|
-| `design/brand-discovery` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
+| `design/brand-discovery` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/color-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/component-tokens` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/contrast` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -23,7 +23,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `engineering/cicd-deployment` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/code-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/database-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/debugging` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
+| `engineering/debugging` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/frontend-implementation` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `engineering/fullstack` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `engineering/requirements` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -46,7 +46,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `shared/independent-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/release-qa` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `shared/research` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `shared/task-planning` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
+| `shared/task-planning` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/captions-audio` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `video/creative-brief` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/creative-strategy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -75,8 +75,8 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 ## Current totals
 - Skills: 67
 - Challenge specifications generated: 3350
-- Real challenge executions evidenced in this register: 70
-- PASS: 60; FAIL: 0; BLOCKED: 10
+- Real challenge executions evidenced in this register: 80
+- PASS: 70; FAIL: 0; BLOCKED: 10
 - Skills meeting the 50-execution mastery gate: 0
 
 ## Execution protocol
@@ -142,3 +142,10 @@ A GitHub Actions workflow can validate files and generate challenge specificatio
 - Ten skill instructions were upgraded; responsive browser and media QA fixtures/scripts were added.
 - All 67 distinct skill paths have now received at least one execution attempt.
 - Cumulative evidence: 70 executions, 60 PASS, 0 FAIL, 10 BLOCKED. No skill has reached 50/50.
+
+
+## Latest real execution batch 009
+- [2026-12-15-batch-009.md](execution-batches/2026-12-15-batch-009.md)
+- 10 PASS and 0 BLOCKED across design/palette-generation, engineering/debugging, engineering/authentication, knowledge/knowledge-graph, shared/task-planning, shared/research, video/platform-export, web/responsive-layout, design/brand-discovery, and engineering/architecture.
+- Eight skill instruction files were strengthened and ten concrete artifacts/regression fixtures were added.
+- Cumulative evidence: 80 executions, 70 PASS, 0 FAIL, 10 BLOCKED. No skill has reached 50/50.
