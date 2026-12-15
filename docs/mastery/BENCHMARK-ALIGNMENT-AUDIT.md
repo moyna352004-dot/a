@@ -64,3 +64,21 @@ A second pass expanded five more concise skill files with clearer workflows, ric
 - `knowledge/memory-governance`
 
 Total expanded in this continuation: 15 skill definitions. These are documentation improvements, not execution evidence.
+
+
+## Third and fourth instruction-refinement passes
+
+Two additional batches expanded ten skill definitions with clearer end-to-end steps, verification outputs, and quality gates:
+
+- `design/color-system`
+- `video/creative-strategy`
+- `design/visual-hierarchy`
+- `engineering/security-review`
+- `engineering/tdd`
+- `design/spacing-layout`
+- `engineering/debugging`
+- `web/responsive-layout`
+- `design/brand-discovery`
+- `knowledge/semantic-retrieval`
+
+Total skill definitions expanded during this continuation: 25. The edits improve instructions; they do not create practice runs or mastery evidence.
