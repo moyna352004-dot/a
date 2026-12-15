@@ -24,9 +24,9 @@ test("fixture PASS is mapped but never counted as agent skill mastery", async ()
     timestamp_utc: "2026-12-15T00:00:00Z",
     input: { task: "temporary reconciliation test" },
     output: { outcome: "fixture completed" },
-    acceptance_criteria: ["The challenge is linked to its skill."],
+    acceptance_criteria: challenge.acceptance_criteria,
     result: "PASS",
-    review: { reviewer: "Temporary QA", method: "automated_checks", approved: true, criteria_results: ["The challenge is linked to its skill."].map(criterion => ({ criterion, passed: true })) },
+    review: { reviewer: "Temporary QA", method: "automated_checks", approved: true, criteria_results: challenge.acceptance_criteria.map(criterion => ({ criterion, passed: true })) },
     reason: "Temporary test record only.",
     environment: { platform: "GitHub Actions", runtime: "Node.js", runtime_version: "22" },
     artifact_refs: ["qa/evidence/README.md"]
