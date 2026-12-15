@@ -3,7 +3,7 @@
 **Snapshot date:** 2026-12-15  
 **Repository:** [moyna352004-dot/a](https://github.com/moyna352004-dot/a)  
 **Default branch:** `main`  
-**Inspected tree:** `27e4fa384ec60a92837b8fcf31bbdb859433b94a`
+**Inspected tree:** `21da1520a1c2108b255e359fdd0949569fb063da`
 
 ## Repository inventory
 
@@ -32,7 +32,7 @@ Generated challenge specifications are not executions and do not count toward ma
 
 ## Reconciliation defect found
 
-At inspection, `qa/SKILL_EXECUTION_STATUS.md` had 67 rows but disagreed with the JSON source of truth on 18 skill rows. Its totals were 67 executions / 65 PASS / 10 BLOCKED, while the JSON ledger totals were 88 / 78 / 10. The Markdown table has now been regenerated from the JSON ledger so per-skill rows match.
+At inspection, `qa/SKILL_EXECUTION_STATUS.md` had 67 rows but disagreed with the JSON source of truth on 18 skill rows. Its totals were 67 executions / 65 PASS / 10 BLOCKED, while the JSON ledger totals were 88 / 78 / 10. The Markdown table has now been regenerated from the JSON ledger so per-skill rows match. A follow-up CI validator now checks skill-path membership, duplicate/missing ledger rows, per-skill arithmetic, aggregate totals, mastery status consistency, and exact Markdown-to-JSON row parity.
 
 ## CI status
 
@@ -40,9 +40,10 @@ Latest observed workflow run for the inspected main commit:
 - Run: [49537835931](https://github.com/moyna352004-dot/a/actions/runs/49537835931)
 - Workflow: Validate Skill Library
 - Conclusion: success
-- Head commit: `27e4fa384ec60a92837b8fcf31bbdb859433b94a`
+- Head commit: `21da1520a1c2108b255e359fdd0949569fb063da`
+- Follow-up run after adding ledger reconciliation checks: [49545364260](https://github.com/moyna352004-dot/a/actions/runs/49545364260), run #180, conclusion: success.
 
-This is static skill-library validation and benchmark-spec generation. It is not evidence that 3,350 skill executions have run.
+This is static skill-library validation, ledger/register reconciliation, and benchmark-spec generation. It is not evidence that 3,350 skill executions have run.
 
 ## Scope and verification limitations
 
