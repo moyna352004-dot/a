@@ -30,3 +30,13 @@ The review must identify a reviewer, use method `independent_model`, `human`, or
 The runner resumes by skipping challenge IDs that already have a recorded agent PASS. It writes a unique evidence record and output artifact per run, then validates and reconciles. It processes sequentially and accepts a maximum of 50 challenges per invocation. It does not modify the mastery ledger; ledger changes remain a separately reviewed operation.
 
 No provider adapter, API key, or paid execution has been configured in this repository by this change. Do not set the approval variable until provider and cost are understood.
+
+## Balanced first-pass coverage
+
+To preview one not-yet-passed challenge for each skill before selecting second-round challenges, use:
+
+```sh
+node scripts/run-skill-benchmarks.mjs --limit=67 --spread
+```
+
+The `--spread` option selects round-robin across skill paths, so a 67-case plan covers all 67 skills when each has an eligible challenge. It is still plan-only unless `--execute` is supplied. The current runner executes sequentially; `--spread` is a fairness/order option, not parallel execution. Provider approval, a valid adapter, and secure credentials remain required for actual agent runs.
