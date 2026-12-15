@@ -55,6 +55,8 @@ jobs:
         run: node scripts/validate-skills.mjs
       - name: Test structured evidence validator
         run: node --test scripts/validate-evidence.test.mjs
+      - name: Test independent evidence review policy
+        run: node --test scripts/validate-evidence.review.test.mjs
       - name: Validate structured execution evidence
         run: node scripts/validate-evidence.mjs
       - name: Generate 50 challenge specifications per skill
