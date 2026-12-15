@@ -72,7 +72,8 @@ for (const skill of skills) {
     cases.push({
       id: skill.name + "-" + String(i + 1).padStart(2, "0"),
       skill: skill.name,
-      skill_path: skill.path,
+      skill_path: skill.path.replace(/^skills\//, "").replace(/\/SKILL\.md$/, ""),
+      skill_file_path: skill.path,
       description: skill.description,
       attempt: i + 1,
       level,
