@@ -63,6 +63,16 @@ jobs:
         run: node scripts/generate-skill-benchmarks.mjs
       - name: Test benchmark pack integrity
         run: node --test scripts/validate-skill-benchmarks.test.mjs
+      - name: Run deterministic Node fixtures
+        run: node --test qa/fixtures/oauth-redirect-policy.test.mjs qa/fixtures/progress.test.mjs qa/fixtures/search-controller.test.mjs
+      - name: Set up Python for FastAPI fixture
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned FastAPI fixture dependencies
+        run: python -m pip install fastapi==0.115.12 pydantic==2.11.4 httpx==0.28.1 pytest==8.3.5
+      - name: Run FastAPI and SQLite fixture tests
+        run: python -m pytest -q qa/fixtures/fullstack/test_app.py
       - name: Test resumable runner safe default
         run: node --test scripts/run-skill-benchmarks.test.mjs
       - name: Test challenge evidence reconciliation
