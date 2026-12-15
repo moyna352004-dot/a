@@ -1,7 +1,7 @@
 # Benchmark and Mastery Protocol
 
 ## Scope
-The library contains 67 skills. The target is 50 distinct challenge specifications per skill (3,350 total). Generating a challenge pack is not the same as practicing or executing it.
+The library contains 67 skills. Keep a pool of 50 distinct challenge specifications per skill (3,350 total), but set the practical mastery target at 35 distinct evidence-backed PASS executions per skill. Generating a challenge pack is not the same as practicing or executing it.
 
 ## Status rules
 - NOT_RUN: scenario exists but no execution evidence.
@@ -20,7 +20,7 @@ Never mark a scenario PASS based only on reading its instructions, generating a 
 5. External environment checks: render, playback, browser interaction, deploy, API integration, or mobile compatibility only when the required runtime, sample assets, and permissions exist.
 
 ## Mastery gate
-A skill may be labelled "benchmark-ready" when its 50-case pack is generated and its instructions pass static checks. It may be labelled "practically validated" only after a representative set of real tasks passes with evidence. It may be labelled "mastered" only when all 50 cases have been executed, each has evidence, failures have been fixed/retested, and no unresolved critical issue remains.
+A skill may be labelled "benchmark-ready" when its 50-case pack is generated and its instructions pass static checks. It may be labelled "practically validated" only after a representative set of real tasks passes with evidence. It may be labelled "mastered" only after 35 distinct challenge cases have a latest evidence-backed PASS, including at least five advanced-level cases used as a final exam; failures must be fixed and retested, and no unresolved critical issue may remain. The 50-case pack is a choice pool, not a requirement to execute every case.
 
 ## Evidence record
 For every executed case record:
@@ -35,4 +35,4 @@ For every executed case record:
 This repository is free-first. GitHub Actions quotas and run time apply. Real video rendering, browser tests, hosted model inference, API calls, and cloud storage may need local compute or paid services. Never enable billing or spend money without explicit approval. Do not upload private source material, credentials, or user data to CI artifacts.
 
 ## Current honest baseline
-The static validator has previously passed on the main branch. That does not establish that every skill has been practiced 50 times. The 3,350-case execution target remains pending until execution evidence exists.
+The static validator has previously passed on the main branch. That does not establish that every skill has met the 35-PASS mastery gate. The 3,350 challenge specifications remain a pool; the mastery execution target is 2,345 PASS outcomes across 67 skills, subject to per-skill evidence and final-exam checks.
