@@ -89,6 +89,7 @@ function nonempty(value) {
 }
 function reviewedPass(review, criteria) {
   if (!review || review.approved !== true || typeof review.reviewer !== "string" || !review.reviewer.trim() || !["independent_model","human","automated_checks"].includes(review.method)) return false;
+  if (review.method === "independent_model" && review.reviewer === adapter.metadata.model) return false;
   if (!Array.isArray(review.criteria_results)) return false;
   const passedCriteria = new Set(review.criteria_results.filter(x => x?.passed === true).map(x => x.criterion));
   return criteria.every(x => passedCriteria.has(x));
