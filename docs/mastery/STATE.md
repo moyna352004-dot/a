@@ -116,3 +116,15 @@ Test runner approval gates, adapter path validation, independent review enforcem
 
 ## Next
 Audit specialist skill instructions against skill-specific benchmark checks and add integrity tests. Then wait for an explicitly authorized provider adapter before any model executions. Human audio review and Remotion runtime/license verification remain open blockers.
+
+
+## Skill-specific benchmark alignment audit (2026-12-15)
+
+- Automated path check confirms 67/67 skill files have a corresponding skill-specific benchmark mapping; missing mappings cause benchmark generation to fail.
+- Ten representative skill documents across all six categories were manually spot-checked; their benchmark checks align with their documented workflows and quality gates. See `docs/mastery/BENCHMARK-ALIGNMENT-AUDIT.md` for scope and limitations.
+- Reconciliation rejects evidence with acceptance criteria that do not exactly match its challenge. Tests cover mismatch rejection, fixture-only separation, and durable PASS through later BLOCKED retries.
+- Full CI run [49564023075](https://github.com/moyna352004-dot/a/actions/runs/49564023075) succeeded, including the new evidence/review/runner/reconciliation checks and challenge artifact upload.
+- Ledger remains 88 executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. No persistent skill execution evidence was added.
+
+## Next
+Continue reviewing skill instructions and add deterministic fixture tests only where supported by real fixtures. Provider-backed agent execution remains opt-in and unconfigured; no cost or model calls without explicit authorization. Audio human review and Remotion runtime/license blockers remain open.
