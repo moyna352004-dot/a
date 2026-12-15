@@ -139,3 +139,16 @@ Five more skill files were expanded with additional verification and delivery sa
 - `video/captions-audio`
 
 Total expanded during this continuation: 45 skill definitions. The captions/audio skill now explicitly requires human listening before publication-quality claims; the actual human review remains a separate open blocker.
+
+
+## Tenth instruction-refinement pass
+
+Five additional skill definitions were strengthened with more explicit inputs, edge cases, verification, and delivery gates:
+
+- `design/gradients-surfaces`
+- `design/visual-audit`
+- `engineering/backend-api`
+- `knowledge/knowledge-management`
+- `video/render-qa`
+
+Total expanded during this continuation: 50 of the 67 skill definitions. These edits do not count as skill executions or mastery evidence.
