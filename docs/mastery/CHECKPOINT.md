@@ -121,3 +121,14 @@ On the next `continue`, re-read this file and the current JSON ledger, verify co
 
 ## Next exact task
 Build a resumable execution mechanism only where a real execution engine and authorized runtime are available. The current GitHub connector can edit/read repository contents and inspect Actions, but cannot dispatch workflows or execute a repository terminal. Do not fabricate 50 agent runs. Next safe repository work: add focused automated tests for the evidence validator itself, inspect and improve the benchmark-to-evidence mapping, and design an opt-in model runner that requires an explicitly configured provider credential and never runs or bills without it. Keep deterministic fixture evidence separate from agent execution counts.
+
+
+## Continuation update — evidence validator regression coverage
+
+- Added `scripts/validate-evidence.test.mjs` with regression tests for a valid artifact-backed record, duplicate case IDs, missing artifacts, non-UTC timestamps, and missing model identity on agent executions.
+- Updated CI to run `node --test scripts/validate-evidence.test.mjs` before validating repository evidence.
+- Verified Actions run [49548235848](https://github.com/moyna352004-dot/a/actions/runs/49548235848) completed SUCCESS. Both normalize and validate jobs succeeded; the test step, evidence validation, skill validation, and benchmark generation all completed successfully.
+- Main branch tested at commit `6ee676642bd96bb2e929e64d9347bfed0335e0e2`. No structured execution records were created by these regression tests; they use temporary files and clean them up. Skill execution ledger remains unchanged at 88 total / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered.
+
+## Resume point
+Next: review generated challenge pack and add a resumable mapping/ingestion layer that refuses to promote NOT_RUN cases without matching validated evidence. Do not add a provider-backed agent runner until an authorized, cost-approved execution provider is available. Keep the two environment blockers documented and continue feasible independent work.
