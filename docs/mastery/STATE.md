@@ -128,3 +128,15 @@ Audit specialist skill instructions against skill-specific benchmark checks and 
 
 ## Next
 Continue reviewing skill instructions and add deterministic fixture tests only where supported by real fixtures. Provider-backed agent execution remains opt-in and unconfigured; no cost or model calls without explicit authorization. Audio human review and Remotion runtime/license blockers remain open.
+
+
+## Skill instruction refinements and benchmark integrity (2026-12-15)
+
+- Expanded ten concise skill files with more detailed workflows, output contracts, and safety/verification gates.
+- Alignment audit documents 67/67 benchmark mappings and a ten-skill manual spot-check; it explicitly states this is not a complete 67-file manual review.
+- Added benchmark integrity regression test verifying 3,350 unique challenge specs, exactly 50 per skill, expected level distribution, two skill-specific checks per challenge, path consistency, and NOT_RUN/no-evidence initial state.
+- CI run [49564850123](https://github.com/moyna352004-dot/a/actions/runs/49564850123) succeeded with benchmark integrity and all existing evidence/runner/reconciliation tests.
+- Ledger unchanged: 88 executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered.
+
+## Next
+Continue improving remaining skill definitions and add deterministic fixture tests only where real repository fixtures support them. Keep model executions opt-in and evidence-backed. Audio human review and Remotion runtime/license checks remain open blockers.
