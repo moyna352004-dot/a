@@ -91,6 +91,8 @@ jobs:
         run: bash qa/fixtures/render-bengali-promo.sh qa/generated/fixture-results/bengali-promo | tee qa/generated/fixture-results/bengali-promo-render.txt
       - name: Test resumable runner safe default
         run: node --test scripts/run-skill-benchmarks.test.mjs
+      - name: Preview balanced first-pass plan across all 67 skills
+        run: node scripts/run-skill-benchmarks.mjs --limit=67 --spread | tee qa/generated/skill-first-pass-plan.txt
       - name: Test challenge evidence reconciliation
         run: node --test scripts/reconcile-challenge-evidence.test.mjs
       - name: Reconcile challenge evidence
