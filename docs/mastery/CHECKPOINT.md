@@ -132,3 +132,18 @@ Build a resumable execution mechanism only where a real execution engine and aut
 
 ## Resume point
 Next: review generated challenge pack and add a resumable mapping/ingestion layer that refuses to promote NOT_RUN cases without matching validated evidence. Do not add a provider-backed agent runner until an authorized, cost-approved execution provider is available. Keep the two environment blockers documented and continue feasible independent work.
+
+
+## Continuation update — resumable challenge/evidence reconciliation
+
+- Added required `challenge_id` to the structured evidence schema and validator. Every evidence record now identifies one generated benchmark challenge as well as its skill path.
+- Updated `scripts/generate-skill-benchmarks.mjs` so challenge entries carry normalized `skill_path` values (for example `design/brand-discovery`) and a separate `skill_file_path`.
+- Added `scripts/reconcile-challenge-evidence.mjs`. It joins evidence records to the 3,350 generated challenge specifications, rejects unknown challenge IDs and skill-path mismatches, and emits `qa/generated/challenge-evidence-status.json`. Only agent-skill execution records count toward agent PASS/FAIL/BLOCKED; fixture tests and human reviews remain separately classified. Every challenge without an agent execution remains NOT_RUN (or explicitly fixture/review-only).
+- Added `scripts/reconcile-challenge-evidence.test.mjs`, a temporary-record regression test proving that an automated fixture PASS is not promoted to agent mastery. The temporary record is removed and reconciliation rerun after the test.
+- CI workflow now runs both evidence-validator tests and challenge-reconciliation tests, validates records, generates the 3,350 challenge specifications, reconciles evidence, and uploads both challenge definitions and reconciliation status.
+- Verified [Actions run 49561363097](https://github.com/moyna352004-dot/a/actions/runs/49561363097) completed SUCCESS at commit `cfd58c617a973fd52d4bb79e8e6cd2c210a4f249`. All steps passed, including challenge generation, reconciliation test, reconciliation, and artifact upload.
+- No persistent evidence record was added; the regression fixture was temporary. The mastery ledger remains unchanged: 88 executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. Generated challenges are still specifications, not executions.
+- Two earlier CI attempts failed because of an invalid path-normalization expression in the generated manifest. The expression was corrected and the latest full run above passed; those failed runs remain in Actions history for audit.
+
+## Resume point
+Next: inspect the per-skill skill definitions and benchmark quality; add skill-specific acceptance/validation contracts where possible. Then add an opt-in, provider-agnostic runner interface that can resume by challenge ID and requires an explicitly configured model/runtime provider. No provider credentials or execution authorization are currently available in this session, so do not simulate agent executions. Continue to resolve independent environment blockers (human audio review and Remotion runtime/license verification) only when suitable authorized capabilities exist.
