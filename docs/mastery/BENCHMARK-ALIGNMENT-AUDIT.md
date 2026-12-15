@@ -95,3 +95,21 @@ Five additional skill files were expanded with deeper task flows, explicit state
 - `knowledge/project-operations`
 
 Total expanded during this continuation: 30 skill definitions. No mastery or execution credit is awarded for documentation edits.
+
+
+## Sixth and seventh instruction-refinement passes
+
+Twenty more skill definitions were refined in four batches; this audit records the most recent ten here:
+
+- `web/browser-qa`
+- `web/micro-interactions`
+- `shared/task-planning`
+- `design/theme-system`
+- `knowledge/project-operations`
+- `knowledge/canvas-mapping`
+- `web/creative-direction`
+- `web/typography`
+- `shared/research`
+- `engineering/architecture`
+
+Total expanded during this continuation: 35 skill definitions. These are instruction-quality improvements, not execution evidence or mastery credit.
