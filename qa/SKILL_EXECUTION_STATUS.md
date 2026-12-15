@@ -5,7 +5,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | Skill | Specs generated | Real executions | PASS | FAIL | BLOCKED | Status |
 |---|---:|---:|---:|---:|---:|---|
 | `design/brand-discovery` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/color-system` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/color-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/component-tokens` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `design/contrast` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `design/design-handoff` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -26,7 +26,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `engineering/debugging` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/frontend-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `engineering/fullstack` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `engineering/requirements` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/requirements` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/security-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/tdd` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/bases-views` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -36,13 +36,13 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `knowledge/knowledge-management` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/markdown-authoring` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/memory-governance` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `knowledge/metadata-taxonomy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/metadata-taxonomy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/project-operations` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/research-synthesis` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/semantic-retrieval` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/vault-hygiene` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `shared/cost-license-audit` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `shared/documentation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/documentation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/independent-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `shared/release-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `shared/research` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -56,7 +56,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `video/platform-export` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/remotion` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/render-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `video/script-storyboard` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/script-storyboard` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/source-rights` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/voiceover` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/3d-web` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -70,13 +70,13 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `web/responsive-layout` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/scroll-choreography` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/typography` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `web/ux-structure` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/ux-structure` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 
 ## Current totals
 - Skills: 67
 - Challenge specifications generated: 3350
-- Real challenge executions evidenced in this register: 6
-- PASS: 5; FAIL: 0; BLOCKED: 1
+- Real challenge executions evidenced in this register: 12
+- PASS: 11; FAIL: 0; BLOCKED: 1
 - Skills meeting the 50-execution mastery gate: 0
 
 ## Execution protocol
@@ -96,3 +96,8 @@ A GitHub Actions workflow can validate files and generate challenge specificatio
 - `validate`: SUCCESS (skill-file validation, 50 challenge specifications per skill, artifact upload)
 - Artifact: `super-brain-skill-challenges` (available until 2027-01-14)
 - Scope: repository-wide static validation and challenge-pack generation. This run did not execute the 3,350 challenges.
+
+## Latest real execution batch
+- Batch: [2026-12-15-batch-002.md](execution-batches/2026-12-15-batch-002.md)
+- Added 6 evidence-reviewed PASS results: design/color-system, engineering/requirements, knowledge/metadata-taxonomy, shared/documentation, video/script-storyboard, web/ux-structure.
+- Cumulative evidence: 12 executions, 11 PASS, 0 FAIL, 1 BLOCKED. No skill has reached 50/50.
