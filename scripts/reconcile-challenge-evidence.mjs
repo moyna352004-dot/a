@@ -108,7 +108,7 @@ if (errors.length) {
     generated_at: new Date().toISOString(),
     challenge_specifications: manifest.total_cases,
     evidence_records: evidenceRecordCount,
-    mastery_rule: "Only latest validated agent_skill_execution evidence with result PASS counts toward agent skill mastery. Fixture tests and human reviews remain separately reported.",
+    mastery_rule: "A challenge counts once toward agent mastery when it has at least one validated agent_skill_execution PASS. Later BLOCKED retries do not erase an established PASS. Fixture tests and human reviews remain separately reported.",
     totals: {
       agent_pass: [...perSkill.values()].reduce((n,x)=>n+x.agent_pass,0),
       agent_fail: [...perSkill.values()].reduce((n,x)=>n+x.agent_fail,0),
