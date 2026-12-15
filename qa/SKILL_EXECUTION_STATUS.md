@@ -6,9 +6,9 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 |---|---:|---:|---:|---:|---:|---|
 | `design/brand-discovery` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
 | `design/color-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/component-tokens` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/component-tokens` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/contrast` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `design/design-handoff` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `design/design-handoff` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/gradients-surfaces` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `design/palette-generation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `design/spacing-layout` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -16,8 +16,8 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `design/typography-system` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `design/visual-audit` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `design/visual-hierarchy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `engineering/api-integration` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `engineering/architecture` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `engineering/api-integration` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
+| `engineering/architecture` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/authentication` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `engineering/backend-api` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `engineering/cicd-deployment` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -31,11 +31,11 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `knowledge/tdd` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/bases-views` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/canvas-mapping` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `knowledge/capture-ingestion` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/capture-ingestion` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/knowledge-graph` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/knowledge-management` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/markdown-authoring` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `knowledge/memory-governance` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `knowledge/memory-governance` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/metadata-taxonomy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `knowledge/project-operations` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `knowledge/research-synthesis` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -43,14 +43,14 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `knowledge/vault-hygiene` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/cost-license-audit` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `shared/documentation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `shared/independent-review` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `shared/independent-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/release-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `shared/research` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `shared/task-planning` | 50 | 2 | 2 | 0 | 0 | IN_PROGRESS |
 | `video/captions-audio` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/creative-brief` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/creative-strategy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
-| `video/editing-pipeline` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `video/creative-strategy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
+| `video/editing-pipeline` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `video/ffmpeg` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/moviepy` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/platform-export` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -61,7 +61,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `video/voiceover` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `video/3d-web` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/accessibility` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
-| `web/browser-qa` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
+| `web/browser-qa` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `web/creative-direction` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/design-system-implementation` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
 | `web/frontend-design` | 50 | 0 | 0 | 0 | 0 | NOT_RUN |
@@ -75,8 +75,8 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 ## Current totals
 - Skills: 67
 - Challenge specifications generated: 3350
-- Real challenge executions evidenced in this register: 20
-- PASS: 19; FAIL: 0; BLOCKED: 1
+- Real challenge executions evidenced in this register: 30
+- PASS: 26; FAIL: 0; BLOCKED: 4
 - Skills meeting the 50-execution mastery gate: 0
 
 ## Execution protocol
@@ -100,10 +100,16 @@ A GitHub Actions workflow can validate files and generate challenge specificatio
 ## Latest real execution batch
 - Batch: [2026-12-15-batch-002.md](execution-batches/2026-12-15-batch-002.md)
 - Added 6 evidence-reviewed PASS results: design/color-system, engineering/requirements, knowledge/metadata-taxonomy, shared/documentation, video/script-storyboard, web/ux-structure.
-- Cumulative evidence: 20 executions, 19 PASS, 0 FAIL, 1 BLOCKED. No skill has reached 50/50.
+- Cumulative evidence: 30 executions, 26 PASS, 0 FAIL, 4 BLOCKED. No skill has reached 50/50.
 
 
 ## Latest real execution batch 003
 - [2026-12-15-batch-003.md](execution-batches/2026-12-15-batch-003.md)
 - Added 8 evidence-reviewed PASS results: design/brand-discovery, design/contrast, engineering/debugging, engineering/security-review, knowledge/research-synthesis, knowledge/vault-hygiene, shared/task-planning, web/responsive-layout.
 - Cumulative evidence: 20 executions, 19 PASS, 0 FAIL, 1 BLOCKED. No skill has reached 50/50.
+
+
+## Latest real execution batch 004
+- [2026-12-15-batch-004.md](execution-batches/2026-12-15-batch-004.md)
+- Added 7 evidence-reviewed PASS results and 3 honest BLOCKED results (missing provider docs, source media, or running browser target).
+- Cumulative evidence: 30 executions, 26 PASS, 0 FAIL, 4 BLOCKED. No skill has reached 50/50.
