@@ -161,3 +161,17 @@ Next: inspect the per-skill skill definitions and benchmark quality; add skill-s
 
 ## Resume point
 Next: add focused tests for the runner's approval gates, adapter path restriction, PASS review enforcement, and resume/skip behavior. Then consider a real provider adapter only after a provider and its cost are explicitly authorized and credentials are supplied through secrets/environment (never committed). Continue to distinguish automated fixture tests from agent executions. Audio human-review and Remotion runtime/license blockers remain unresolved.
+
+
+## Continuation update — runner safety and reconciliation regression coverage
+
+- Hardened `scripts/run-skill-benchmarks.mjs`: before an execution-mode run it validates all existing evidence and refuses to resume if any record is invalid. It also requires the independent reviewer to differ from the executing model when review method is `independent_model`.
+- Evidence validation now rejects model self-review. Added a focused regression test for this policy.
+- Runner tests now cover read-only default, missing approval refusal, adapter path restriction, skipping already-passed challenge IDs, and conversion of provider-declared PASS to BLOCKED when independent review is missing. Temporary adapter/evidence/artifact files are removed by the tests.
+- Reconciliation tests now cover fixture-only PASS separation and preservation of a validated agent PASS when a later retry is BLOCKED. Evidence acceptance criteria must exactly match the generated challenge criteria.
+- Fixed evidence/artifact separation: JSON output artifacts under `qa/evidence/artifacts/` are no longer mistaken for evidence records by validators/reconciliation. A nested-skill-path lookup issue in the runner test was corrected.
+- Verified [Actions run 49563455924](https://github.com/moyna352004-dot/a/actions/runs/49563455924) completed SUCCESS. It passed skill validation, evidence validator tests, independent review policy test, evidence validation, generation of all 3,350 skill-specific challenges, runner safety tests, reconciliation tests, reconciliation, and artifact upload.
+- Re-read the JSON ledger: 67 skills, 88 recorded executions, 78 PASS, 0 FAIL, 10 BLOCKED, 0 mastered. No persistent agent execution was added; all regression evidence was temporary and removed.
+
+## Resume point
+Next: inspect whether each specialist skill file's actual instructions align with its new challenge-specific checks; strengthen any mismatches and add focused validator tests for challenge ID, skill path, and acceptance-criteria mismatch. After that, the runner is ready for an operator-provided provider adapter, but no provider is configured or authorized in this session. Do not start paid or external model calls without explicit authorization and secure credentials.
