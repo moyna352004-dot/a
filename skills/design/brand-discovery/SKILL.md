@@ -1,26 +1,25 @@
 ---
 name: brand-discovery
-description: Define positioning and brand personality before creating visual assets.
+description: Define evidence-aware positioning, personality, and visual/verbal boundaries before creating assets.
 ---
 
 # Brand Discovery
 
 ## Inputs
-audience, product category, competitors, values, differentiation.
+Audience, category, customer problem, competitor set, values, differentiation, and evidence sources.
 
 ## Workflow
-1. Identify audience and context.
-
-2. Clarify category expectations and differentiators.
-
-3. Choose brand attributes with behavioral meaning.
-
-4. Define voice and visual boundaries.
-
-5. Translate positioning into design principles and examples.
+1. Identify the audience and the job they need done.
+2. Map category expectations and alternatives without inventing competitor facts.
+3. Define the brand promise and proof points that can substantiate it.
+4. Choose a small set of personality attributes and translate each into observable behavior.
+5. Set verbal voice, vocabulary, tone boundaries, and example messages.
+6. Set visual boundaries for color, type, imagery, composition, and motion.
+7. Identify prohibited claims, accessibility requirements, and localization needs.
+8. Translate positioning into concrete product/marketing examples and test for consistency.
 
 ## Output contract
-Brand positioning and visual/verbal direction.
+Positioning statement, audience/job, promise/proof, personality, verbal/visual principles, examples, and assumptions requiring research.
 
 ## Quality and safety gate
-Avoid unsupported claims about competitors or audience research.
+Avoid unsupported claims about competitors or audience research. Distinguish hypotheses from validated findings.
