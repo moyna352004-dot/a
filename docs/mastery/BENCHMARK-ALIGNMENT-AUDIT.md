@@ -126,3 +126,16 @@ Five more skill definitions were expanded with deeper implementation, verificati
 - `engineering/database-design`
 
 Total expanded during this continuation: 40 skill definitions. These are quality improvements only, not completed skill executions.
+
+
+## Ninth instruction-refinement pass
+
+Five more skill files were expanded with additional verification and delivery safeguards:
+
+- `video/platform-export`
+- `video/voiceover`
+- `video/moviepy`
+- `web/scroll-choreography`
+- `video/captions-audio`
+
+Total expanded during this continuation: 45 skill definitions. The captions/audio skill now explicitly requires human listening before publication-quality claims; the actual human review remains a separate open blocker.
