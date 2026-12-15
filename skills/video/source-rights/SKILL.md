@@ -1,26 +1,25 @@
 ---
 name: source-rights
-description: Check whether source media and assets may be edited and published.
+description: Check whether source media, music, footage, logos, and likenesses may be edited and published.
 ---
 
 # Video Source and Rights
 
 ## Inputs
-source URL/files, ownership, license, platform, intended use.
+Exact source URLs/files, owner, license or written permission, territory, intended edits, platform, monetization, and publication date.
 
 ## Workflow
-1. Identify source owner and applicable license/permission.
-
-2. Distinguish viewing access from reuse rights.
-
-3. Check music, footage, logos, likeness, and third-party assets separately.
-
-4. Note platform terms and attribution requirements.
-
-5. If unclear, pause publication and request permission or replacement assets.
+1. Identify the source owner and collect the exact license/permission evidence.
+2. Separate the right to view/download from the right to reproduce, edit, distribute, and monetize.
+3. Audit video footage, music, sound effects, artwork, logos, fonts, and identifiable likenesses separately.
+4. Check license version, attribution text, share-alike obligations, noncommercial limits, and territory/term restrictions.
+5. Review platform terms and any restrictions on downloading or derivative works.
+6. Record each asset as CLEARED, RESTRICTED, UNKNOWN, or PROHIBITED with evidence.
+7. Replace unclear assets or obtain permission before editing/publishing; keep a rights record with the project.
+8. Re-check the final edit for unlicensed background material and required attribution.
 
 ## Output contract
-Rights checklist with known, unknown, and restricted uses.
+Asset-by-asset rights matrix, evidence links, permitted uses, required attribution, restrictions, and publication decision.
 
 ## Quality and safety gate
-Never bypass DRM, access controls, paywalls, or platform restrictions.
+Never infer reuse rights from public availability or a video link. Never bypass DRM, access controls, paywalls, or platform restrictions. UNKNOWN means do not publish.
