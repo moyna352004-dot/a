@@ -72,6 +72,27 @@ for (const file of files) {
     if (!["PASS","FAIL","BLOCKED"].includes(record.result)) fail(file, "result must be PASS, FAIL, or BLOCKED");
     else totals[record.result]++;
     if (typeof record.reason !== "string" || !record.reason.trim()) fail(file, "reason must be a non-empty string");
+    if (record.review !== undefined && record.review !== null) {
+      const review = record.review;
+      if (typeof review !== "object" || Array.isArray(review)) fail(file, "review must be an object or null");
+      else {
+        if (typeof review.reviewer !== "string" || !review.reviewer.trim()) fail(file, "review.reviewer is required");
+        if (!["independent_model","human","automated_checks"].includes(review.method)) fail(file, "review.method must identify an independent reviewer");
+        if (typeof review.approved !== "boolean") fail(file, "review.approved must be boolean");
+        if (!Array.isArray(review.criteria_results)) fail(file, "review.criteria_results must be an array");
+        else for (const item of review.criteria_results) {
+          if (!item || typeof item.criterion !== "string" || typeof item.passed !== "boolean") fail(file, "each review criterion result needs criterion and passed");
+        }
+      }
+    }
+    if (record.result === "PASS") {
+      const review = record.review;
+      if (!review || review.approved !== true || !["independent_model","human","automated_checks"].includes(review.method) || typeof review.reviewer !== "string" || !review.reviewer.trim()) fail(file, "PASS requires an approved independent review");
+      else {
+        const passed = new Set((review.criteria_results || []).filter(x => x?.passed === true).map(x => x.criterion));
+        if (!Array.isArray(record.acceptance_criteria) || !record.acceptance_criteria.every(x => passed.has(x))) fail(file, "PASS review must explicitly pass every acceptance criterion");
+      }
+    }
     if (!record.environment || typeof record.environment !== "object" || Array.isArray(record.environment) || typeof record.environment.platform !== "string" || !record.environment.platform.trim()) fail(file, "environment.platform is required");
     if (record.execution_type === "agent_skill_execution" && (!record.environment.model || !record.environment.model_version)) fail(file, "agent_skill_execution requires environment.model and environment.model_version");
     if (record.execution_type === "automated_fixture_test" && (!record.environment.runtime || !record.environment.runtime_version)) fail(file, "automated_fixture_test requires environment.runtime and environment.runtime_version");
