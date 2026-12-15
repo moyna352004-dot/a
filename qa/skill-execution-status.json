@@ -2,7 +2,7 @@
   "title": "Skill execution status register",
   "skill_count": 67,
   "challenge_specs": 3350,
-  "real_executions_evidenced": 50,
+  "real_executions_evidenced": 60,
   "mastered_skills": 0,
   "skills": [
     {
@@ -224,11 +224,11 @@
     {
       "skill": "engineering/tdd",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "knowledge/bases-views",
@@ -269,11 +269,11 @@
     {
       "skill": "knowledge/knowledge-management",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "knowledge/markdown-authoring",
@@ -377,11 +377,11 @@
     {
       "skill": "shared/research",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "shared/task-planning",
@@ -395,11 +395,11 @@
     {
       "skill": "video/captions-audio",
       "challenge_specs": 50,
-      "executed": 0,
+      "executed": 1,
       "passed": 0,
       "failed": 0,
-      "blocked": 0,
-      "status": "NOT_RUN"
+      "blocked": 1,
+      "status": "BLOCKED"
     },
     {
       "skill": "video/creative-brief",
@@ -449,11 +449,11 @@
     {
       "skill": "video/platform-export",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "video/remotion",
@@ -485,20 +485,20 @@
     {
       "skill": "video/source-rights",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "video/voiceover",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "web/3d-web",
@@ -530,11 +530,11 @@
     {
       "skill": "web/creative-direction",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "web/design-system-implementation",
@@ -557,11 +557,11 @@
     {
       "skill": "web/micro-interactions",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "web/motion-design",
@@ -584,11 +584,11 @@
     {
       "skill": "web/scroll-choreography",
       "challenge_specs": 50,
-      "executed": 0,
+      "executed": 1,
       "passed": 0,
       "failed": 0,
-      "blocked": 0,
-      "status": "NOT_RUN"
+      "blocked": 1,
+      "status": "BLOCKED"
     },
     {
       "skill": "web/typography",
@@ -609,8 +609,8 @@
       "status": "IN_PROGRESS"
     }
   ],
-  "total_passed": 43,
+  "total_passed": 51,
   "total_failed": 0,
-  "total_blocked": 7,
-  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-006.md"
+  "total_blocked": 9,
+  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-007.md"
 }
