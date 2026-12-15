@@ -188,3 +188,15 @@ Next: inspect whether each specialist skill file's actual instructions align wit
 
 ## Resume point
 Next: review and improve remaining skill definitions and add deeper per-skill fixture tests only where real, deterministic test fixtures exist. Keep agent execution separate. An actual 3,350-task run still requires a configured provider adapter, securely supplied credentials, and explicit approval of any usage/cost. Continue resolving the audio human-review and Remotion runtime/license blockers when suitable capabilities are available.
+
+
+## Continuation update — ten skill refinements and benchmark integrity test
+
+- Expanded ten concise skill definitions with more operational workflows, detailed output contracts, and explicit safety/verification gates: `knowledge/vault-hygiene`, `video/creative-brief`, `knowledge/markdown-authoring`, `design/component-tokens`, `video/script-storyboard`, `knowledge/research-synthesis`, `engineering/requirements`, `shared/documentation`, `design/contrast`, and `design/design-handoff`.
+- Updated `docs/mastery/BENCHMARK-ALIGNMENT-AUDIT.md` with the exact scope of the manual spot-check and the ten expanded skill files.
+- Added `scripts/validate-skill-benchmarks.test.mjs`: verifies 67 skills, 3,350 unique challenge specs, 50 per skill, 15/20/15 difficulty distribution, skill-specific checks in task and acceptance criteria, path parity, and all cases initially NOT_RUN with no evidence.
+- Verified [Actions run 49564850123](https://github.com/moyna352004-dot/a/actions/runs/49564850123) completed SUCCESS. The new benchmark-pack integrity test and all prior evidence/runner/reconciliation checks passed.
+- Ledger remains 67 skills / 88 actual executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. Skill instruction edits and QA tests are not skill executions.
+
+## Resume point
+Next: continue the same targeted audit/strengthening cycle for the remaining shorter skill definitions, then add executable fixture tests for skills where deterministic repository fixtures exist. Do not mark any skill mastered based on documentation or benchmark generation. A real agent execution batch still requires an approved provider adapter and secure credentials; audio human review and Remotion runtime/license checks remain unresolved.
