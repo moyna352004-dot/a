@@ -84,9 +84,11 @@ jobs:
       - name: Install FFmpeg fixture tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          sudo apt-get install -y ffmpeg espeak fonts-noto-core fonts-dejavu-core
       - name: Run deterministic FFmpeg render fixture
         run: bash qa/fixtures/generate-demo-video.sh qa/generated/fixture-results/demo-video | tee qa/generated/fixture-results/ffmpeg-render.txt
+      - name: Run Bengali synthetic caption/audio fixture
+        run: bash qa/fixtures/render-bengali-promo.sh qa/generated/fixture-results/bengali-promo | tee qa/generated/fixture-results/bengali-promo-render.txt
       - name: Test resumable runner safe default
         run: node --test scripts/run-skill-benchmarks.test.mjs
       - name: Test challenge evidence reconciliation
