@@ -63,17 +63,13 @@ test("skips a challenge that already has an agent PASS when resuming", async () 
 
 
 test("converts a provider-declared PASS without independent review to BLOCKED", async () => {
-  const { readFile, readdir, mkdtemp, writeFile, rm, stat } = await import("node:fs/promises");
-  const { join, relative } = await import("node:path");
+  const { readFile, readdir, writeFile, rm } = await import("node:fs/promises");
+  const { join } = await import("node:path");
+  const manifest = JSON.parse(await readFile(join(root, "qa", "generated", "skill-challenges.json"), "utf8"));
+  const challengeId = manifest.cases[0].id;
   const providerDir = join(root, "scripts", "providers");
   const adapterPath = join(providerDir, "test-no-review.mjs");
   const evidenceRoot = join(root, "qa", "evidence");
-  const before = new Set();
-  for (const entry of await readdir(evidenceRoot, { withFileTypes: true })) {
-    if (entry.isDirectory()) {
-      for (const file of await readdir(join(evidenceRoot, entry.name)).catch(() => [])) before.add(join(entry.name, file));
-    }
-  }
   await writeFile(adapterPath, [
     'export const metadata = { model: "test-model", model_version: "test-version", platform: "CI test" };',
     'export async function runChallenge() { return { output: { sample: "completed" }, result: "PASS", reason: "Deliberately missing independent review." }; }'
@@ -86,24 +82,28 @@ test("converts a provider-declared PASS without independent review to BLOCKED", 
     });
     assert.equal(result.status, 0, result.stderr + result.stdout);
     assert.match(result.stdout, /=> BLOCKED/);
-    const found = [];
+    let found = 0;
     for (const entry of await readdir(evidenceRoot, { withFileTypes: true })) {
       if (!entry.isDirectory() || entry.name === "artifacts") continue;
       for (const file of await readdir(join(evidenceRoot, entry.name))) {
         if (!file.endsWith(".json")) continue;
         const path = join(evidenceRoot, entry.name, file);
         const record = JSON.parse(await readFile(path, "utf8"));
-        if (record.reason?.includes("independent review did not approve")) found.push({ path, record });
+        if (record.challenge_id === challengeId && record.execution_type === "agent_skill_execution") {
+          assert.equal(record.result, "BLOCKED");
+          assert.match(record.reason, /independent review did not approve/);
+          await rm(path, { force: true });
+          for (const artifact of record.artifact_refs || []) await rm(join(root, artifact), { force: true });
+          found++;
+        }
       }
     }
-    assert.equal(found.length, 1);
-    assert.equal(found[0].record.result, "BLOCKED");
-    await rm(found[0].path, { force: true });
-    const artifact = found[0].record.artifact_refs[0];
-    await rm(join(root, artifact), { force: true });
+    assert.equal(found, 1);
   } finally {
     await rm(adapterPath, { force: true });
-    const check = spawnSync(process.execPath, [join(root, "scripts", "reconcile-challenge-evidence.mjs")], { cwd: root, encoding: "utf8" });
-    assert.equal(check.status, 0, check.stderr + check.stdout);
+    const validatorCheck = spawnSync(process.execPath, [join(root, "scripts", "validate-evidence.mjs")], { cwd: root, encoding: "utf8" });
+    assert.equal(validatorCheck.status, 0, validatorCheck.stderr + validatorCheck.stdout);
+    const reconcileCheck = spawnSync(process.execPath, [join(root, "scripts", "reconcile-challenge-evidence.mjs")], { cwd: root, encoding: "utf8" });
+    assert.equal(reconcileCheck.status, 0, reconcileCheck.stderr + reconcileCheck.stdout);
   }
 });
