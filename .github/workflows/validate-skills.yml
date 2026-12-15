@@ -59,6 +59,8 @@ jobs:
         run: node scripts/validate-evidence.mjs
       - name: Generate 50 challenge specifications per skill
         run: node scripts/generate-skill-benchmarks.mjs
+      - name: Test challenge evidence reconciliation
+        run: node --test scripts/reconcile-challenge-evidence.test.mjs
       - name: Reconcile challenge evidence
         run: node scripts/reconcile-challenge-evidence.mjs
       - name: Upload challenge pack and evidence status
