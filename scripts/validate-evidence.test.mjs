@@ -73,3 +73,11 @@ test("rejects agent executions without model identity", async () => {
   assert.equal(result.status, 1);
   assert.match(result.stderr, /requires environment.model and environment.model_version/);
 });
+
+
+test("rejects PASS without an approved independent review", async () => {
+  const record = validRecord({ review: null });
+  const result = await runWith(record);
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /PASS requires an approved independent review/);
+});
