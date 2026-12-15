@@ -47,3 +47,14 @@ bash qa/fixtures/generate-demo-video.sh qa/generated/fixture-results/demo-video
 ```
 
 The script creates a generated test pattern with a tone, scales/encodes a portrait export, probes metadata, and decodes the final file. This verifies an automated synthetic render path only; it does not establish editorial quality, source-rights clearance for real media, or human audio intelligibility.
+
+
+## Bengali synthetic caption/audio render
+
+CI also installs eSpeak and Noto/DejaVu fonts, then runs:
+
+```sh
+bash qa/fixtures/render-bengali-promo.sh qa/generated/fixture-results/bengali-promo
+```
+
+This creates synthetic Bengali voiceover, combines it with generated test video and SRT captions, applies a loudness filter, probes metadata, and decodes the final file. It checks that the automated rendering path completes and that a media file is technically decodable. The synthetic voice and caption alignment are not human-reviewed; the output remains NOT_VERIFIED for intelligibility, pronunciation, and final editorial sync until a person listens and inspects it.
