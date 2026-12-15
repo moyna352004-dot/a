@@ -39,7 +39,7 @@ test("rejects adapters outside scripts/providers", () => {
 });
 
 test("rejects provider adapter symlinks that escape scripts/providers", async () => {
-  const { mkdir, symlink, unlink, rm } = await import("node:fs/promises");
+  const { mkdir, symlink, unlink } = await import("node:fs/promises");
   const providerDir = join(root, "scripts", "providers");
   const linkPath = join(providerDir, "test-symlink-escape.mjs");
   await mkdir(providerDir, { recursive: true });
@@ -54,7 +54,6 @@ test("rejects provider adapter symlinks that escape scripts/providers", async ()
     assert.match(result.stderr, /Adapter symlinks must resolve inside scripts\/providers/);
   } finally {
     await unlink(linkPath).catch(() => {});
-    await rm(providerDir, { recursive: true, force: true }).catch(() => {});
   }
 });
 
