@@ -2,7 +2,7 @@
   "title": "Skill execution status register",
   "skill_count": 67,
   "challenge_specs": 3350,
-  "real_executions_evidenced": 20,
+  "real_executions_evidenced": 30,
   "mastered_skills": 0,
   "skills": [
     {
@@ -26,11 +26,11 @@
     {
       "skill": "design/component-tokens",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "design/contrast",
@@ -44,11 +44,11 @@
     {
       "skill": "design/design-handoff",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "design/gradients-surfaces",
@@ -116,20 +116,20 @@
     {
       "skill": "engineering/api-integration",
       "challenge_specs": 50,
-      "executed": 0,
+      "executed": 1,
       "passed": 0,
       "failed": 0,
-      "blocked": 0,
-      "status": "NOT_RUN"
+      "blocked": 1,
+      "status": "BLOCKED"
     },
     {
       "skill": "engineering/architecture",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "engineering/authentication",
@@ -251,11 +251,11 @@
     {
       "skill": "knowledge/capture-ingestion",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "knowledge/knowledge-graph",
@@ -287,11 +287,11 @@
     {
       "skill": "knowledge/memory-governance",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "knowledge/metadata-taxonomy",
@@ -359,11 +359,11 @@
     {
       "skill": "shared/independent-review",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "shared/release-qa",
@@ -413,20 +413,20 @@
     {
       "skill": "video/creative-strategy",
       "challenge_specs": 50,
-      "executed": 0,
-      "passed": 0,
+      "executed": 1,
+      "passed": 1,
       "failed": 0,
       "blocked": 0,
-      "status": "NOT_RUN"
+      "status": "IN_PROGRESS"
     },
     {
       "skill": "video/editing-pipeline",
       "challenge_specs": 50,
-      "executed": 0,
+      "executed": 1,
       "passed": 0,
       "failed": 0,
-      "blocked": 0,
-      "status": "NOT_RUN"
+      "blocked": 1,
+      "status": "BLOCKED"
     },
     {
       "skill": "video/ffmpeg",
@@ -521,11 +521,11 @@
     {
       "skill": "web/browser-qa",
       "challenge_specs": 50,
-      "executed": 0,
+      "executed": 1,
       "passed": 0,
       "failed": 0,
-      "blocked": 0,
-      "status": "NOT_RUN"
+      "blocked": 1,
+      "status": "BLOCKED"
     },
     {
       "skill": "web/creative-direction",
@@ -609,8 +609,8 @@
       "status": "IN_PROGRESS"
     }
   ],
-  "total_passed": 19,
+  "total_passed": 26,
   "total_failed": 0,
-  "total_blocked": 1,
-  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-003.md"
+  "total_blocked": 4,
+  "last_execution_batch": "qa/execution-batches/2026-12-15-batch-004.md"
 }
