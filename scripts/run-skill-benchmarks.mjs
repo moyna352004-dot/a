@@ -14,7 +14,7 @@ const limit = limitArg ? Number(limitArg.slice(8)) : 5;
 const skillArg = args.find(x => x.startsWith("--skill="));
 const requestedSkill = skillArg?.slice(8);
 
-if (!Number.isInteger(limit) || limit < 1 || limit > 50) throw new Error("--limit must be an integer from 1 to 50.");
+if (!Number.isInteger(limit) || limit < 1 || limit > 67) throw new Error("--limit must be an integer from 1 to 67.");
 
 const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
 if (execute) {
