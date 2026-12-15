@@ -200,3 +200,15 @@ Next: review and improve remaining skill definitions and add deeper per-skill fi
 
 ## Resume point
 Next: continue the same targeted audit/strengthening cycle for the remaining shorter skill definitions, then add executable fixture tests for skills where deterministic repository fixtures exist. Do not mark any skill mastered based on documentation or benchmark generation. A real agent execution batch still requires an approved provider adapter and secure credentials; audio human review and Remotion runtime/license checks remain unresolved.
+
+
+## Continuation update — 25 specialist/shared skill refinements
+
+- Expanded 25 skill definitions with more operational workflows, complete output contracts, and explicit safety/verification gates. The list is recorded in `docs/mastery/BENCHMARK-ALIGNMENT-AUDIT.md`.
+- The refinements now cover additional work in design systems, video strategy, UX, security review, TDD, debugging, responsive layout, brand discovery, semantic retrieval, knowledge governance, and related disciplines.
+- Strengthened `scripts/validate-skills.mjs` to require at least five sequential workflow steps and substantive output/quality sections. Its numbering parser excludes numeric ratios such as contrast thresholds; this correction was verified by CI.
+- Verified [Actions run 49566336725](https://github.com/moyna352004-dot/a/actions/runs/49566336725) completed SUCCESS after the latest five skill refinements. All skill, evidence, benchmark, runner, reconciliation, and artifact-upload steps passed.
+- Ledger remains 67 skills / 88 actual executions / 78 PASS / 0 FAIL / 10 BLOCKED / 0 mastered. Instruction refinements are not execution evidence.
+
+## Resume point
+Continue improving the remaining skill definitions in small audited batches. Preserve skill-specific challenge alignment. Add deterministic fixture tests only where the repository has real executable fixtures. No model provider is configured, so do not claim or fabricate agent executions. Audio human-review and Remotion runtime/license blockers remain open.
