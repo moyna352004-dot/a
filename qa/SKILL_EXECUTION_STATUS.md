@@ -16,7 +16,7 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `design/typography-system` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/visual-audit` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `design/visual-hierarchy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/api-integration` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
+| `engineering/api-integration` | 50 | 1 | 1 | 0 | 1 | IN_PROGRESS |
 | `engineering/architecture` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/authentication` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/backend-api` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -24,8 +24,8 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `engineering/code-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/database-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/debugging` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `engineering/frontend-implementation` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
-| `engineering/fullstack` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
+| `engineering/frontend-implementation` | 50 | 1 | 1 | 0 | 1 | IN_PROGRESS |
+| `engineering/fullstack` | 50 | 1 | 1 | 0 | 1 | IN_PROGRESS |
 | `engineering/requirements` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/security-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `engineering/tdd` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -44,13 +44,13 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `shared/cost-license-audit` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/documentation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/independent-review` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `shared/release-qa` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
+| `shared/release-qa` | 50 | 1 | 1 | 0 | 1 | IN_PROGRESS |
 | `shared/research` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `shared/task-planning` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/captions-audio` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
 | `video/creative-brief` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/creative-strategy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `video/editing-pipeline` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
+| `video/editing-pipeline` | 50 | 1 | 1 | 0 | 1 | IN_PROGRESS |
 | `video/ffmpeg` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/moviepy` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/platform-export` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
@@ -60,23 +60,23 @@ This register is the honest execution ledger. The CI benchmark generator has pro
 | `video/source-rights` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `video/voiceover` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/3d-web` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/accessibility` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
-| `web/browser-qa` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
+| `web/accessibility` | 50 | 1 | 1 | 0 | 1 | IN_PROGRESS |
+| `web/browser-qa` | 50 | 1 | 1 | 0 | 1 | IN_PROGRESS |
 | `web/creative-direction` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/design-system-implementation` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/frontend-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/micro-interactions` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/motion-design` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/responsive-layout` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
-| `web/scroll-choreography` | 50 | 1 | 0 | 0 | 1 | BLOCKED |
+| `web/scroll-choreography` | 50 | 1 | 1 | 0 | 1 | IN_PROGRESS |
 | `web/typography` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 | `web/ux-structure` | 50 | 1 | 1 | 0 | 0 | IN_PROGRESS |
 
 ## Current totals
 - Skills: 67
 - Challenge specifications generated: 3350
-- Real challenge executions evidenced in this register: 80
-- PASS: 70; FAIL: 0; BLOCKED: 10
+- Real challenge executions evidenced in this register: 88
+- PASS: 78; FAIL: 0; BLOCKED: 10
 - Skills meeting the 50-execution mastery gate: 0
 
 ## Execution protocol
@@ -149,3 +149,11 @@ A GitHub Actions workflow can validate files and generate challenge specificatio
 - 10 PASS and 0 BLOCKED across design/palette-generation, engineering/debugging, engineering/authentication, knowledge/knowledge-graph, shared/task-planning, shared/research, video/platform-export, web/responsive-layout, design/brand-discovery, and engineering/architecture.
 - Eight skill instruction files were strengthened and ten concrete artifacts/regression fixtures were added.
 - Cumulative evidence: 80 executions, 70 PASS, 0 FAIL, 10 BLOCKED. No skill has reached 50/50.
+
+
+## Latest real execution batch 010
+- [2026-12-15-batch-010.md](execution-batches/2026-12-15-batch-010.md)
+- 8 PASS and 0 BLOCKED: engineering/api-integration, engineering/frontend-implementation, engineering/fullstack, shared/release-qa, video/editing-pipeline, web/accessibility, web/browser-qa, and web/scroll-choreography.
+- Eight previously blocked skill paths now have new PASS evidence; their historical BLOCKED counts remain in the ledger for audit.
+- Remaining current blockers: video/captions-audio (final human listening) and video/remotion (runtime unavailable).
+- Cumulative evidence: 88 executions, 78 PASS, 0 FAIL, 10 BLOCKED. No skill has reached 50/50.
