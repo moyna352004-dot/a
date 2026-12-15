@@ -10,7 +10,7 @@
 
 ## Completion math
 - Required evidence: 50 PASS executions per skill × 67 skills = 3,350 PASS executions.
-- Existing PASS evidence: 60.
+- Existing PASS evidence: 78.
 - Additional PASS executions required: 3,272.
 - Historical BLOCKED attempts: 10; eight have since been re-tested successfully, while two remain unresolved. A blocked attempt never counts as PASS.
 - A FAIL must be fixed and retested; a challenge specification or green static CI run does not count as an actual skill execution.
