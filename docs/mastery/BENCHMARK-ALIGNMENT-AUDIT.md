@@ -113,3 +113,16 @@ Twenty more skill definitions were refined in four batches; this audit records t
 - `engineering/architecture`
 
 Total expanded during this continuation: 35 skill definitions. These are instruction-quality improvements, not execution evidence or mastery credit.
+
+
+## Eighth instruction-refinement pass
+
+Five more skill definitions were expanded with deeper implementation, verification, and safety guidance:
+
+- `web/design-system-implementation`
+- `web/motion-design`
+- `knowledge/knowledge-graph`
+- `engineering/code-review`
+- `engineering/database-design`
+
+Total expanded during this continuation: 40 skill definitions. These are quality improvements only, not completed skill executions.
