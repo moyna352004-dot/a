@@ -1,25 +1,25 @@
 ---
 name: moviepy
-description: Use MoviePy for Python-based timeline editing when appropriate.
+description: Use current MoviePy APIs for deterministic Python-based timeline editing and composition.
 ---
 
 # MoviePy Video
 
 ## Inputs
-Authorized source files, edit plan, Python and MoviePy versions, target resolution/frame rate, audio requirements, and output path.
+Authorized media, edit plan, Python/MoviePy versions, target dimensions/fps, audio needs, and output path.
 
 ## Workflow
-1. Check the installed Python and MoviePy versions and consult the matching API documentation; do not assume examples for older releases still work.
-2. Inspect source duration, dimensions, frame rate, audio streams, and rotation before editing.
-3. Translate the edit into a deterministic timeline with explicit clip start/end times, positions, layers, and transitions.
-4. Keep source assets unchanged and manage temporary files and clip resources deliberately.
-5. Prefer efficient operations for simple cuts; use MoviePy when Python-based composition or programmatic effects justify its overhead.
-6. Handle missing audio, variable frame rate, Unicode paths, and mismatched dimensions explicitly.
-7. Render a short sample before a long export and record the exact render settings.
-8. Inspect the finished file for duration, frame size, audio sync, caption timing, and playback; close resources cleanly.
+1. Check installed Python and MoviePy versions; follow the matching API (MoviePy 2.x uses updated imports and method names).
+2. Inspect source metadata with ffprobe before editing.
+3. Translate the edit into deterministic clip start/end times, positions, layers, and transitions.
+4. Preserve originals; manage clip resources and close readers/writers.
+5. Prefer FFmpeg for simple cuts; use MoviePy when Python composition, generated frames, or programmatic layers justify overhead.
+6. Handle missing audio, variable frame rate, Unicode paths, mismatched dimensions, and frame rounding explicitly.
+7. Render a short sample before a full export; record codec, fps, size, and audio settings.
+8. Inspect output metadata and playback for duration, frame size, sync, caption timing, and artifacts.
 
 ## Output contract
-Deliver a runnable Python script, dependency/version notes, render command/settings, expected output path, and QA results.
+Runnable Python script, dependency/version notes, exact render command/settings, output path, and QA results.
 
 ## Quality and safety gate
 Do not assume old MoviePy APIs match the installed version. Never overwrite originals or claim a render was verified when it was not.
