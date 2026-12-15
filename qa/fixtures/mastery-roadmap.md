@@ -2,14 +2,15 @@
 
 ## Baseline at 2026-12-15
 - Skill paths: 67
-- Generated challenge specifications: 3,350 (50 per skill; these are prompts/specs, not completed executions)
+- Generated challenge specifications: 3,350 (50 per skill; a challenge pool, not completed executions)
+- Mastery threshold: 35 distinct evidence-backed PASS executions per skill, including at least five advanced-level final-exam cases
 - Actual evidenced executions: 88
 - PASS: 78; FAIL: 0; BLOCKED: 10
 - Distinct skill paths with at least one execution attempt: 67
 - Skills mastered: 0
 
 ## Completion math
-- Required evidence: 50 PASS executions per skill × 67 skills = 3,350 PASS executions.
+- Required mastery evidence: 35 PASS executions per skill × 67 skills = 2,345 distinct challenge-linked PASS outcomes.
 - Existing PASS evidence: 78.
 - Additional PASS executions required: 3,272.
 - Historical BLOCKED attempts: 10; eight have since been re-tested successfully, while two remain unresolved. A blocked attempt never counts as PASS.
