@@ -165,3 +165,16 @@ Five more skill definitions were strengthened, including explicit licensing and 
 - `design/palette-generation`
 
 Total expanded during this continuation: 55 skill definitions. The Remotion skill now requires license/runtime verification before production use; the runtime/license blocker itself remains unresolved.
+
+
+## Twelfth instruction-refinement pass
+
+Five more skill definitions were strengthened with more complete workflows and testable output contracts:
+
+- `knowledge/bases-views`
+- `web/frontend-design`
+- `video/ffmpeg`
+- `shared/release-qa`
+- `knowledge/metadata-taxonomy`
+
+Total expanded during this continuation: 60 of 67 skill definitions. These edits do not count as executions or mastery.
