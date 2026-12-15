@@ -58,3 +58,16 @@ bash qa/fixtures/render-bengali-promo.sh qa/generated/fixture-results/bengali-pr
 ```
 
 This creates synthetic Bengali voiceover, combines it with generated test video and SRT captions, applies a loudness filter, probes metadata, and decodes the final file. It checks that the automated rendering path completes and that a media file is technically decodable. The synthetic voice and caption alignment are not human-reviewed; the output remains NOT_VERIFIED for intelligibility, pronunciation, and final editorial sync until a person listens and inspects it.
+
+
+## Verified CI execution
+
+On 2026-12-15, [workflow run 49569811753](https://github.com/moyna352004-dot/a/actions/runs/49569811753) completed successfully on Ubuntu 24.04. Observed results:
+
+- Node fixture suite: 14 tests passed, 0 failed.
+- FastAPI/SQLite fixture: 4 tests passed (one non-failing warning).
+- Playwright browser-to-API bridge: 1 test passed (one non-failing warning).
+- Synthetic FFmpeg demo render and decode: successful.
+- Bengali synthetic caption/audio render, ffprobe metadata inspection, and decode: successful. Output was 720x1280 H.264/AAC, 30 fps, approximately 10.4 seconds and 2.49 MB.
+
+CI uploaded the challenge pack plus fixture outputs as artifact `super-brain-skill-challenges` (artifact ID `16893802643`, 7,892,302 bytes, expires 2027-01-14). These results are automated fixture tests only. No human listened to the synthetic Bengali audio, and none of these fixture results increments agent-skill mastery.
