@@ -17,6 +17,12 @@ const requestedSkill = skillArg?.slice(8);
 if (!Number.isInteger(limit) || limit < 1 || limit > 50) throw new Error("--limit must be an integer from 1 to 50.");
 
 const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+if (execute) {
+  const preflight = spawnSync(process.execPath, [join(root, "scripts", "validate-evidence.mjs")], { cwd: root, encoding: "utf8" });
+  process.stdout.write(preflight.stdout || "");
+  process.stderr.write(preflight.stderr || "");
+  if (preflight.status !== 0) throw new Error("Existing evidence is invalid; refusing to resume or append executions.");
+}
 const skillByPath = new Map();
 for (const skill of manifest.skills) skillByPath.set(skill.skill_path, skill);
 
