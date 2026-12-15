@@ -1,0 +1,77 @@
+{
+  "nodes": [
+    {
+      "id": "pulseboard",
+      "type": "project",
+      "title": "PulseBoard"
+    },
+    {
+      "id": "design",
+      "type": "artifact",
+      "title": "Design tokens"
+    },
+    {
+      "id": "auth",
+      "type": "decision",
+      "title": "OAuth PKCE"
+    },
+    {
+      "id": "api",
+      "type": "artifact",
+      "title": "API contract"
+    },
+    {
+      "id": "data",
+      "type": "artifact",
+      "title": "Data model"
+    },
+    {
+      "id": "qa",
+      "type": "artifact",
+      "title": "Release QA"
+    },
+    {
+      "id": "archive",
+      "type": "note",
+      "title": "Superseded prototype"
+    }
+  ],
+  "edges": [
+    {
+      "id": "g1",
+      "from": "pulseboard",
+      "to": "design",
+      "type": "implements"
+    },
+    {
+      "id": "g2",
+      "from": "pulseboard",
+      "to": "auth",
+      "type": "depends-on"
+    },
+    {
+      "id": "g3",
+      "from": "api",
+      "to": "data",
+      "type": "depends-on"
+    },
+    {
+      "id": "g4",
+      "from": "api",
+      "to": "auth",
+      "type": "depends-on"
+    },
+    {
+      "id": "g5",
+      "from": "qa",
+      "to": "api",
+      "type": "evidence-for"
+    },
+    {
+      "id": "g6",
+      "from": "archive",
+      "to": "pulseboard",
+      "type": "supersedes"
+    }
+  ]
+}
