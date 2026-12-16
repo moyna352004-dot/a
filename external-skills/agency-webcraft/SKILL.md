@@ -108,3 +108,9 @@ python external-skills/ui-ux-pro-max/scripts/search.py "marketing agency website
 ```
 
 Read the search output and select a coherent direction; do not blindly apply every returned recommendation. If Python execution is unavailable, inspect the bundled CSV/reference files directly and state that the search script was not run.
+
+## Browser verification
+
+- Read `../anthropic/webapp-testing/SKILL.md` when the task needs real-browser automation. Use its server lifecycle and Playwright patterns against the exact local or deploy-preview build.
+- Use the Vercel Web Interface Guidelines source linked in the source manifest for an independent UI review.
+- Browser checks must record route, viewport, browser/build, console/network findings, and what remains untested.
