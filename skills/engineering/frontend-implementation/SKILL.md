@@ -20,6 +20,12 @@ Framework/version, requirements, design tokens, API contract, supported viewport
 9. Add component and integration tests for positive, negative, and edge states; mock external services explicitly.
 10. Verify against the actual API contract; document changed files, exact test results, and any mocked or untested path.
 
+## External engineering guidance
+- For React/Next.js implementation, read `external-skills/vercel/react-best-practices/SKILL.md` and consult `REFERENCE.md` for the full performance rules.
+- Apply the highest-impact categories first: eliminate request waterfalls, reduce bundle size, use correct server/client boundaries, and prevent unnecessary rerenders.
+- For visual implementation, also consult the UI/UX Pro Max stack CSV matching the actual framework (for example `data/stacks/nextjs.csv` or `data/stacks/react.csv`).
+- Never apply React-specific advice to a non-React project without checking the actual stack.
+
 ## Output contract
 Implemented components, state model, working-control map, API assumptions, responsive/accessibility checklist, changed files, and exact test evidence.
 
