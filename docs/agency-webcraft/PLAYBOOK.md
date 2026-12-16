@@ -93,3 +93,18 @@ Make the limits visible. Exclude domain/hosting, paid plugins, copywriting, prem
 - Production build and real browser pass before claiming ready.
 - No fake testimonials, client logos, performance numbers or integrations.
 - Verify all forms, links, CTAs, package terms and contact details.
+
+## Practical local research commands
+
+From the repository root, query the imported UI/UX Pro Max catalog before choosing the final palette and motion direction:
+
+```bash
+python external-skills/ui-ux-pro-max/scripts/search.py "premium digital agency soft pastel" --design-system --motion 5 --variance 6 --density 4 -p "Agency Studio"
+python external-skills/ui-ux-pro-max/scripts/search.py "soft pastel technology agency" --domain color
+python external-skills/ui-ux-pro-max/scripts/search.py "modern editorial creative studio" --domain style
+python external-skills/ui-ux-pro-max/scripts/search.py "friendly premium contemporary" --domain typography
+python external-skills/ui-ux-pro-max/scripts/search.py "hero portfolio social proof pricing" --domain landing
+python external-skills/ui-ux-pro-max/scripts/search.py "scroll reveal stagger pinned showcase" --domain gsap
+```
+
+Then implement using the actual framework's stack CSV and Vercel React Best Practices if the project is React/Next.js. Use Anthropic webapp-testing and the repo's browser-qa skill to verify a real browser build; do not infer visual quality from source code alone.
