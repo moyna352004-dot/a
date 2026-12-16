@@ -91,3 +91,20 @@ Before delivery, ask:
 - Are the 5k/8k/10k package boundaries explicit?
 - Are AI automation and software development presented as separate, properly scoped services?
 - Are all claims and project examples truthful?
+
+## Palette and style search workflow
+
+Run these from the repository root (the scripts resolve their data folder relative to themselves):
+
+```bash
+python external-skills/ui-ux-pro-max/scripts/search.py "premium digital agency soft pastel" --design-system --motion 5 --variance 6 --density 4 -p "Agency Studio"
+python external-skills/ui-ux-pro-max/scripts/search.py "soft pastel technology agency" --domain color
+python external-skills/ui-ux-pro-max/scripts/search.py "modern editorial creative studio" --domain style
+python external-skills/ui-ux-pro-max/scripts/search.py "friendly premium contemporary" --domain typography
+python external-skills/ui-ux-pro-max/scripts/search.py "hero portfolio social proof pricing" --domain landing
+python external-skills/ui-ux-pro-max/scripts/search.py "scroll reveal stagger pinned showcase" --domain gsap
+python external-skills/ui-ux-pro-max/scripts/search.py "responsive accessible contact form" --domain ux
+python external-skills/ui-ux-pro-max/scripts/search.py "marketing agency website" --stack nextjs
+```
+
+Read the search output and select a coherent direction; do not blindly apply every returned recommendation. If Python execution is unavailable, inspect the bundled CSV/reference files directly and state that the search script was not run.
