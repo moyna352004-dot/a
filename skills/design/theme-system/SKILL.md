@@ -20,6 +20,9 @@ Semantic brand tokens, component inventory, system preference, persistence requi
 9. Check theme changes while dialogs, forms, charts, and dynamic components are active.
 10. Document token maps, switching behavior, fallback behavior, and a regression checklist.
 
+## External theme sources
+Use the UI/UX Pro Max color/style/typography catalog at `external-skills/ui-ux-pro-max/data/` and Anthropic Theme Factory at `external-skills/anthropic/theme-factory/SKILL.md` as research inputs. Keep a three-layer token architecture (primitive → semantic → component); never scatter raw palette hex values through components.
+
 ## Output contract
 Semantic token maps, theme precedence/switching behavior, persistence strategy, component-state matrix, platform caveats, and verification checklist.
 
