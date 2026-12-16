@@ -13,7 +13,7 @@ Repository branch: `feat/agency-webcraft-skill-pack`
 | [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Skill, references, scripts, all domain CSV data, font/icon metadata, provenance, and all 23 stack CSVs | MIT (included) |
 | [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | animate, choreograph, review-animations, animation-performance, learn-taste, recipes and standards | MIT (included) |
 | [GreenSock GSAP Skills](https://github.com/greensock/gsap-skills) | gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-performance | MIT (included) |
-| [Vercel Agent Skills — React Best Practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) | SKILL.md + REFERENCE.md | MIT as declared by the skill metadata |
+| [Vercel Agent Skills — React Best Practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) | SKILL.md + REFERENCE.md + three referenced rule files | MIT as declared by the skill metadata |
 
 ## Linked but not mirrored
 
