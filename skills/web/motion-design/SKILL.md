@@ -20,6 +20,12 @@ Interaction purpose, storyboard/timing, framework/library, target devices, perfo
 9. Inspect actual rendered behavior and measure frame/performance impact where available.
 10. Document timeline, dependencies, fallback behavior, and QA evidence.
 
+## External motion sources
+- Start with `external-skills/emil-kowalski/animate/SKILL.md`: decide whether the element should animate, name its purpose, choose the cheapest suitable technique, and define interruption/exit behavior.
+- Use `external-skills/emil-kowalski/choreograph/SKILL.md` for multi-element sequences; `review-animations/SKILL.md` and `animation-performance/SKILL.md` for critique.
+- Use `external-skills/greensock/gsap-core/SKILL.md`, `gsap-timeline/SKILL.md`, and `gsap-scrolltrigger/SKILL.md` for complex, coordinated or scroll-linked animation. Use GSAP only when the choreography justifies it.
+- UI/UX Pro Max motion data is at `external-skills/ui-ux-pro-max/data/motion.csv`.
+
 ## Output contract
 Motion rationale, deterministic timeline, trigger/state map, implementation notes, performance budget, reduced-motion fallback, and QA status.
 
