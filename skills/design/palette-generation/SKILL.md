@@ -20,6 +20,11 @@ Brand direction, audience, product content, supported scripts, cultural context,
 9. Verify color tokens in representative components, both themes, and localized content.
 10. Deliver tokens, sample components, rationale, contrast table, and pairs that still need rendered verification.
 
+## External palette intelligence
+- Search `external-skills/ui-ux-pro-max/data/colors.csv`, `products.csv`, `styles.csv`, and `typography.csv` using its `scripts/search.py` workflow. Its upstream skill documents 194 product palettes, 80 styles and 74 font pairings; use the local catalog to shortlist, then validate actual contrast.
+- Read `external-skills/anthropic/theme-factory/SKILL.md` for its curated theme approach.
+- Do not copy a palette blindly: adapt it to the brand, content, image system and audience, then map values to semantic tokens.
+
 ## Output contract
 HEX tokens, semantic roles, rationale, light/dark maps, contrast table, token implementation, representative examples, and verification gaps.
 

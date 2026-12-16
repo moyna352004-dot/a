@@ -1,0 +1,60 @@
+name: Validate Agency Webcraft Skills
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "external-skills/**"
+      - "docs/agency-webcraft/**"
+      - "skills/web/**"
+      - "skills/design/**"
+      - "skills/engineering/frontend-implementation/SKILL.md"
+      - ".github/workflows/validate-webcraft-skills.yml"
+  push:
+    branches: [main]
+    paths:
+      - "external-skills/**"
+      - "docs/agency-webcraft/**"
+      - "skills/web/**"
+      - "skills/design/**"
+      - "skills/engineering/frontend-implementation/SKILL.md"
+      - ".github/workflows/validate-webcraft-skills.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-uiux-pro-max:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate complete UI/UX Pro Max catalog
+        run: python external-skills/ui-ux-pro-max/scripts/validate_data.py
+      - name: Exercise full design-system search
+        run: >-
+          python external-skills/ui-ux-pro-max/scripts/search.py
+          "premium digital agency soft pastel"
+          --design-system --motion 5 --variance 6 --density 4
+          -p "Agency Studio"
+      - name: Exercise focused palette, type, landing and motion searches
+        run: |
+          python external-skills/ui-ux-pro-max/scripts/search.py "soft pastel technology agency" --domain color
+          python external-skills/ui-ux-pro-max/scripts/search.py "friendly premium contemporary" --domain typography
+          python external-skills/ui-ux-pro-max/scripts/search.py "hero portfolio social proof pricing" --domain landing
+          python external-skills/ui-ux-pro-max/scripts/search.py "scroll reveal stagger pinned showcase" --domain gsap
+      - name: Check required source skill files
+        run: |
+          test -s external-skills/anthropic/frontend-design/SKILL.md
+          test -s external-skills/ui-ux-pro-max/SKILL.md
+          test -s external-skills/emil-kowalski/animate/SKILL.md
+          test -s external-skills/emil-kowalski/choreograph/SKILL.md
+          test -s external-skills/greensock/gsap-scrolltrigger/SKILL.md
+          test -s external-skills/vercel/react-best-practices/SKILL.md
+          test -s external-skills/agency-webcraft/SKILL.md
+      - name: Check whitespace errors
+        run: git diff --check
