@@ -20,6 +20,9 @@ Story beats, content hierarchy, page length, framework/motion library, target de
 9. Inspect actual rendered behavior and record performance, focus, and accessibility findings.
 10. Document fallback behavior, tested browsers/viewports, and known limitations.
 
+## External GSAP guidance
+For scroll-linked animation, read `external-skills/greensock/gsap-scrolltrigger/SKILL.md` before coding. Use a top-level tween/timeline, set explicit start/end ranges, test reverse/fast scroll, refresh after layout changes, and never animate the pinned element itself when its children can move instead. Use the Emil choreography and review skills for sequence design and critique.
+
 ## Output contract
 Scroll timeline, trigger map, sticky/positioning rules, implementation notes, reduced-motion fallback, rendered test evidence, and known limitations.
 
