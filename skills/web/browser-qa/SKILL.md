@@ -20,6 +20,9 @@ Running app or HTML fixture, exact build/commit, routes, target browsers/viewpor
 9. Capture screenshots or exact reproduction notes with browser/version, viewport, and build identifier.
 10. Re-run affected journeys after fixes and record verified versus untested areas.
 
+## External browser-testing guidance
+Read and apply `external-skills/anthropic/webapp-testing/SKILL.md` for Playwright-driven browser testing, server lifecycle management and browser console/element inspection. Use its examples as patterns, but run them only against the exact authorized local or preview environment. For accessibility, responsive and motion review, also consult the Vercel Web Interface Guidelines link in `docs/agency-webcraft/SOURCE-MANIFEST.md`.
+
 ## Output contract
 Route/viewport matrix, build/browser versions, interaction results, console/network findings, screenshots or reproduction notes, regression status, and unresolved risks.
 
