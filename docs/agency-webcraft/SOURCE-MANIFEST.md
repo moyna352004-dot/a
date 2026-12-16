@@ -14,6 +14,12 @@ Repository branch: `feat/agency-webcraft-skill-pack`
 | [GreenSock GSAP Skills](https://github.com/greensock/gsap-skills) | gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-performance | MIT (included) |
 | [Vercel Agent Skills — React Best Practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) | SKILL.md + REFERENCE.md | MIT as declared by the skill metadata |
 
+## Imported sources
+
+| Source | Imported content | Licence |
+|---|---|---|
+| [Anthropic Skills — webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) | SKILL.md, server helper and browser examples | Apache-2.0 (included) |
+
 ## Linked but not mirrored
 
 - [Vercel Web Interface Guidelines skill](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines): referenced as a review source, not copied into this repository because the upstream repository has no clear top-level licence declaration.
